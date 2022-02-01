@@ -1,4 +1,3 @@
-Welcome to the Islandora Community Wiki!
 
 **The Islandora Community Wiki** contains supporting documentation, meeting notes, and the Islandora Roadmap. This wiki is co-edited and maintained by Islandora community members. See more at [how to maintain this wiki].
 
