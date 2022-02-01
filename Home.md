@@ -4,9 +4,9 @@ Welcome to the Islandora Community Wiki!
 
 **Just getting started?** you may want to review the [Onboarding Checklist]. By participating in the Islandora community, you agree to abide by the [Code of Conduct], which is maintained by the [Islandora Coordinating Committee]. 
 
-**Looking for Islandora documentation? **it is published as Github pages. You can visit the [documentation site], or explore the Documentation supporting repository. 
+**Looking for Islandora documentation?** Islandora documentation is published as Github pages. You can visit the [documentation site], or explore the Documentation supporting repository. 
 
-**Looking for the current issue queue? **It is available as an [Organization Project]
+**Looking for the current issue queue?** Islandora issues are available in an [Organization Project]
 
 ## Quick Links
 
