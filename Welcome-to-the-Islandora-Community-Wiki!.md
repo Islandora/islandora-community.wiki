@@ -28,11 +28,11 @@ Islandora’s open meetings are community-coordinated meetings open to anybody i
 
 Islandora’s governance groups collaborate to maintain the code and community and set their direction, as well as manage events and meetings in the Islandora community. Membership in the governance groups emerges from a demonstrated commitment to Islandora through substantial volunteer work and/or [Islandora Membership](link to membership page on new website).
 
-* Technical Advisory Group (TAG)
-* Coordinating Committee (ICC)
-* Leadership Group (LG)
-* Board of Directors (BOD)
-* Islandora Code Committers and Ambassadors
+* [[Technical Advisory Group (TAG)]]
+* [[Coordinating Committee (ICC)]]
+* [[Leadership Group (LG)]]
+* [[Board of Directors (BOD)]]
+* [[Islandora Code Committers and Ambassadors]]
 
 ## Interest Groups
 
