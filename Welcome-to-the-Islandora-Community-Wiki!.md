@@ -9,20 +9,20 @@
 
 ## Quick Links
 
-* Website
-* Roadmap
-* Event Calendar
-* Slack Organization
-* Google Mailing List(s)
-* Github Organizations
+* [Website](http://islandora.ca/)
+* [[Roadmap]]
+* [Community Event Calendar](https://calendar.google.com/calendar/u/0/embed?src=96s6v709n719hapqtt9m8vj588@group.calendar.google.com&ctz=America/Halifax)
+* [[Google Mailing Lists]]
+* [Slack Organization](https://islandora.slack.com/) - use the [signup form](https://forms.gle/uBu9ZQsUkQsx7j1a6) to join.
+* [[Github Organizations]]
 
 ## Open Meetings
 
 Islandora’s open meetings are community-coordinated meetings open to anybody interested in or currently working with Islandora. 
 
-* Weekly Tech Call
-* Monthly Meetings
-* Users Meet-up
+* [[Weekly Tech Call]]
+* [[Monthly Meetings]]
+* [[Users Meet-up]]
 
 ## Governance Groups
 
@@ -38,7 +38,7 @@ Islandora’s governance groups collaborate to maintain the code and community a
 
 Interest groups form on any topic of interest, and are given the first right of refusal on consultation and work related to their area of interest in the Islandora community. To claim this right, they must be registered with the Islandora Coordinating Committee, and report back to this group on activities at regular intervals, as well as maintaining their entry on the wiki pages below. 
 
-List of Interest Groups, status, and membership
+* [[List of Interest Groups]]
 
 ## Reorg spreadsheets
 
