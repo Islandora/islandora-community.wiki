@@ -1,0 +1,15 @@
+## Introduction
+
+The Islandora Coordinating Committee
+
+## Current Members and Institution
+
+|Name|Slack ID|Preferred Email|Github ID| Institution
+|Kirsta Stapelfeldt|kstapelfeldt|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough
+
+## Resources
+
+* [[Terms of Reference]]
+* [Google Drive Folder]
+
+## Meeting Notes
