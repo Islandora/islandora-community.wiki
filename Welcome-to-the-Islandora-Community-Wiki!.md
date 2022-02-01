@@ -1,11 +1,11 @@
 
 **The Islandora Community Wiki** contains supporting documentation, meeting notes, and the Islandora Roadmap. This wiki is co-edited and maintained by Islandora community members. See more at [how to maintain this wiki].
 
-**Just getting started?** you may want to review the [Onboarding Checklist]. By participating in the Islandora community, you agree to abide by the [Code of Conduct], which is maintained by the [Islandora Coordinating Committee]. 
+**Just getting started?** you may want to review the [[Onboarding Checklist]]. By participating in the Islandora community, you agree to abide by the [Code of Conduct], which is maintained by the [Islandora Coordinating Committee]. 
 
-**Looking for Islandora documentation?** Islandora documentation is published as Github pages. You can visit the [documentation site], or explore the Documentation supporting repository. 
+**Looking for Islandora documentation?** Islandora documentation is published as Github pages. You can visit the [documentation site](https://islandora.github.io/documentation/), or explore the [Documentation's supporting repository](https://github.com/Islandora/documentation/). 
 
-**Looking for the current issue queue?** Islandora issues are available in an [Organization Project]
+**Looking for the current issue queue?** Islandora issues are available in an [Github organization level Project](https://github.com/orgs/Islandora/projects/7)
 
 ## Quick Links
 
