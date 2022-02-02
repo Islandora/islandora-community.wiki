@@ -1,0 +1,1 @@
+[Search](https://github.com/Islandora/islandora-community/search?q=Help&type=Wikis)
