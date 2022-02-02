@@ -1,1 +1,1 @@
-[Search](https://github.com/Islandora/islandora-community/repository/search?q=Help&type=Wikis)
+[Search](https://github.com/Islandora/islandora-community/repository/search?type=Wikis)
