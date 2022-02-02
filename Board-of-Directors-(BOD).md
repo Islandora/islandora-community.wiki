@@ -12,6 +12,7 @@ The Islandora Board of Directors
 ## Resources
 
 * [[Terms of Reference]]
-* [Google Drive Folder]
+* [Google Drive Working Folder]
+
 
 ## Meeting Notes
