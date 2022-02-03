@@ -2,7 +2,7 @@
 
 The Document Interest Group xxxxxx
 
-## How to Join
+## To join
 
 Reach out to xxxxxx
 
