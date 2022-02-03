@@ -41,6 +41,7 @@ Interest groups form on any topic of interest, and are given the first right of 
 
 * [[List of Interest Groups]]
 * [[Interest Group Toolkit]]
+* Islandora Interest Group Organization Wiki
 
 ## Reorg spreadsheets
 
