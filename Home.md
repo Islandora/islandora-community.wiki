@@ -5,6 +5,8 @@
 
 **Looking for Islandora documentation?** Islandora documentation is published as Github pages. You can visit the [documentation site](https://islandora.github.io/documentation/), or explore the [Documentation's supporting repository](https://github.com/Islandora/documentation/). 
 
+**Looking to talk deployment and devops?** You may be looking for the Islandora Dev-Ops Github Organization, which is available here.
+
 **Looking for the current issue queue?** Islandora issues are available in an [Github organization level Project](https://github.com/orgs/Islandora/projects/7)
 
 ## Quick Links
