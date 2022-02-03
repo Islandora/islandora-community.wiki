@@ -1,4 +1,4 @@
-### Establishment
+### How can I make an Interest Group?
 
 * Any Islandora Community Members (ICM) can organize an interest group.
 * An ‘official’ Islandora Interest Group (IIG) is one recognized by the Islandora Foundation, whereby ICM have submitted a proposal that includes a terms of reference for the IIG.
