@@ -43,7 +43,7 @@ Interest groups form on any topic of interest, and are given the first right of 
 
 * [[List of Interest Groups]]
 * [[Interest Group Toolkit]]
-* Islandora Interest Group Github Organization
+* [Islandora Interest Group Github Organization](https://github.com/islandora-interest-groups)
 
 ## Reorg spreadsheets
 
