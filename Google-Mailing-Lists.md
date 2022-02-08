@@ -4,6 +4,5 @@ List Name|Purpose|How to Join|
 | -------------------------------- | ----------- |----------- |
 | Islandora                        |             |            |
 | Islandora ISLE                   |
-| Islandora Dev                    |
 | Islandora Coordinating Committee |
 | Islandora Committers             |
