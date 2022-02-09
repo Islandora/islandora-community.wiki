@@ -11,7 +11,7 @@ The Technical Advisory Group
 
 ## Resources
 
-* [[Terms of Reference]]
+* [[Technical Advisory Group Terms of Reference]]
 
 which one of these is your current terms of reference? This one? https://github.com/Islandora/islandora/wiki/Islandora-Technical-Advisory-Committee-Terms-of-Reference or this one https://github.com/Islandora/islandora/wiki/Islandora-Technical-Advisory-Group-Terms-of-Reference
 
