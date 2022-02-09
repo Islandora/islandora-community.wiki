@@ -11,7 +11,7 @@ The Islandora Board of Directors
 
 ## Resources
 
-* [[Terms of Reference]]
+* [[Board of Directors Terms of Reference]]
 * [Google Drive Working Folder]
 
 
