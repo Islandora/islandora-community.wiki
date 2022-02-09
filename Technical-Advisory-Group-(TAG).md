@@ -6,8 +6,8 @@ The Technical Advisory Group
 
 | Name   | Slack ID | Preferred Email |Github ID|Institution|
 | ----------- | ----------- |----------- |----------- |----------- |
-
-
+| Rosie  | Slack ID | Preferred Email |Github ID|Institution|
+| Willow  | Slack ID | Preferred Email |Github ID|Institution|
 
 ## Resources
 
