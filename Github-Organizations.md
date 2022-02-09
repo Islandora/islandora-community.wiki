@@ -6,3 +6,4 @@ Islandora Manages the following Github organizations
 | [Islandora Dev-Ops](https://github.com/Islandora-Devops)| 
 | [Islandora Interest Groups](https://github.com/islandora-interest-groups)| 
 | [Islandora Labs](https://github.com/islandora-labs)| 
+| [Islandora Deprecated](https://github.com/islandora-deprecated)|
