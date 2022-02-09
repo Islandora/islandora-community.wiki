@@ -1,0 +1,1 @@
+The maintenance of this shared wiki is a collective responsibility. As a member of the Islandora community you are encouraged to make edits wherever you feel they should be made. 
