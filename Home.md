@@ -38,7 +38,7 @@ Islandora’s governance groups collaborate to maintain the code and community a
 
 ## Interest Groups
 
-Interest groups form on any topic of interest, and are given the first right of refusal on consultation and work related to their area of interest in the Islandora community. To claim this right, they must be registered with the Islandora Coordinating Committee, and report back to this group on activities at regular intervals, as well as maintaining their entry on the wiki pages below. Optionally, Interest groups may use the [Islandora Interest Group Github Organization](https://github.com/islandora-interest-groups) to manage work. 
+Interest groups form on any topic of interest, and are given the first right of refusal on consultation and work related to their area of interest in the Islandora community. To claim this right, they must be registered with the [Islandora Coordinating Committee](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-%28ICC%29), and report back to this group on activities at regular intervals, as well as maintaining their entry on the wiki pages below. Optionally, Interest groups may use the [Islandora Interest Group Github Organization](https://github.com/islandora-interest-groups) to manage work. 
 
 
 * [[List of Interest Groups]]
