@@ -11,7 +11,7 @@ The Islandora Coordinating Committee
 
 ## Resources
 
-* [[Terms of Reference]]
+* [[Coordinating Committee Terms of Reference]]
 * [Google Drive Folder]
 
 ## Meeting Notes
