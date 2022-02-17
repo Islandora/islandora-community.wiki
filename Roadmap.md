@@ -1,0 +1,1 @@
+The ILG holds responsibility for defining an effective Roadmap document format, ensuring that Islandora’s broad strategic objectives are listed, and that resources made available at member institutions to make progress towards the objectives on the roadmap. 
