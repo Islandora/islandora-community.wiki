@@ -105,3 +105,5 @@ If they accept, then do:
 5. Announce the new committer ([template/committerAnnounce.txt](https://raw.githubusercontent.com/Islandora/documentation/main/docs/contributing/templates/committerAnnounce.txt))
 
 # Islandora Ambassadors
+
+This year the ICC is hoping to create an "Islandora Ambassadors program" that will identify and empower Islandora contributors. This overlaps with committers, but is a wider program to share responsibility for non-code activities in the islandora community
