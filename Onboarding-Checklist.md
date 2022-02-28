@@ -19,3 +19,5 @@ This onboarding checklist is provided for the purposes of ensuring that communit
 * Added to relevant Slack channels
 * Updated committee membership documents to reflect name and institutional affiliation
 * Removal of past representative for your institution (where relevant) from these channels
+
+## Contributor License Agreements
