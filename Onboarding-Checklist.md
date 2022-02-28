@@ -24,7 +24,7 @@ This onboarding checklist is provided for the purposes of ensuring that communit
 
 We are now making a concerted effort to collect Contributor License Agreements (CLAs) from all project contributors. The CLAs are based on Apache's agreements; they give the Islandora Foundation non-exclusive, royalty free copyright and patent licenses for contributions. They do not transfer intellectual property ownership to the project from the contributor, nor do they otherwise limit what the creator can do with their contributions. This license is for your protection as a contributor as well as the protection of the Foundation and its users; it does not change your rights to use your own contributions for any other purpose.
 
-The CLA's are here:
+The CLAs can be found here:
 * [iCLA](https://drive.google.com/file/d/1k6eCM5EV-w4I4ErkiGj4NJwvLnXkejyk/view?usp=sharing)
 * [cCLA](https://drive.google.com/file/d/1-SQYuHWRxvltQYgkFWpYv7nGbvJp1u8h/view?usp=sharing)
 
