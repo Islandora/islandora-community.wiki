@@ -7,7 +7,13 @@ The Islandora Leadership Group
 | Name   | Slack ID | Preferred Email |Github ID|Institution|
 | ----------- | ----------- |----------- |----------- |----------- |
 |Kirsta Stapelfeldt|kstapelfeldt|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough/Legacy Seat|
-
+|Noah Smith|noahwsmith|noah@born-digital.com| |Born-Digital|
+|TJ Lewis|TJ Lewis|tj@discoverygarden.ca|fuel37|discoverygarden inc.|
+|Donald Moses|Donald Moses|dmoses@upei.ca|dmoses|University of Prince Edward Island|
+|John Herbert|John Herbert|john.herbert@lyrasis.org||Lyrasis|
+|Jean Phillips|Jean Phillips|jsphillips2@fsu.edu||Florida State University|
+|Mark Jordan|Mark Jordan|mjordan@sfu.ca|mjordan|Simon Fraser University|
+|Bridget Whittle|Bridget Whittle|whittle@mcmaster.ca||McMaster University|
 
 ## Resources
 
