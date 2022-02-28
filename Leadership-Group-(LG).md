@@ -14,6 +14,7 @@ The Islandora Leadership Group
 |Jean Phillips|Jean Phillips|jsphillips2@fsu.edu||Florida State University|
 |Mark Jordan|Mark Jordan|mjordan@sfu.ca|mjordan|Simon Fraser University|
 |Bridget Whittle|Bridget Whittle|whittle@mcmaster.ca||McMaster University|
+|David Keiser-Clark|David Keiser-Clark|dwk2@williams.edu|||
 
 ## Resources
 
