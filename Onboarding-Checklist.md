@@ -28,8 +28,6 @@ The CLA's are here:
 * [iCLA](https://drive.google.com/file/d/1k6eCM5EV-w4I4ErkiGj4NJwvLnXkejyk/view?usp=sharing)
 * [cCLA](https://drive.google.com/file/d/1-SQYuHWRxvltQYgkFWpYv7nGbvJp1u8h/view?usp=sharing)
 
-Current CLAs on file are here.
-
 We are seeking corporate CLAs (cCLA) from all institutions that employ Islandora contributors. We are also seeking individual CLAs (iCLAs) from all individual contributors, in addition to the cCLA. (In most cases the cCLA is probably sufficient, but getting iCLAs in addition helps the project avoid worrying about whether certain contributions were "work for hire", and also help provide continuity in case a developer continues to contribute even after changing employment).
 
 All Foundation members and individual contributors will soon be receiving a direct email request to sign the CLAs, along with instructions on how to submit them. At a certain point later this year, we will no longer accept code contributions that are not covered by a CLA and will look to excise any legacy code that isn't covered by an agreement.
