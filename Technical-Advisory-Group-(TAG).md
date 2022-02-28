@@ -10,7 +10,7 @@ The Technical Advisory Group
 | Willow  | Willow Gillingham | willow@born-digital.com |wgilling|Born Digital|
 | Don | Don Richards | highlander411@gmail.com |DonRichards|Institution|
 | Seth | Seth Shaw | seth.shaw@unlv.edu |seth-shaw-unlv|University of Nevada, Las Vegas|
-
+| Jared | Jared Whiklo | jared.whiklo@umanitoba.ca |whikloj|University of Manitoba|
 
 ## Resources
 
