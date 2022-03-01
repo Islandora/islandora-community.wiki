@@ -1,0 +1,1 @@
+The purpose of the Islandora DevOps Interest Group is to make it easier for developers, testers, and system administrators to deploy the Islandora stack (and associated tools) in their respective environments
