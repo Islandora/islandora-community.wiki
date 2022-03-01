@@ -15,16 +15,16 @@ The Islandora Coordinating Committee
 |Mirko Hanke|Mirko.Hanke@austin.utexas.edu|eldonquijote|University of Texas at Austin|
 |Brandon Weigel|brandonw@bceln.ca|bondjimbond|British Columbia Electronic Library Network|
 |Bridget Whittle|whittle@mcmaster.ca||McMaster University|
-|Unfilled Seat||Johns Hopkins University|
 |Greg Colati|greg@uconn.edu||University of Connecticut|
 |Dara Virks|dara@born-digital.com||Born-digital|
 |Kirsta Stapelfeldt|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough/Legacy Seat|
+|Rebel Cummings-Sauls|RSauls@flvc.org||Florida Virtual Campus|
 |Unfilled Seat|||Florida State University|
 |Unfilled Seat|||York University|
-|Rebel Cummings-Sauls|RSauls@flvc.org||Florida Virtual Campus|
 |Unfilled Seat|||Leiden University|
 |Unfilled Seat|||Delft University of Technology|
 |Unfilled Seat|||Tulane University|
+|Unfilled Seat||Johns Hopkins University|
 
 ## Resources
 
