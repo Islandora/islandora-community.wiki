@@ -7,7 +7,6 @@ Islandora Interest Groups are gatherings of Islandora community members who come
 
 
 * [[Documentation Interest Group]]
-
 * [[Institutional Repositories Interest Group]]
 * [[ISLE Interest Group]]
 * [[Metadata Interest Group]]
