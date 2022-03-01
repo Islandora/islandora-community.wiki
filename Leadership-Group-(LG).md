@@ -22,3 +22,10 @@ The Islandora Leadership Group
 * [Leadership Google Drive Folder](https://drive.google.com/drive/folders/1sIahqxndpwknINqZoHgoH8eVCA4ppG_L?usp=sharing)
 
 ## Meeting Notes
+
+* [Leadership Group L10 document](https://docs.google.com/spreadsheets/d/1jRPCl7vVBhR_1LrngnxzqWLEs-alZiMhfmkiuIXRHi0/edit?usp=sharing)
+
+## Communications
+
+* #leadership-group on slack
+* islandora-foundation-leadership-group@googlegroups.com
