@@ -3,7 +3,8 @@ https://islandora.ca/community
 Islandora Interest Groups are gatherings of Islandora community members who come together around a particular topic relevant to the Islandora ecosystem. The purpose of the interest group is to provide a forum for information exchange, mentorship and development within a limited area of interest and to report findings, submit code, documentation, recommendations as appropriate to the Islandora Coordinating Committee on matters of wider interest relating to the area of expertise. 
 (See also: How to Establish an Interest Group.)
 
-* [[Archival Interest Group]]
+## Active Interest Groups
+
 * [[Dev-Ops Interest Group]]
 * [[Documentation Interest Group]]
 * [[GIS Interest Group]]
@@ -14,6 +15,11 @@ Islandora Interest Groups are gatherings of Islandora community members who come
 * [[Preservation Interest Group]]
 * [[Security Interest Group]]
 * [[User Interface Interest Group]]
+
+## Past Interest Groups/Interest Groups on Hiatus
+
+* [[Archival Interest Group]]
+
 
 ## Past Interest Groups
 
