@@ -1,6 +1,10 @@
-## Introduction
+The Islandora Board of Directors 
 
-The Islandora Board of Directors
+* Completes financial reporting
+* Manages legal and administrative issues
+* Stewards the By-Laws
+* Forms groups in service of the development of Islandora code and community
+* Organizes the Annual General Meeting
 
 ## Current Members 
 
