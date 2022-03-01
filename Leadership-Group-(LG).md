@@ -19,6 +19,6 @@ The Islandora Leadership Group
 ## Resources
 
 * [[Leadership Group Terms of Reference]]
-* [Google Drive Folder]
+* [Leadership Google Drive Folder](https://drive.google.com/drive/folders/1sIahqxndpwknINqZoHgoH8eVCA4ppG_L?usp=sharing)
 
 ## Meeting Notes
