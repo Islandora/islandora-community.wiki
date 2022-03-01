@@ -2,4 +2,4 @@ Interest group for improving specifications and implementations to advance secur
 
 ## Communications
 
-[Interest Group Github Repository]
+[Interest Group Github Repository](https://github.com/islandora-interest-groups/Islandora-Security-Interest-Group)
