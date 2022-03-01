@@ -9,7 +9,7 @@ The Islandora Leadership Group
 
 | Name   | Preferred Email |Github ID|Institution|
 | ----------- | ----------- |----------- |----------- |
-|Noah Smith (Acting Chair)|noahwsmith|noah@born-digital.com| |Born-Digital|
+|Noah Smith (Acting Chair)|noah@born-digital.com|noahwsmith|Born-Digital|
 |TJ Lewis|tj@discoverygarden.ca|fuel37|discoverygarden inc.|
 |Donald Moses|dmoses@upei.ca|dmoses|University of Prince Edward Island|
 |John Herbert|john.herbert@lyrasis.org||Lyrasis|
