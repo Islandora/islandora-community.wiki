@@ -17,9 +17,13 @@ The Technical Advisory Group
 ## Resources
 
 * [[Technical Advisory Group Terms of Reference]]
-
+* [TAG Google Drive Folder]
 
 ## Meeting Notes
+
+* [[Current Meeting Template]]
+* [[2022]]
+* [[Past Meeting Notes]]
 
 ## Communications
 
