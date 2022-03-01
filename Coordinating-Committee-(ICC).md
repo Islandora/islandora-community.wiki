@@ -37,7 +37,7 @@ The Islandora Coordinating Committee
 
 ## Meeting Notes
 
-* [[Meeting Template]]
+* [[Current Meeting Template]]
 * [[2022]]
 * [[Past Meeting Notes]]
 
