@@ -8,7 +8,7 @@ The Islandora Coordinating Committee
 | ----------- |----------- |----------- |----------- |
 |Rosie Le Faive |rlefaive@upei.ca|rosiel|University of Prince Edward Island|
 |Dan Aitken|daitken@discoverygarden.ca|qadan|Discoverygarden|
-|Ian Song | |Simon Fraser University|
+|Ian Song |||Simon Fraser University|
 |Wei Xuan|wei.xuan@umanitoba.ca||University of Manitoba|
 |Drew Heles|drew.heles@lyrasis.org||Lyrasis|
 |Amy Blau|lauar@whitman.edu|amyrb|Islandora Collaboration Group (Whitman)|
