@@ -36,9 +36,10 @@ The Islandora Coordinating Committee
 * [Google Drive Folder](https://drive.google.com/drive/folders/17zssKTB3EAcrIfaBJLBBZ9Of0mRUTUnt?usp=sharing)
 
 ## Meeting Notes
-|  |   |  | |
-| ----------- |----------- |----------- |----------- |
-| 2022 |2021 |2020 |2019 |
+
+* [[Meeting Template]]
+* [[2022]]
+* [[Past Meeting Notes]]
 
 ## Communications
 * #coordinating-committee on [slack](https://docs.google.com/forms/d/e/1FAIpQLSdXbk6debcNd3x9ASQEI7FWA3rall7vCfAVKCQQMaP6WGxcFQ/viewform)
