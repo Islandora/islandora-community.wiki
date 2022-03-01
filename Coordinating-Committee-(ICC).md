@@ -1,6 +1,10 @@
-## Introduction
-
 The Islandora Coordinating Committee
+
+* Helps interest groups
+* Organizes community non-sprint events
+* Collaborates on the creation and maintenance of the Islandora Roadmap
+* Completes projects operationalizing Islandora’s strategic direction and Roadmap
+* Stewards the Code of Conduct
 
 ## Current Members 
 
