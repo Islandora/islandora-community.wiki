@@ -2,6 +2,11 @@
 
 The Islandora Leadership Group
 
+* Resources, supports and communicates with all the other groups
+* Integrates community feedback into the Foundation’s strategic direction and Roadmap
+* Builds consensus and resolves conflicts
+* Organizes fundraising and membership drives
+
 ## Current Members 
 
 | Name   | Slack ID | Preferred Email |Github ID|Institution|
