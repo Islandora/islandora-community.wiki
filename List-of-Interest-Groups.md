@@ -20,9 +20,5 @@ Islandora Interest Groups are gatherings of Islandora community members who come
 * [[Archival Interest Group]]
 * [[Dev-Ops Interest Group]]
 * [[GIS Interest Group]]
-
-
-## Past Interest Groups
-
 * [[Fedora 4 Interest Group]]
 * [[Oral Histories Interest Group]]
