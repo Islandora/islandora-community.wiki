@@ -6,7 +6,6 @@ The Islandora Coordinating Committee
 
 | Name   | Slack ID | Preferred Email |Github ID|Institution|
 | ----------- | ----------- |----------- |----------- |----------- |
-|Kirsta Stapelfeldt|kstapelfeldt|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough/Legacy Seat|
 |Rosie Le Faive |Rosie Le Faive|rlefaive@upei.ca|rosiel|University of Prince Edward Island|
 |Dan Aitken|Daniel Aitken|daitken@discoverygarden.ca|qadan|Discoverygarden|
 |Ian Song|Ian Song| | |Simon Fraser University|
@@ -19,6 +18,7 @@ The Islandora Coordinating Committee
 |||||Johns Hopkins University|
 |Greg Colati|Greg Colati|greg@uconn.edu||University of Connecticut|
 |Dara Virks|Dara Virks|dara@born-digital.com||Born-digital|
+|Kirsta Stapelfeldt|kstapelfeldt|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough/Legacy Seat|
 |||||Florida State University|
 |||||York University|
 |Rebel Cummings-Sauls||RSauls@flvc.org||Florida Virtual Campus|
