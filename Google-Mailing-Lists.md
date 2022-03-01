@@ -2,7 +2,7 @@ The Islandora Community utilizes a number of public and private Google Mailing L
 
 List Name|Purpose|Address
 | -------------------------------- | ----------- | ----------- |
-| [Islandora](https://groups.google.com/g/islandora)|             |           
+| [Islandora](https://groups.google.com/g/islandora)|Public Community list for Islandora|Islandora@googlegroups.com|           
 | [Islandora Technical Advisory Group]|
 | [Islandora Coordinating Committee](https://groups.google.com/g/islandora-coordinating-committee) |Communications and announcements for the [Coordinating Committee](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-%28ICC%29)|islandora-coordinating-committee@googlegroups.com|
 | [Islandora Leadership Group](https://groups.google.com/g/islandora-foundation-leadership-group)|Communications and announcements for the [Leadership Group](https://github.com/Islandora/islandora-community/wiki/Leadership-Group-%28LG%29)|islandora-foundation-leadership-group@googlegroups.com|
