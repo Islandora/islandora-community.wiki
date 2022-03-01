@@ -2,4 +2,4 @@ The purpose of the Islandora DevOps Interest Group is to make it easier for deve
 
 ## Communications
 
-* [Interest Group Github Wiki](https://github.com/islandora-interest-groups/Islandora-DevOps-Interest-Group)
+* [Interest Group Github Repository](https://github.com/islandora-interest-groups/Islandora-DevOps-Interest-Group)
