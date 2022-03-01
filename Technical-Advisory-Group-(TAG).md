@@ -1,6 +1,9 @@
-## Introduction
-
 The Technical Advisory Group
+
+* Chairs the weekly open Tech calls
+* Organizes community sprints
+* Collaborates on technical challenges
+* Advises on future software directions
 
 ## Current Members 
 
@@ -10,12 +13,15 @@ The Technical Advisory Group
 | Willow  | Willow Gillingham | willow@born-digital.com |wgilling|Born Digital|
 | Don | Don Richards | highlander411@gmail.com |DonRichards|Institution|
 | Seth | Seth Shaw | seth.shaw@unlv.edu |seth-shaw-unlv|University of Nevada, Las Vegas|
-| Jared | Jared Whiklo | jared.whiklo@umanitoba.ca |whikloj|University of Manitoba|
 
 ## Resources
 
 * [[Technical Advisory Group Terms of Reference]]
 
 
-
 ## Meeting Notes
+
+## Communications
+
+* #tag on [slack](https://docs.google.com/forms/d/e/1FAIpQLSdXbk6debcNd3x9ASQEI7FWA3rall7vCfAVKCQQMaP6WGxcFQ/viewform)
+
