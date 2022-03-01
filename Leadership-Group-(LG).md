@@ -16,7 +16,7 @@ The Islandora Leadership Group
 |Katie McCormick|kmccormick@fsu.edu||Florida State University|
 |Mark Jordan|mjordan@sfu.ca|mjordan|Simon Fraser University|
 |Bridget Whittle|whittle@mcmaster.ca||McMaster University|
-|David Keiser-Clark|dwk2@williams.edu||Islandora Collaboration Group - Williams College|
+|David Keiser-Clark|dwk2@williams.edu|dwk2|Islandora Collaboration Group - Williams College|
 |Kirsta Stapelfeldt|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough|
 
 ## Resources
