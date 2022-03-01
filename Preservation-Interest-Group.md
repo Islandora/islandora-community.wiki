@@ -1,0 +1,5 @@
+The purpose of the Islandora Preservation Interest Group is to develop and communicate a common approach to address preservation within the Islandora framework.
+
+## Communications
+
+[Interest Group Github Repository]
