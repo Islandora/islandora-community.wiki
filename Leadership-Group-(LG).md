@@ -1,5 +1,3 @@
-## Introduction
-
 The Islandora Leadership Group
 
 * Resources, supports and communicates with all the other groups
