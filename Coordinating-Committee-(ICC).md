@@ -24,7 +24,7 @@ The Islandora Coordinating Committee
 |Unfilled Seat|||Leiden University|
 |Unfilled Seat|||Delft University of Technology|
 |Unfilled Seat|||Tulane University|
-|Unfilled Seat||Johns Hopkins University|
+|Unfilled Seat|||Johns Hopkins University|
 
 ## Resources
 
