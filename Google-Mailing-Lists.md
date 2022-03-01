@@ -1,8 +1,8 @@
-The Islandora Community utilizes a number of public and private Google Mailing Lists. Information about these lists and how to join is provided below:
+The Islandora Community utilizes a number of public and private Google Mailing Lists. To join or post to a private list, contact a currently active member (contact information is on the relevant [governance group page](https://github.com/Islandora/islandora-community/wiki#governance-groups)
 
-List Name|Purpose|How to Join|
-| -------------------------------- | ----------- |----------- |
-| [Islandora](https://groups.google.com/g/islandora)|             |            |
+List Name|Purpose|
+| -------------------------------- | ----------- |
+| [Islandora](https://groups.google.com/g/islandora)|             |           
 | [Islandora Technical Advisory Group]|
 | [Islandora Coordinating Committee](https://groups.google.com/g/islandora-coordinating-committee) |
 | [Islandora Leadership Group](https://groups.google.com/g/islandora-foundation-leadership-group)      |
