@@ -12,7 +12,6 @@ Islandora Interest Groups are gatherings of Islandora community members who come
 * [[Metadata Interest Group]]
 * [[Multi-Tenancy Interest Group]]
 * [[Security Interest Group]]
-* [[User Interface Interest Group]]
 
 ## Past Interest Groups/Interest Groups on Hiatus
 
@@ -22,3 +21,4 @@ Islandora Interest Groups are gatherings of Islandora community members who come
 * [[Fedora 4 Interest Group]]
 * [[Oral Histories Interest Group]]
 * [[Preservation Interest Group]]
+* [[User Interface Interest Group]]
