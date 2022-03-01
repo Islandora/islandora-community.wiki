@@ -16,8 +16,8 @@ The Islandora Coordinating Committee
 |Brandon Weigel|brandonw@bceln.ca|bondjimbond|British Columbia Electronic Library Network|
 |Bridget Whittle|whittle@mcmaster.ca||McMaster University|
 |Unfilled Seat||Johns Hopkins University|
-|Greg Colati|Greg Colati|greg@uconn.edu||University of Connecticut|
-|Dara Virks|Dara Virks|dara@born-digital.com||Born-digital|
+|Greg Colati|greg@uconn.edu||University of Connecticut|
+|Dara Virks|dara@born-digital.com||Born-digital|
 |Kirsta Stapelfeldt|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough/Legacy Seat|
 |Unfilled Seat|||Florida State University|
 |Unfilled Seat|||York University|
