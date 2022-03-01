@@ -102,11 +102,11 @@ If they accept, then do:
 2. Add to Committer team of GitHub Islandora-Labs organization 
 3. Add to islandora-committers google-group
 4. Add to committers wiki page: Islandora Committers (this page)
-5. Announce the new committer ([template/committerAnnounce.txt](https://raw.githubusercontent.com/Islandora/documentation/main/docs/contributing/templates/committerAnnounce.txt))
+5. Announce the new committer to main community google list.
 
 # Islandora Ambassadors
 
-This year the ICC is hoping to create an "Islandora Ambassadors program" that will identify and empower Islandora contributors. This overlaps with committers, but is a wider program to share responsibility for non-code activities in the islandora community.
+This year the ICC is hoping to create an "Islandora Ambassadors program" that will identify and empower Islandora contributors. This overlaps with committers, but is a wider program to share responsibility for non-code activities in the Islandora community.
 
 * Coming this year!
 * Participates as a community leader
