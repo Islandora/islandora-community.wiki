@@ -15,7 +15,7 @@ The Islandora Coordinating Committee
 |Mirko Hanke|Mirko.Hanke@austin.utexas.edu|eldonquijote|University of Texas at Austin|
 |Brandon Weigel|brandonw@bceln.ca|bondjimbond|British Columbia Electronic Library Network|
 |Bridget Whittle|whittle@mcmaster.ca||McMaster University|
-|||||Johns Hopkins University|
+|||Johns Hopkins University|
 |Greg Colati|Greg Colati|greg@uconn.edu||University of Connecticut|
 |Dara Virks|Dara Virks|dara@born-digital.com||Born-digital|
 |Kirsta Stapelfeldt|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough/Legacy Seat|
