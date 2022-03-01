@@ -3,7 +3,6 @@ Islandora Interest Groups are gatherings of Islandora community members who come
 
 ## Active Interest Groups
 
-
 * [[Documentation Interest Group]]
 * [[Institutional Repositories Interest Group]]
 * [[ISLE Interest Group]]
@@ -11,7 +10,7 @@ Islandora Interest Groups are gatherings of Islandora community members who come
 * [[Multi-Tenancy Interest Group]]
 * [[Security Interest Group]]
 
-## Past Interest Groups/Interest Groups on Hiatus
+## Past Interest Groups & Interest Groups on Hiatus
 
 * [[Archival Interest Group]]
 * [[Dev-Ops Interest Group]]
