@@ -5,8 +5,8 @@ List Name|Purpose|Address
 | [Islandora](https://groups.google.com/g/islandora)|             |           
 | [Islandora Technical Advisory Group]|
 | [Islandora Coordinating Committee](https://groups.google.com/g/islandora-coordinating-committee) |
-| [Islandora Leadership Group](https://groups.google.com/g/islandora-foundation-leadership-group)|Communications and announcements for the Leadership Group|islandora-foundation-leadership-group@googlegroups.com|
-| [Islandora Board of Directors](https://groups.google.com/g/islandora-foundation-bod)    |
+| [Islandora Leadership Group](https://groups.google.com/g/islandora-foundation-leadership-group)|Communications and announcements for the [Leadership Group](https://github.com/Islandora/islandora-community/wiki/Leadership-Group-%28LG%29)|islandora-foundation-leadership-group@googlegroups.com|
+| [Islandora Board of Directors](https://groups.google.com/g/islandora-foundation-bod)|Communications and announcements for the [Board of Directors](https://github.com/Islandora/islandora-community/wiki/Board-of-Directors-%28BOD%29)|islandora-foundation-bod@googlegroups.com
 
 
 
