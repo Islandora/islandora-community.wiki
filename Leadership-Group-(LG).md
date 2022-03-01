@@ -30,5 +30,5 @@ The Islandora Leadership Group
 
 ## Communications
 
-* #leadership-group on slack
+* #leadership-group on [slack](https://docs.google.com/forms/d/e/1FAIpQLSdXbk6debcNd3x9ASQEI7FWA3rall7vCfAVKCQQMaP6WGxcFQ/viewform)
 * islandora-foundation-leadership-group@googlegroups.com
