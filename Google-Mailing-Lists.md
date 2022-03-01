@@ -1,4 +1,4 @@
-The Islandora Community utilizes a number of public and private Google Mailing Lists. To join or post to a private list, contact a currently active member (contact information is on the relevant [governance group page](https://github.com/Islandora/islandora-community/wiki#governance-groups). 
+The Islandora Community utilizes a number of public and private Google Mailing Lists. To join or post to a private list, contact a currently active member (contact information is on the relevant [governance group page](https://github.com/Islandora/islandora-community/wiki#governance-groups). If you are part of an active Islandora group that is not listed below, please contact us at community@islandora.ca.
 
 List Name|Purpose|Address
 | -------------------------------- | ----------- | ----------- |
