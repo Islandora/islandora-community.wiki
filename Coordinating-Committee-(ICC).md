@@ -4,17 +4,17 @@ The Islandora Coordinating Committee
 
 ## Current Members 
 
-| Name   | Slack ID | Preferred Email |Github ID|Institution|
-| ----------- | ----------- |----------- |----------- |----------- |
-|Rosie Le Faive |Rosie Le Faive|rlefaive@upei.ca|rosiel|University of Prince Edward Island|
-|Dan Aitken|Daniel Aitken|daitken@discoverygarden.ca|qadan|Discoverygarden|
-|Ian Song|Ian Song| | |Simon Fraser University|
-|Wei Xuan|Wei Xuan|wei.xuan@umanitoba.ca||University of Manitoba|
-|Drew Heles|Drew Heles|drew.heles@lyrasis.org||Lyrasis|
-|Amy Blau|Amy Blau|lauar@whitman.edu|amyrb|Islandora Collaboration Group (Whitman)|
-|Mirko Hanke|Mirko Hanke|Mirko.Hanke@austin.utexas.edu|eldonquijote|University of Texas at Austin|
-|Brandon Weigel|Brandon Weigel|brandonw@bceln.ca|bondjimbond|British Columbia Electronic Library Network|
-|Bridget Whittle|Bridget Whittle|whittle@mcmaster.ca||McMaster University|
+| Name   | Preferred Email |Github ID|Institution|
+| ----------- |----------- |----------- |----------- |
+|Rosie Le Faive |rlefaive@upei.ca|rosiel|University of Prince Edward Island|
+|Dan Aitken|daitken@discoverygarden.ca|qadan|Discoverygarden|
+|Ian Song | |Simon Fraser University|
+|Wei Xuan|wei.xuan@umanitoba.ca||University of Manitoba|
+|Drew Heles|drew.heles@lyrasis.org||Lyrasis|
+|Amy Blau|lauar@whitman.edu|amyrb|Islandora Collaboration Group (Whitman)|
+|Mirko Hanke|Mirko.Hanke@austin.utexas.edu|eldonquijote|University of Texas at Austin|
+|Brandon Weigel|brandonw@bceln.ca|bondjimbond|British Columbia Electronic Library Network|
+|Bridget Whittle|whittle@mcmaster.ca||McMaster University|
 |||||Johns Hopkins University|
 |Greg Colati|Greg Colati|greg@uconn.edu||University of Connecticut|
 |Dara Virks|Dara Virks|dara@born-digital.com||Born-digital|
