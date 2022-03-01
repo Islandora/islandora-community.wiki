@@ -2,4 +2,4 @@ The purpose of the Islandora Preservation Interest Group is to develop and commu
 
 ## Communications
 
-[Interest Group Github Repository]
+[Interest Group Github Repository](https://github.com/islandora-interest-groups/Islandora-Preservation-Interest-Group)
