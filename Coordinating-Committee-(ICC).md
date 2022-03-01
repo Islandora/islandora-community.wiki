@@ -19,12 +19,12 @@ The Islandora Coordinating Committee
 |Greg Colati|Greg Colati|greg@uconn.edu||University of Connecticut|
 |Dara Virks|Dara Virks|dara@born-digital.com||Born-digital|
 |Kirsta Stapelfeldt|kstapelfeldt|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough/Legacy Seat|
-|||||Florida State University|
-|||||York University|
+||||Florida State University|
+||||York University|
 |Rebel Cummings-Sauls||RSauls@flvc.org||Florida Virtual Campus|
-|||||Leiden University|
-|||||Delft University of Technology|
-|||||Tulane University|
+||||Leiden University|
+||||Delft University of Technology|
+||||Tulane University|
 
 ## Resources
 
