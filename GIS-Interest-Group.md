@@ -1,0 +1,3 @@
+The primary objective of this interest group is to aim to release a set of functionality that provides for members of the Islandora Community the ability to ingest, browse, and discover geospatial data sets. Considered to be essential to this solution is the ability to visualize geospatial vector and raster data sets (features and coverages), as well as the ability to index Fedora Commons Objects within Apache Solr using key geographic metadata fields
+
+* [Interest Group Github Repository](https://github.com/islandora-interest-groups/Islandora-GIS-Interest-Group)
