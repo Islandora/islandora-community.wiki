@@ -21,7 +21,7 @@ The Islandora Coordinating Committee
 |Kirsta Stapelfeldt|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough/Legacy Seat|
 |Unfilled Seat|||Florida State University|
 |Unfilled Seat|||York University|
-|Rebel Cummings-Sauls||RSauls@flvc.org||Florida Virtual Campus|
+|Rebel Cummings-Sauls|RSauls@flvc.org||Florida Virtual Campus|
 |Unfilled Seat|||Leiden University|
 |Unfilled Seat|||Delft University of Technology|
 |Unfilled Seat|||Tulane University|
