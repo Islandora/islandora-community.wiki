@@ -13,10 +13,10 @@ The Islandora Leadership Group
 |TJ Lewis|TJ Lewis|tj@discoverygarden.ca|fuel37|discoverygarden inc.|
 |Donald Moses|Donald Moses|dmoses@upei.ca|dmoses|University of Prince Edward Island|
 |John Herbert|John Herbert|john.herbert@lyrasis.org||Lyrasis|
-|Katie McCormick|kmccormick@fsu.edu||Florida State University|
+|Katie McCormick||kmccormick@fsu.edu||Florida State University|
 |Mark Jordan|Mark Jordan|mjordan@sfu.ca|mjordan|Simon Fraser University|
 |Bridget Whittle|Bridget Whittle|whittle@mcmaster.ca||McMaster University|
-|David Keiser-Clark|David Keiser-Clark|dwk2@williams.edu|||
+|David Keiser-Clark|David Keiser-Clark|dwk2@williams.edu||Islandora Collaboration Group - Williams College|
 |Kirsta Stapelfeldt|kstapelfeldt|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough|
 
 ## Resources
