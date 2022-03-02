@@ -23,7 +23,7 @@
 Islandora’s open meetings are community-coordinated meetings open to anybody interested in or currently working with Islandora. 
 
 * [[Weekly Open Tech Call]]
-* [[Monthly Opn Meetings]]
+* [[Monthly Open Meetings]]
 * [[Users Meet-up]]
 
 ## Governance Groups
