@@ -1,0 +1,1 @@
+Monthly open meetings are hosted by the Islandora Coordinating Committee. 
