@@ -1,4 +1,4 @@
-* [[Weekly Tech Call Current Template]]
+
 * [[Tech Call Meetings 2022]]
 
 Notes from prior to 2022 are hosted in the [Documentation Wiki](https://github.com/Islandora/documentation/wiki) at the links below.
