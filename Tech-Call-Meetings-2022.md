@@ -1,3 +1,4 @@
+* [[Weekly Tech Call Current Template]]
 * [January 5, 2022](https://github.com/Islandora/documentation/wiki/January-5%2C-2022)
 * [January 12, 2022](https://github.com/Islandora/documentation/wiki/January-12%2C-2022)
 * [January 19, 2022](https://github.com/Islandora/documentation/wiki/January-19%2C-2022)
