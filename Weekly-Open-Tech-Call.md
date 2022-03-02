@@ -1,3 +1,4 @@
+Anybody can come to a weekly tech call, and can contribute to the agenda. If you have submitted an issue or pull request, please try to come to an open tech call meeting to answer questions or respond to feedback about your issue.
 
 * [[Tech Call Meetings 2022]]
 
