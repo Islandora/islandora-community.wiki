@@ -1,9 +1,9 @@
 * [[Weekly Tech Call Current Template]]
 * 
-* [[2015]]
-- [[2016]]
-- [[2017]]
-- [[2018]]
-- [[2019]]
-- [[2020]]
-- [2021](https://github.com/Islandora/documentation/wiki/Tech-Call-2021)
+* [2015](https://github.com/Islandora/documentation/wiki/2015)
+* [2016](https://github.com/Islandora/documentation/wiki/2016)
+* [2017](https://github.com/Islandora/documentation/wiki/2017)
+* [2018](https://github.com/Islandora/documentation/wiki/2018)
+* [2019](https://github.com/Islandora/documentation/wiki/2019)
+* [2020](https://github.com/Islandora/documentation/wiki/2020)
+* [2021](https://github.com/Islandora/documentation/wiki/Tech-Call-2021)
