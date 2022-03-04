@@ -14,7 +14,7 @@ This onboarding checklist is provided for the purposes of ensuring that communit
 
 ## Checklist
 
-* Added to relevant Google mailing lists, mailing lists, and document directories.
+* Added to relevant [Google mailing lists](https://github.com/Islandora/islandora-community/wiki/Google-Mailing-Lists), mailing lists, and document directories.
 * Added to Github organization and linked to repository with notes
 * Added to relevant Slack channels
 * Updated committee membership documents to reflect name and institutional affiliation
