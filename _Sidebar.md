@@ -2,3 +2,12 @@
 
 [Quick Links](https://github.com/Islandora/islandora-community/wiki#quick-links)
 
+[Onboarding Checklist](https://github.com/Islandora/islandora-community/wiki/Onboarding-Checklist)
+
+[Board of Directors](https://github.com/Islandora/islandora-community/wiki/Board-of-Directors-(BOD))
+
+[Coordinating Committee](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-(ICC))
+
+[Technical Advisory Group](https://github.com/Islandora/islandora-community/wiki/Technical-Advisory-Group-(TAG))
+
+[Maintaining this wiki](https://github.com/Islandora/islandora-community/wiki/How-to-maintain-this-wiki)
