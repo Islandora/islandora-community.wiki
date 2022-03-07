@@ -21,9 +21,9 @@ The Technical Advisory Group
 
 ## Meeting Notes
 
-* [[Current Meeting Template]]
-* [[2022]]
-* [[Past Meeting Notes]]
+* [Current Meeting Template](https://github.com/Islandora/islandora-community/wiki/TAG-Meeting-Template)
+* [2022](https://github.com/Islandora/islandora-community/wiki/Tech-Advisory-Group-(TAG)-Meetings-2022)
+* [Past Meeting Notes](https://github.com/Islandora/islandora/wiki#meetings-coordinating-committee-technical-advisory-group)
 
 ## Communications
 
