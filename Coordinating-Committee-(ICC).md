@@ -37,7 +37,7 @@ The Islandora Coordinating Committee
 
 ## Meeting Notes
 
-* [[Current Meeting Template]]
+* [Current Meeting Template](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-(ICC)-Meeting-Template)
 * [[2022]]
 * [[Past Meeting Notes]]
 
