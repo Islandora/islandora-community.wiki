@@ -8,6 +8,8 @@
 
 [Coordinating Committee](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-(ICC))
 
+[Leadership Group](https://github.com/Islandora/islandora-community/wiki/Leadership-Group-(LG))
+
 [Technical Advisory Group](https://github.com/Islandora/islandora-community/wiki/Technical-Advisory-Group-(TAG))
 
 [Maintaining this wiki](https://github.com/Islandora/islandora-community/wiki/How-to-maintain-this-wiki)
