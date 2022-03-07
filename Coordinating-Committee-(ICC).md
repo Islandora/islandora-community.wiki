@@ -38,8 +38,8 @@ The Islandora Coordinating Committee
 ## Meeting Notes
 
 * [Current Meeting Template](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-(ICC)-Meeting-Template)
-* [[2022]]
-* [[Past Meeting Notes]]
+* [2022](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-(ICC)-Meetings-2022)
+* [Past Meeting Notes](https://github.com/Islandora/islandora/wiki#meetings-coordinating-committee-technical-advisory-group)
 
 ## Communications
 * #coordinating-committee on [slack](https://docs.google.com/forms/d/e/1FAIpQLSdXbk6debcNd3x9ASQEI7FWA3rall7vCfAVKCQQMaP6WGxcFQ/viewform)
