@@ -9,7 +9,7 @@
 
 **Looking for the current issue queue?** Islandora issues are available in an [Github organization level Project](https://github.com/orgs/Islandora/projects/7)
 
-** Visit the Contributing section of our Documentation to learn more about how to submit bugs and use cases**
+**Visit the Contributing section of our Documentation to learn more about how to submit bugs and use cases**
 
 ## Quick Links
 
