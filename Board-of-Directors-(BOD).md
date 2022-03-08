@@ -29,4 +29,4 @@ The Islandora Board of Directors
 ## Communications
 
 * #bod on [slack](https://docs.google.com/forms/d/e/1FAIpQLSdXbk6debcNd3x9ASQEI7FWA3rall7vCfAVKCQQMaP6WGxcFQ/viewform)
-* https://groups.google.com/g/islandora-foundation-bod 
+* Email for Google group
