@@ -10,10 +10,10 @@ The Islandora Board of Directors
 
 | Name   | Slack ID | Preferred Email |Github ID|Institution|Role|
 | ----------- | ----------- |----------- |----------- |----------- |----------- |
-|Mark Jordan (Chair)|Mark Jordan|mjordan@sfu.ca|mjordan|Simon Fraser University|
-|Donald Moses (Vice-Chair)|Donald Moses|dmoses@upei.ca|dmoses|University of Prince Edward Island|
-|Kirsta Stapelfeldt (Secretary)|kstapelfeldt|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough|Secretary|
-|Noah Smith (Treasurer)|noahwsmith|noah@born-digital.com| |Born-Digital|
+|Mark Jordan|Mark Jordan|mjordan@sfu.ca|mjordan|Simon Fraser University|Chair|
+|Donald Moses|Donald Moses|dmoses@upei.ca|dmoses|University of Prince Edward Island|Vice-Chair|
+|Kirsta Stapelfeldt|kstapelfeldt|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough|Secretary|
+|Noah Smith|noahwsmith|noah@born-digital.com| |Born-Digital|Treasurer
 
 
 ## Resources
