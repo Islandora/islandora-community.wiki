@@ -1,7 +1,7 @@
 ## Introduction
 Islandora Interest Groups are those Islandora Community Members that come together around a particular topic relevant to the Islandora ecosystem. The purpose of the interest group is to provide a forum for information exchange, mentorship and development within a limited area of interest and to report findings, submit code, documentation, recommendations as appropriate to the Islandora Coordinating Committee on matters of wider interest relating to the area of expertise. Normally the interest group will be composed of a convener to manage the ‘business’ of the group and members of the community.
 
-##Guidelines for Islandora Interest Groups
+## Guidelines for Islandora Interest Groups
 ### Establishment
 * Any Islandora Community Members (ICM) can organize an interest group.
 * An ‘official’ Islandora Interest Group (IIG) is one recognized by the Islandora Foundation, whereby ICM have submitted a proposal that includes a terms of reference for the IIG.
