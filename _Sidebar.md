@@ -12,4 +12,6 @@
 
 [Technical Advisory Group](https://github.com/Islandora/islandora-community/wiki/Technical-Advisory-Group-(TAG))
 
+[Interest Groups](https://github.com/Islandora/islandora-community/wiki/List-of-Interest-Groups)
+
 [Maintaining this wiki](https://github.com/Islandora/islandora-community/wiki/How-to-maintain-this-wiki)
