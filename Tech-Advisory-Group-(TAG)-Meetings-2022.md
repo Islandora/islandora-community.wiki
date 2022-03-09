@@ -1,6 +1,6 @@
 * [[TAG Meeting Template]]
 * [February 9, 2022](https://github.com/Islandora/islandora/wiki/February-9%2C-2022)
-* [[March 9, 2022]]
+* [[TAG: March 9, 2022]]
 * [[April 13, 2022]]
 * [[May 11, 2022]]
 * [[June 8, 2022]]
