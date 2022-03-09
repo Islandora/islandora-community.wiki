@@ -3,6 +3,7 @@
 [Quick Links](https://github.com/Islandora/islandora-community/wiki#quick-links)
 
 [Onboarding Checklist](https://github.com/Islandora/islandora-community/wiki/Onboarding-Checklist)
+  * test
 
 [Board of Directors](https://github.com/Islandora/islandora-community/wiki/Board-of-Directors-(BOD))
 
