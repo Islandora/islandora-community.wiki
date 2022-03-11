@@ -14,12 +14,13 @@ This onboarding checklist is provided for the purposes of ensuring that communit
 
 ## Checklist
 
-* Visit your [committee wiki page](https://github.com/Islandora/islandora-community/wiki#governance-groups) to find the relevant information for the steps listed below.
-* Added to relevant [Google mailing lists](https://github.com/Islandora/islandora-community/wiki/Google-Mailing-Lists), mailing lists, and document directories.
-* Added to Github organization and linked to repository with notes
-* Added to relevant Slack channels
-* Updated committee membership documents to reflect name and institutional affiliation
-* Removal of past representative for your institution (where relevant) from these channels
+* Visit your [committee wiki page](https://github.com/Islandora/islandora-community/wiki#governance-groups) to find the relevant information for the steps listed below. Each committee's page is listed in the sidebar of this wiki, indicated with a :notebook:
+* Add yourself to the committee Google mailing list, as well as the main islandora mailing list if you have not already.
+* Add yourself to your committee's document directory, listed under **Resources** - you may need to request access.
+* Add yourself to any dedicated committee channels, listed under the **Communications** section.
+* Add yourself to the islandora Github organization and linked to repository with notes
+* Update the committee's membership document(s) to reflect your name with your institutional affiliation.
+* Remove the past past representative from your institution (where relevant) from these channels.
 
 ## Contributor License Agreements
 
