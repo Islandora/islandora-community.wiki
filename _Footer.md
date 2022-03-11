@@ -1,1 +1,1 @@
-[Islandora Code of Conduct](https://www.islandora.ca/code-of-conduct)
+[islandora-community wiki](https://www.islandora.ca/code-of-conduct) · [interest groups](https://github.com/islandora-interest-groups)
