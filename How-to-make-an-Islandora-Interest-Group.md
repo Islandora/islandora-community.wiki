@@ -6,10 +6,11 @@ The purpose of the interest group is to provide a forum for information exchange
 ## Guidelines for Islandora Interest Groups
 ### Establishment
 * Any Islandora Community Members (ICM) can organize an interest group.
-* An ‘official’ Islandora Interest Group (IIG) is one recognized by the Islandora Foundation, whereby ICM have submitted a proposal that includes a [[terms of reference]] for the IIG.
+* An ‘official’ Islandora Interest Group (IIG) is one recognized by the Islandora Foundation, whereby ICM have submitted a proposal that includes a [[terms of reference]](How-to-make-an-Islandora-Interest-Group#terms-of-reference) for the IIG.
 * An IIG will have a convenor that provides leadership and manages the ‘business’ of the IIG.
 * An IIG’s terms of reference and membership will be published on the Islandora community wiki.
 * An IIG will report to the Islandora Coordinating Committee as appropriate.
+
 ### Dissolution
 The Islandora Foundation can dissolve an IIG based on the recommendation of the Islandora Coordinating Committee.
 ## Terms of reference
