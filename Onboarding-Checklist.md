@@ -12,9 +12,9 @@ This onboarding checklist is provided for the purposes of ensuring that communit
 * Preferred Email
 * Slack username
 
-## Committee Onboarding Checklist
+## Committee/Governance Group Onboarding Checklist
 
-For each step below, you will need to consult the [committee wiki page](https://github.com/Islandora/islandora-community/wiki#governance-groups) of the group you are joining, in order to find the relevant information and appropriate links. Each committee's page is listed in the sidebar of this wiki, indicated with a :notebook:
+For each step below, you will need to consult the [governance group wiki page](https://github.com/Islandora/islandora-community/wiki#governance-groups) of the committee you are joining, in order to find the relevant information and appropriate links. Each committee's page is listed in the sidebar of this wiki, indicated with a :notebook:
 
 * Add yourself to the committee Google mailing list, as well as the main islandora mailing list if you have not already.
 * Add yourself to your committee's document directory, listed under **Resources** - you may need to request access.
