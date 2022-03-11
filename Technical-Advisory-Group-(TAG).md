@@ -11,7 +11,7 @@ The Technical Advisory Group
 | ----------- | ----------- |----------- |----------- |
 | Rosie Le Faive | rlefaive@upei.ca |rosiel|University of Prince Edward Island|
 | Willow Gillingham | willow@born-digital.com |wgilling|Born Digital|
-| Don Richards| highlander411@gmail.com |DonRichards|Institution|
+| Don Richards| highlander411@gmail.com |DonRichards|Lyrasis|
 | Seth Shaw| seth.shaw@unlv.edu |seth-shaw-unlv|University of Nevada, Las Vegas|
 
 ## Resources
