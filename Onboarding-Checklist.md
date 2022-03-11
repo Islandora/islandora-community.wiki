@@ -14,6 +14,7 @@ This onboarding checklist is provided for the purposes of ensuring that communit
 
 ## Checklist
 
+* Visit your [committee wiki page](https://github.com/Islandora/islandora-community/wiki#governance-groups) to find the relevant information for the steps listed below.
 * Added to relevant [Google mailing lists](https://github.com/Islandora/islandora-community/wiki/Google-Mailing-Lists), mailing lists, and document directories.
 * Added to Github organization and linked to repository with notes
 * Added to relevant Slack channels
