@@ -17,7 +17,7 @@ The Technical Advisory Group
 ## Resources
 
 * [[Technical Advisory Group Terms of Reference]]
-* [TAG Google Drive Folder]
+* [TAG Google Drive Folder](https://drive.google.com/drive/folders/1ZDDfcuAckXPRT8M0TqWyvgFGiCXhYYbV?usp=sharing)
 
 ## Meeting Notes
 
