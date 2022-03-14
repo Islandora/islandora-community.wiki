@@ -1,8 +1,8 @@
 [Quick Link to a Wiki Search in Github](https://github.com/search/advanced?r=Islandora%2Fislandora-community&type=Wikis)
 
 [Quick Links](https://github.com/Islandora/islandora-community/wiki#quick-links)
-  * [**Open Tech Call Meeting Minutes**](https://github.com/Islandora/islandora-community/wiki/Tech-Call-Meetings-2022)
-  * [**TAG Meeting Minutes**](https://github.com/Islandora/islandora-community/wiki/Tech-Advisory-Group-(TAG)-Meetings-2022)
+[**Open Tech Call Meeting Minutes**](https://github.com/Islandora/islandora-community/wiki/Tech-Call-Meetings-2022)
+[**TAG Meeting Minutes**](https://github.com/Islandora/islandora-community/wiki/Tech-Advisory-Group-(TAG)-Meetings-2022)
 
 [Onboarding Checklist](https://github.com/Islandora/islandora-community/wiki/Onboarding-Checklist)
 
