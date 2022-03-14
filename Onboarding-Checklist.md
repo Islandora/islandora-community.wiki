@@ -5,7 +5,11 @@ This onboarding checklist is provided for the purposes of ensuring that communit
 * [Code of Conduct](https://www.islandora.ca/code-of-conduct)
 * [Islandora Communication Channels 101](https://docs.google.com/document/d/11A0H03Q7WOJMcb6W7UJZuoqMHVcyjUxxJ4Ekn_9IZuY/edit?usp=sharing)
 
-## Credentials required:
+## General Onboarding
+
+To start getting involved in the Islandora community, you will want to join the general Slack, Github, and Google channels. 
+
+### Credentials required
 
 * Github ID
 * Google Email
