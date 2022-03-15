@@ -3,12 +3,10 @@
 * Topics Roster [L10 Document](https://docs.google.com/spreadsheets/d/1_1Qpd1pF42CxCSFniW-ZysHzi4yVePvQ2I4gZzbaLKE/edit#gid=69632518)
 * [Islandora Coordinating Committee Google Drive Folder](https://drive.google.com/drive/folders/17zssKTB3EAcrIfaBJLBBZ9Of0mRUTUnt?usp=sharing) 
 
-## Chair:
-## Notes: 
-
 ## Attending: 
 
 [please add attendees]
+[indicate Chair, notes]
 
 # Agenda
  
