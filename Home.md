@@ -22,6 +22,7 @@
 * [[Google Mailing Lists]]
 * [Slack Organization](https://islandora.slack.com/) - use the [signup form](https://forms.gle/uBu9ZQsUkQsx7j1a6) to join.
 * [[Github Organizations]]
+* [[Contributor License Agreements]]
 
 ## Open Meetings
 
