@@ -1,6 +1,6 @@
 See also: https://docs.google.com/document/d/13lq1kn7yV3h3DhrcBuryqwm7FJML44ccwhDY7EhsY5U/edit
 
-The following are two TAG Terms of Reference documents from the archived wiki, indicated by their last edit date - we are not sure which one is most current.
+The following are two TAG Terms of Reference documents taken from the archived /islandora wiki, indicated by their last edit date - we are not sure which one is most current.
 
 # Last Updated Jan 2020
 
