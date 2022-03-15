@@ -1,3 +1,6 @@
+![Islandoro logo](https://assets.website-files.com/618eb1b213a102afa83e260d/61b376b9f04ddd1f0da90edf_logo-islandora.svg)
+
+# Welcome to the islandora-community wiki!
 
 **The Islandora Community Wiki** contains supporting documentation, meeting notes, and the Islandora Roadmap. This wiki is co-edited and maintained by Islandora community members. See more at [[how to maintain this wiki]].
 
