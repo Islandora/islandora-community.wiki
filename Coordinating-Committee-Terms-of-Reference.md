@@ -1,5 +1,7 @@
 This group was formerly known as the Islandora Roadmap Committee. 
-These Terms of Reference are currently under revision. See [draft revisions](https://docs.google.com/document/d/10esZuijNKsb2KKvt3d96mzRpMGrb8aHY16dzONnPwFg/edit?usp=sharing)
+These Terms of Reference are currently under revision. 
+
+See [draft revisions](https://docs.google.com/document/d/10esZuijNKsb2KKvt3d96mzRpMGrb8aHY16dzONnPwFg/edit?usp=sharing)
 
 ## Purpose
 The Coordinating Committee operates under the [Islandora Foundation’s Bylaws](https://islandora.ca/if/bylaws) - specifically Bylaw 35. Committees, which states:
