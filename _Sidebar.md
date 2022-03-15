@@ -24,3 +24,4 @@
 
 Resources
   * [CLAs](Contributor-License-Agreements)
+  * [Sandbox login](https://github.com/Islandora/documentation/wiki/Sandbox.Islandora.ca-online-credentials)
