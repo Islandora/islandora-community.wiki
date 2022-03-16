@@ -49,3 +49,6 @@
 * [[November 30, 2022]]
 * [[December 7, 2022]]
 * [[December 14, 2022]]
+
+
+To see archives from Tech Calls from previous years, view the [archived wiki](https://github.com/Islandora/documentation/wiki).
