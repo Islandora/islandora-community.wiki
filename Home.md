@@ -53,6 +53,14 @@ Interest groups form on any topic of interest, and are given the first right of 
 
 ## Resources (work in progress)
 * [Use Case template from archived documentation wiki](https://github.com/Islandora/documentation/wiki/Use-Case-template)
+* Islandora Committers
+* Pilot Projects
+
+### Developer Resources
+
+* http://composer.json.jolicode.com/
+* http://befused.com/drupal/first-drupal8-module
+* https://getcomposer.org/doc/articles/troubleshooting.md
 
 ## Reorg spreadsheets
 
