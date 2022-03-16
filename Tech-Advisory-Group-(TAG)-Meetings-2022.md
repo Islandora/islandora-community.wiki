@@ -10,3 +10,5 @@
 * [[TAG: October 12, 2022]]
 * [[TAG: November 9, 2022]]
 * [[TAG: December 14, 2022]]
+
+For more information on Monthly Tag Meetings, click [here](Monthly-TAG-Meetings)
