@@ -2,10 +2,6 @@
 
 [Quick Links](https://github.com/Islandora/islandora-community/wiki#quick-links)
 
-[**Open Tech Call Meeting Minutes**](https://github.com/Islandora/islandora-community/wiki/Tech-Call-Meetings-2022)
-
-[**TAG Meeting Minutes**](https://github.com/Islandora/islandora-community/wiki/Tech-Advisory-Group-(TAG)-Meetings-2022)
-
 [Onboarding Checklist](https://github.com/Islandora/islandora-community/wiki/Onboarding-Checklist)
 
 [:notebook: Board of Directors](https://github.com/Islandora/islandora-community/wiki/Board-of-Directors-(BOD))
@@ -20,7 +16,10 @@
 
 [Maintaining this wiki](https://github.com/Islandora/islandora-community/wiki/How-to-maintain-this-wiki)
 
-[Islandora Community Calendar](https://calendar.google.com/calendar/embed?src=96s6v709n719hapqtt9m8vj588%40group.calendar.google.com&ctz=America%2FToronto)
+Meetings
+  * [Islandora Community Calendar](https://calendar.google.com/calendar/embed?src=96s6v709n719hapqtt9m8vj588%40group.calendar.google.com&ctz=America%2FToronto)
+  * [**Open Tech Call Meeting Minutes**](https://github.com/Islandora/islandora-community/wiki/Tech-Call-Meetings-2022)
+  * [**TAG Meeting Minutes**](https://github.com/Islandora/islandora-community/wiki/Tech-Advisory-Group-(TAG)-Meetings-2022)
 
 Resources
   * [CLAs](Contributor-License-Agreements)
