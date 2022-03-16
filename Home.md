@@ -51,6 +51,9 @@ Interest groups form on any topic of interest, and are given the first right of 
 * [[How to make an Islandora Interest Group]]
 * [Islandora Interest Group Github Organization](https://github.com/islandora-interest-groups)
 
+## Resources (work in progress)
+* (Use Case template from archived documentation wiki)[https://github.com/Islandora/documentation/wiki/Use-Case-template]
+
 ## Reorg spreadsheets
 
 https://docs.google.com/document/d/1DliUb5aBuUODOpZvqIemJWVSIlakAXQOTDBpOTURRyc/edit
