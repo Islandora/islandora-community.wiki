@@ -50,5 +50,5 @@
 * [[December 7, 2022]]
 * [[December 14, 2022]]
 
-
+For more information on Tech Call Meetings, click [here](Weekly-Open-Tech-Call).
 To see archives from Tech Calls from previous years, view the [archived wiki](https://github.com/Islandora/documentation/wiki).
