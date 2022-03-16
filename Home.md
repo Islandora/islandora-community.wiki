@@ -54,6 +54,7 @@ Interest groups form on any topic of interest, and are given the first right of 
 
 ## Resources (work in progress)
 * [Use Case template from archived documentation wiki](https://github.com/Islandora/documentation/wiki/Use-Case-template)
+* [Bug Report Template from archied documentation wiki](https://github.com/Islandora/documentation/wiki/Bug-Report-Template)
 
 ### Developer Resources
 
