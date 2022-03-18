@@ -12,5 +12,8 @@ Reach out to xxxxxx
 
 ## Current Members 
 
-| Name   | Slack ID | Preferred Email |Github ID|Institution|
-| ----------- | ----------- |----------- |----------- |----------- |
+| Name   | Preferred Email |Github ID|Institution|
+| ----------- | ----------- |----------- |----------- |
+| Melissa Anez | melissa.anez@lyrasis.org | manez | LYRASIS |
+| Yamil Suarez | ysuarez@berklee.edu | ysuarez | Berklee College |
+| Mirko Hanke | Mirko.Hanke@austin.utexas.edu | eldonquijote | University of Texas at Austin |
