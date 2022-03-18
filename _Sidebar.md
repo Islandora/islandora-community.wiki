@@ -2,6 +2,7 @@
 
 [Onboarding Checklist](https://github.com/Islandora/islandora-community/wiki/Onboarding-Checklist)
 
+Committees/Groups
 [:notebook: Board of Directors](https://github.com/Islandora/islandora-community/wiki/Board-of-Directors-(BOD))
 
 [:notebook: Coordinating Committee](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-(ICC))
@@ -15,9 +16,9 @@
 [Maintaining this wiki](https://github.com/Islandora/islandora-community/wiki/How-to-maintain-this-wiki)
 
 Meetings
-  * [[**Weekly Open Tech Call**]]
-  * [[**Monthly TAG Meetings**]]
-  * [[Monthly Open Meetings]]
+  * [[Weekly Open Tech Call]]
+  * [[Monthly TAG Meetings]]
+  * **[[Monthly Open Meetings]]**
   * [[Bimonthly Islandora Coordinating Committee Meetings]]
   * see the [Islandora Community Calendar](https://calendar.google.com/calendar/embed?src=96s6v709n719hapqtt9m8vj588%40group.calendar.google.com&ctz=America%2FToronto) for more event listings
 
