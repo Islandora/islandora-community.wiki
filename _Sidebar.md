@@ -15,9 +15,10 @@
 [Maintaining this wiki](https://github.com/Islandora/islandora-community/wiki/How-to-maintain-this-wiki)
 
 Meetings
-  * [**Weekly Open Tech Call**](https://github.com/Islandora/islandora-community/wiki/Weekly-Open-Tech-Call)
-  * [**Monthly Tech Advisory Group Meetings**](https://github.com/Islandora/islandora-community/wiki/Monthly-TAG-Meetings)
-  * [**Monthly Open Meetings**](https://github.com/Islandora/islandora-community/wiki/Monthly-Open-Meetings)
+  * [[**Weekly Open Tech Call**]]
+  * [[**Monthly TAG Meetings**]]
+  * [[**Monthly Open Meetings**]]
+  * [[Bimonthly Islandora Coordinating Committee Meetings]]
   * see the [Islandora Community Calendar](https://calendar.google.com/calendar/embed?src=96s6v709n719hapqtt9m8vj588%40group.calendar.google.com&ctz=America%2FToronto) for more event listings
 
 Resources
