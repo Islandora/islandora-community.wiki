@@ -3,15 +3,16 @@
 [Onboarding Checklist](https://github.com/Islandora/islandora-community/wiki/Onboarding-Checklist)
 
 Committees/Groups
-[:notebook: Board of Directors](https://github.com/Islandora/islandora-community/wiki/Board-of-Directors-(BOD))
 
-[:notebook: Coordinating Committee](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-(ICC))
+  [:notebook: Board of Directors](https://github.com/Islandora/islandora-community/wiki/Board-of-Directors-(BOD))
 
-[:notebook: Leadership Group](https://github.com/Islandora/islandora-community/wiki/Leadership-Group-(LG))
+  [:notebook: Coordinating Committee](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-(ICC))
 
-[:notebook: Technical Advisory Group](https://github.com/Islandora/islandora-community/wiki/Technical-Advisory-Group-(TAG))
+  [:notebook: Leadership Group](https://github.com/Islandora/islandora-community/wiki/Leadership-Group-(LG))
 
-[:books: Interest Groups](https://github.com/Islandora/islandora-community/wiki/List-of-Interest-Groups)
+  [:notebook: Technical Advisory Group](https://github.com/Islandora/islandora-community/wiki/Technical-Advisory-Group-(TAG))
+
+  [:books: Interest Groups](https://github.com/Islandora/islandora-community/wiki/List-of-Interest-Groups)
 
 [Maintaining this wiki](https://github.com/Islandora/islandora-community/wiki/How-to-maintain-this-wiki)
 
