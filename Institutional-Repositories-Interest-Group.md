@@ -1,4 +1,7 @@
+## Introduction
+
 The purpose of the Islandora IR Interest Group is to improve the use of Islandora as an institutional repository platform.
 
 ## Communications
-* [Interest Group Github Repository](https://github.com/islandora-interest-groups/Islandora-IR-Interest-Group)
+* [Institutional Repositories Interest Group Github Repository](https://github.com/islandora-interest-groups/Islandora-IR-Interest-Group)
+* Reach out on the #irig channel in the Islandora Slack space (https://www.islandora.ca/community)
