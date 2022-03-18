@@ -6,9 +6,10 @@ The purpose of the Islandora Documentation Interest Group is to coordinate the c
 
 [Documentation Interest Group Repository](https://github.com/islandora-interest-groups/Islandora-Documentation-Interest-Group)
 
-## To join
+## To contact the group
 
-Reach out to xxxxxx
+* Email the Islandora community mailing list (islandora at googlegroups dot com) with [DIG] in the subject line
+* Reach out on the #documentation channel in the Islandora Slack space (https://www.islandora.ca/community)
 
 ## Current Members 
 
@@ -17,3 +18,5 @@ Reach out to xxxxxx
 | Melissa Anez | melissa.anez@lyrasis.org | manez | LYRASIS |
 | Yamil Suarez | ysuarez@berklee.edu | ysuarez | Berklee College |
 | Mirko Hanke | Mirko.Hanke@austin.utexas.edu | eldonquijote | University of Texas at Austin |
+| Rosie Le Faive | rlefaive@upei.ca | rosiel | University of Prince Edward Island |
+| Amy Blau | lauar@whitman.edu | amyrb | Islandora Collaboration Group (Whitman) |
