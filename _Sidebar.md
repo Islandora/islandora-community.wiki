@@ -6,15 +6,15 @@
 
 **Committees/Groups**
 
-  [:notebook: Board of Directors](https://github.com/Islandora/islandora-community/wiki/Board-of-Directors-(BOD))
+  :notebook: [[Board of Directors (BOD)]]
 
-  [:notebook: Coordinating Committee](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-(ICC))
+  :notebook: [[Coordinating Committee (ICC)]]
 
-  [:notebook: Leadership Group](https://github.com/Islandora/islandora-community/wiki/Leadership-Group-(LG))
+  :notebook: [[Leadership Group (LG)]]
 
-  [:notebook: Technical Advisory Group](https://github.com/Islandora/islandora-community/wiki/Technical-Advisory-Group-(TAG))
+  :notebook: [[Technical Advisory Group (TAG)]]
 
-  [:books: Interest Groups](https://github.com/Islandora/islandora-community/wiki/List-of-Interest-Groups)
+  :books: [[List of Interest Groups]]
 
 **Meetings**
   * **[[Weekly Open Tech Call]]**
@@ -24,6 +24,7 @@
   * see the [Islandora Community Calendar](https://calendar.google.com/calendar/embed?src=96s6v709n719hapqtt9m8vj588%40group.calendar.google.com&ctz=America%2FToronto) for more event listings
 
 **Resources**
-  * [CLAs](Contributor-License-Agreements)
+  * [[Contributor License Agreements]]
+  * [[Islandora Code Committers and Ambassadors]]
   * [Sandbox login](https://github.com/Islandora/documentation/wiki/Sandbox.Islandora.ca-online-credentials)
   * [Maintaining this wiki](https://github.com/Islandora/islandora-community/wiki/How-to-maintain-this-wiki)
