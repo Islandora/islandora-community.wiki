@@ -104,7 +104,7 @@ If they accept, then do:
 2. Add to Committer team of GitHub Islandora-Labs organization 
 3. Add to islandora-committers google-group
 4. Add to committers wiki page: Islandora Committers (this page)
-5. Announce the new committer to main community google list.
+5. Announce the new committer ([templates/committerAnnounce.txt](https://raw.githubusercontent.com/Islandora/documentation/master/docs/contributing/templates/committerAnnounce.txt)) to [main community google list](https://groups.google.com/g/islandora).
 
 # Islandora Ambassadors
 
