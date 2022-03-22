@@ -4,13 +4,19 @@
 
 **The Islandora Community Wiki** contains: 
 
-* the [[Onboarding Checklist]]
-* information on group meetings, where to find them, and accompanying meeting minutes
-* the Islandora [[Roadmap]]
-* the [[list of interest groups]] and their accompanying information pages, as well as the [[Interest Group Toolkit]] with information on how to create an interest group
-* resources for developers and for non-developers, including [[Contributor License Agreements]]
-* information on other islandora github organizations
-* information on [[how to maintain this wiki]]
+* important **informational documents**, including the
+  * [[Onboarding Checklist]]
+  * Islandora [[Roadmap]]
+  * [[Contributor License Agreements]]
+  * List of islandora [[Github Organizations]]
+  * List of islandora [[Google Mailing Lists]]
+* information on [**governance groups**](#Governance-groups) **and meetings**, where to find them, and accompanying meeting minutes
+  * [[Weekly Open Tech Call]]
+  * [[Monthly TAG Meetings]]
+  * [[Monthly Open Meetings]]
+  * [[Bimonthly Islandora Coordinating Committee Meetings]]
+* the **[[List of Interest Groups]]**, with links to individual interest group pages with further information
+  * see [[How to make an Islandora Interest Group]] and the [[Interest Group Toolkit]] for information on how to create an interest group
 
 By participating in the Islandora community, you agree to abide by the [Code of Conduct](https://www.islandora.ca/code-of-conduct), which is maintained by the [Islandora Coordinating Committee](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-%28ICC%29). 
 
