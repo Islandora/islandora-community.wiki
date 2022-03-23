@@ -2,23 +2,18 @@
 
 # Welcome to the islandora-community wiki!
 
-**The Islandora Community Wiki** contains: 
-
-* important **informational documents**, including the
-  * [[Onboarding Checklist]]
-  * Islandora [[Roadmap]]
-  * [[Contributor License Agreements]]
-  * List of islandora [[Github Organizations]]
-  * List of islandora [[Google Mailing Lists]]
-* information on [**governance groups**](#Governance-groups) **and meetings**, where to find them, and accompanying meeting minutes
-  * [[Weekly Open Tech Call]]
-  * [[Monthly TAG Meetings]]
-  * [[Monthly Open Meetings]]
-  * [[Bimonthly Islandora Coordinating Committee Meetings]]
-* the **[[List of Interest Groups]]**, with links to individual interest group pages with further information
-  * see [[How to make an Islandora Interest Group]] and the [[Interest Group Toolkit]] for information on how to create an interest group
-
 By participating in the Islandora community, you agree to abide by the [Code of Conduct](https://www.islandora.ca/code-of-conduct), which is maintained by the [Islandora Coordinating Committee](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-%28ICC%29). 
+
+## Islandora Quick Links
+
+* [[Onboarding Checklist]]
+* [Website](http://islandora.ca/)
+* [[Roadmap]]
+* [Community Event Calendar](https://calendar.google.com/calendar/u/0/embed?src=96s6v709n719hapqtt9m8vj588@group.calendar.google.com&ctz=America/Halifax)
+* [[Github Organizations]]
+* [[Google Mailing Lists]]
+* [Slack Organization](https://islandora.slack.com/) - use the [signup form](https://forms.gle/uBu9ZQsUkQsx7j1a6) to join.
+* [[Contributor License Agreements]]
 
 **Looking for Islandora documentation?** Islandora documentation is published as Github pages. You can visit the [documentation site](https://islandora.github.io/documentation/), or explore the [Documentation's supporting repository](https://github.com/Islandora/documentation/). 
 
@@ -28,34 +23,21 @@ By participating in the Islandora community, you agree to abide by the [Code of 
 
 **Visit the [Contributing section of our Documentation](https://islandora.github.io/documentation/contributing/CONTRIBUTING/) to learn more about how to submit bugs and use cases.**
 
-## Quick Links
+## Governance groups
 
-* [Website](http://islandora.ca/)
-* [[Roadmap]]
-* [Community Event Calendar](https://calendar.google.com/calendar/u/0/embed?src=96s6v709n719hapqtt9m8vj588@group.calendar.google.com&ctz=America/Halifax)
-* [[Google Mailing Lists]]
-* [Slack Organization](https://islandora.slack.com/) - use the [signup form](https://forms.gle/uBu9ZQsUkQsx7j1a6) to join.
-* [[Github Organizations]]
-* [[Contributor License Agreements]]
+Islandora’s governance groups collaborate to maintain the code and community and set their direction, as well as manage events and meetings in the Islandora community. Membership in the governance groups emerges from a demonstrated commitment to Islandora through substantial volunteer work and/or [**Islandora Membership**](https://www.islandora.ca/support-islandora).
 
-## Open Meetings
+Find the governance groups listed below, with **accompanying meeting information** indicated with a 📆 . Islandora’s meetings are community-coordinated and open to anybody interested in or currently working with Islandora (unless otherwise indicated).
 
-Islandora’s open meetings are community-coordinated meetings open to anybody interested in or currently working with Islandora. 
-
-* [[Weekly Open Tech Call]]
-* [[Monthly TAG Meetings]]
-* [[Monthly Open Meetings]]
-
-
-## Governance Groups
-
-Islandora’s governance groups collaborate to maintain the code and community and set their direction, as well as manage events and meetings in the Islandora community. Membership in the governance groups emerges from a demonstrated commitment to Islandora through substantial volunteer work and/or **Islandora Membership**.
-
-* [[Technical Advisory Group (TAG)]]
-* [[Coordinating Committee (ICC)]]
-* [[Leadership Group (LG)]]
-* [[Board of Directors (BOD)]]
-* [[Islandora Code Committers and Ambassadors]]
+  * [[Islandora Code Committers and Ambassadors]]
+  * [[Technical Advisory Group (TAG)]]
+    * 📆 [[Weekly Open Tech Call]]
+    * 📆 [[Monthly TAG Meetings]]
+  * [[Coordinating Committee (ICC)]]
+    * 📆 [[Monthly Open Meetings]] 
+    * 📆 [[Bimonthly Islandora Coordinating Committee Meetings]] (only ICC members)
+  * [[Leadership Group (LG)]]
+  * [[Board of Directors (BOD)]]
 
 ## Interest Groups
 
