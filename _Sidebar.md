@@ -1,5 +1,7 @@
 [Quick Link to a Wiki Search in Github](https://github.com/search/advanced?r=Islandora%2Fislandora-community&type=Wikis)
 
+🏠 [Home](https://github.com/Islandora/islandora-community/wiki)
+
 [[Onboarding Checklist]]
 
 [[Roadmap]]
