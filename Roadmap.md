@@ -4,13 +4,13 @@ The ILG holds responsibility for defining an effective Roadmap document format, 
 
 Over 2022, Islandora commits to supporting the community in a smooth transition to the next generation of our software, and building on substantial work done in recent months for the development of the community and our feature-rich, forward-facing codebase. 
 
-## Q1 (to end March)
+## Q1 (to end April)
 * Complete tweaks to standard experience (production release for Docker/Ansible) 
-* New Islandora.ca Website Launch 
-* Islandora AGM 
+* New Islandora.ca Website Launch ✅ 
+* Islandora AGM ✅ 
 * Reorganize Github Wikis 
   * Complete migration and communicate about the change
-* Finalize Roadmap working document and update process
+* Finalize Roadmap working document and update process 
 
 ## Q2 (to end June)
 * End-user documentation sprint (Coordinated by Islandora Intern, based on “standard experience” sandbox)
