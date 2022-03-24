@@ -11,11 +11,11 @@ For all looking to  get involved in the Islandora community, you will want to jo
 
 ### Basic credentials required
 
-* You will use your **Github ID** to add yourself to the main [islandora repository](https://github.com/Islandora/islandora) on Github.
+* You will use your **Github** ID to add yourself to the main [islandora repository](https://github.com/Islandora/islandora) on Github.
   * see [[Github Organizations]]
-* By using a **Google Email**, you can RSVP to Islandora event directly
-  * see the [Islandora Community Calendar]
-* Add yourself to [**Islandora Google Group**/Mailing list](https://groups.google.com/g/islandora)
+* By using a **Google** Email, you can RSVP to Islandora event directly
+  * see the [Islandora Community Calendar](https://calendar.google.com/calendar/embed?src=96s6v709n719hapqtt9m8vj588%40group.calendar.google.com&ctz=America%2FToronto)
+* Add yourself to [Islandora **Google Group/Mailing List**](https://groups.google.com/g/islandora)
 * Join the Islandora **Slack** [using this form](https://docs.google.com/forms/d/e/1FAIpQLSdXbk6debcNd3x9ASQEI7FWA3rall7vCfAVKCQQMaP6WGxcFQ/viewform)
 
 ## Committee/Governance Group Onboarding Checklist
