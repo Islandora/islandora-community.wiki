@@ -21,12 +21,15 @@ The Technical Advisory Group
 
 ## Meeting Notes
 
+### [[Weekly Open Tech Call]]
+* [Current Meeting Template](https://github.com/Islandora/islandora-community/wiki/Weekly-Tech-Call-Current-Template)
+* [2022](https://github.com/Islandora/islandora-community/wiki/Tech-Call-Meetings-2022)
+* [Past Meeting Notes](https://github.com/Islandora/documentation/wiki/#archived-islandora-tech-calls)
+
 ### [[Monthly TAG Meetings]]
 * [Current Meeting Template](https://github.com/Islandora/islandora-community/wiki/TAG-Meeting-Template)
 * [2022](https://github.com/Islandora/islandora-community/wiki/Tech-Advisory-Group-(TAG)-Meetings-2022)
 * [Past Meeting Notes](https://github.com/Islandora/islandora/wiki#meetings-coordinating-committee-technical-advisory-group)
-
-### [[Weekly Open Tech Call]]
 
 ## Communications
 
