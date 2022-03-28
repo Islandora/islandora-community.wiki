@@ -6,16 +6,16 @@ Islandora Interest Groups are gatherings of Islandora community members who come
 * [[Documentation Interest Group]]
 * [[Metadata Interest Group]]
 * [[Institutional Repositories Interest Group]]
-* [[Multi-Tenancy Interest Group]]
 * [[Security Interest Group]]
 
 ## Past Interest Groups & Interest Groups on Hiatus
 
 * [[Archival Interest Group]]
 * [[Dev-Ops Interest Group]]
-* [[GIS Interest Group]]
 * [[Fedora 4 Interest Group]]
+* [[GIS Interest Group]]
+* [[ISLE Interest Group]]
+* [[Multi-Tenancy Interest Group]]
 * [[Oral Histories Interest Group]]
 * [[Preservation Interest Group]]
 * [[User Interface Interest Group]]
-* [[ISLE Interest Group]]
