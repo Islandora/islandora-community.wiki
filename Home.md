@@ -55,16 +55,15 @@ Interest groups form on any topic of interest, and are given the first right of 
 * [Sandbox login](https://github.com/Islandora/documentation/wiki/Sandbox.Islandora.ca-online-credentials)
 * [Maintaining this wiki](https://github.com/Islandora/islandora-community/wiki/How-to-maintain-this-wiki)
 
-* [Use Case template from archived documentation wiki](https://github.com/Islandora/documentation/wiki/Use-Case-template)
-* [Bug Report Template from archied documentation wiki](https://github.com/Islandora/documentation/wiki/Bug-Report-Template)
+* [Use Case template](https://github.com/Islandora/documentation/wiki/Use-Case-template) (from archived documentation wiki)
+* [Bug Report Template](https://github.com/Islandora/documentation/wiki/Bug-Report-Template) (from archived documentation wiki)
 
 ### Developer Resources
 
 * http://composer.json.jolicode.com/
 * http://befused.com/drupal/first-drupal8-module
 * https://getcomposer.org/doc/articles/troubleshooting.md
-
-* ?[Setting up CLAW Vagrant w Xdebug](https://github.com/Islandora/documentation/wiki/Setting-up-CLAW-Vagrant-w-Xdebug)
+* [Setting up CLAW Vagrant w Xdebug](https://github.com/Islandora/documentation/wiki/Setting-up-CLAW-Vagrant-w-Xdebug) (from archived documentation wiki)
 
 ## Reorg spreadsheets
 
