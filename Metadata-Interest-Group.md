@@ -8,7 +8,7 @@ The purpose of the IMIG is to investigate and provide metadata solutions that he
 
 To [become a participant, click here!](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group#become-a-participant)
 
-## Current Convenors 
+## Current Conveners 
 
 | Name   | Preferred Email |Github ID|Institution|
 | ----------- | ----------- |----------- |----------- |
