@@ -54,7 +54,7 @@ Interest groups form on any topic of interest, and are given the first right of 
 * [[Islandora Code Committers and Ambassadors]]
 * [Sandbox login](https://github.com/Islandora/documentation/wiki/Sandbox.Islandora.ca-online-credentials)
 * [Maintaining this wiki](https://github.com/Islandora/islandora-community/wiki/How-to-maintain-this-wiki)
-
+* [[Current membership and membership levels]]
 * [Use Case template](https://github.com/Islandora/documentation/wiki/Use-Case-template) (from archived documentation wiki)
 * [Bug Report Template](https://github.com/Islandora/documentation/wiki/Bug-Report-Template) (from archived documentation wiki)
 
