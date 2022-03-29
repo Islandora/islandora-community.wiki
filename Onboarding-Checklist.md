@@ -24,7 +24,6 @@ For each step below, you will need to consult the [governance group wiki page](h
 
 * Add yourself to your committee's Google mailing list, as well as any additional channels listed under the **Communications** section.
 * Add yourself to your committee's document directory, listed under **Resources** - you may need to request access.
-* Add yourself to any dedicated committee channels, listed under the **Communications** section.
 * Add yourself to the islandora Github organization and linked to repository with notes
 * Update the committee's membership document(s) to reflect your name with your institutional affiliation and contact details (email, github username).
   * Check that these changes are applied on both your committee's github page as well as the committee Google doc.
