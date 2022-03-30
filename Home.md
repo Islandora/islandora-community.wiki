@@ -5,16 +5,22 @@
 By participating in the Islandora community, you agree to abide by the [Code of Conduct](https://www.islandora.ca/code-of-conduct), which is maintained by the [Islandora Coordinating Committee](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-%28ICC%29). 
 
 ## Islandora Quick Links
-
-* [[Onboarding Checklist]]
 * [Website](http://islandora.ca/)
-* [[Roadmap]]
 * [Community Event Calendar](https://calendar.google.com/calendar/u/0/embed?src=96s6v709n719hapqtt9m8vj588@group.calendar.google.com&ctz=America/Halifax)
+* [Slack Organization](https://islandora.slack.com/) - use the [signup form](https://forms.gle/uBu9ZQsUkQsx7j1a6) to join!
+
+### Important pages in this wiki
+* [[Onboarding Checklist]]
+* [[Roadmap]]
 * [[Github Organizations]]
 * [[Google Mailing Lists]]
-* [Slack Organization](https://islandora.slack.com/) - use the [signup form](https://forms.gle/uBu9ZQsUkQsx7j1a6) to join.
-* [[Contributor License Agreements]]
 
+#### Reference pages
+* [[Contributor License Agreements]]
+* [[Islandora Code Committers and Ambassadors]]
+* [[Current membership and membership levels]]
+
+### Other islandora Github organizations
 **Looking for Islandora documentation?** Islandora documentation is published as Github pages. You can visit the [documentation site](https://islandora.github.io/documentation/), or explore the [Documentation's supporting repository](https://github.com/Islandora/documentation/). 
 
 **Looking to talk deployment and devops?** You may be looking for the [Islandora Dev-Ops Github Organization](https://github.com/islandora-devops).
@@ -50,11 +56,8 @@ Interest groups form on any topic of interest, and are given the first right of 
 
 ## Resources (work in progress)
 
-* [[Contributor License Agreements]]
-* [[Islandora Code Committers and Ambassadors]]
 * [Sandbox login](https://github.com/Islandora/documentation/wiki/Sandbox.Islandora.ca-online-credentials)
 * [Maintaining this wiki](https://github.com/Islandora/islandora-community/wiki/How-to-maintain-this-wiki)
-* [[Current membership and membership levels]]
 * [Use Case template](https://github.com/Islandora/documentation/wiki/Use-Case-template) (from archived documentation wiki)
 * [Bug Report Template](https://github.com/Islandora/documentation/wiki/Bug-Report-Template) (from archived documentation wiki)
 
