@@ -18,6 +18,7 @@ Over 2022, Islandora commits to supporting the community in a smooth transition 
 * Modularizing Islandora Defaults and consider a Solution-Pack-like wrapper for functionality
 * Launch “Islandora Ambassadors” Program
 * Run a comprehensive migration training and support event that provides documentation and examples of migration strategies for both new and existing users coming from 7.x.
+* Automate Sandbox maintenance and upkeep processes.
 
 ## Q3 (to end September)
 * Sprint for Release of Drupal 10
