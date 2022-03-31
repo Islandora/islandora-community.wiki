@@ -21,13 +21,13 @@ By participating in the Islandora community, you agree to abide by the [Code of 
 * [[Current membership and membership levels]]
 
 ### Other islandora Github organizations
-**Looking for Islandora documentation?** Islandora documentation is published as Github pages. You can visit the [documentation site](https://islandora.github.io/documentation/), or explore the [Documentation's supporting repository](https://github.com/Islandora/documentation/). 
+&#8594; **Looking for Islandora documentation?** Islandora documentation is published as Github pages. You can visit the [documentation site](https://islandora.github.io/documentation/), or explore the [Documentation's supporting repository](https://github.com/Islandora/documentation/). 
 
-**Looking to talk deployment and devops?** You may be looking for the [Islandora Dev-Ops Github Organization](https://github.com/islandora-devops).
+&#8594; **Looking to talk deployment and devops?** You may be looking for the [Islandora Dev-Ops Github Organization](https://github.com/islandora-devops).
 
-**Looking for the current issue queue?** Islandora issues are available in an [Github organization level Project](https://github.com/orgs/Islandora/projects/7)
+&#8594; **Looking for the current issue queue?** Islandora issues are available in an [Github organization level Project](https://github.com/orgs/Islandora/projects/7).
 
-**Visit the [Contributing section of our Documentation](https://islandora.github.io/documentation/contributing/CONTRIBUTING/) to learn more about how to submit bugs and use cases.**
+&#8594; **Visit the [Contributing section of our Documentation](https://islandora.github.io/documentation/contributing/CONTRIBUTING/) to learn more about how to submit bugs and use cases.**
 
 ## Governance groups
 
