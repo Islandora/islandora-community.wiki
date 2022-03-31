@@ -1,4 +1,4 @@
-Islandora manages the following Github organizations
+Islandora manages the following Github organizations:
 
 | Name (Link)|About|
 | -----------|-----------|
