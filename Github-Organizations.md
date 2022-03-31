@@ -10,3 +10,5 @@ Islandora manages the following Github organizations
 
 
 ## How to join
+
+If you would like to join an islandora Github organization but have not been added, please reach out on the [islandora Slack](http://Islandora.slack.com). If you have not already joined, the form to do so can be found [at this link](https://forms.gle/uBu9ZQsUkQsx7j1a6).
