@@ -1,6 +1,11 @@
+## About
+
 Anybody can come to a weekly tech call, and can contribute to the agenda. If you have submitted an issue or pull request, please try to come to an open tech call meeting to answer questions or respond to feedback about your issue. Information for how to join is provided in the agenda. 
 
+**Find current meeting minutes here:**
 * [[Tech Call Meetings 2022]]
+
+## Archived
 
 Notes from prior to 2022 are hosted in the [Documentation Wiki](https://github.com/Islandora/documentation/wiki) at the links below.
 * [Tech Call Meetings 2015](https://github.com/Islandora/documentation/wiki/2015)
