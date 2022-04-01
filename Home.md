@@ -67,8 +67,3 @@ Interest groups form on any topic of interest, and are given the first right of 
 * http://befused.com/drupal/first-drupal8-module
 * https://getcomposer.org/doc/articles/troubleshooting.md
 * [Setting up CLAW Vagrant w Xdebug](https://github.com/Islandora/documentation/wiki/Setting-up-CLAW-Vagrant-w-Xdebug) (from archived documentation wiki)
-
-## Reorg spreadsheets
-
-https://docs.google.com/document/d/1DliUb5aBuUODOpZvqIemJWVSIlakAXQOTDBpOTURRyc/edit
-https://docs.google.com/spreadsheets/d/1ur2qA2j2Sl9LTi31_vDugzxu8tPLouq_wsZMv2ZeE6E/edit#gid=1247797796
