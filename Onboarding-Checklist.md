@@ -18,7 +18,7 @@ For all looking to  get involved in the Islandora community, you will want to jo
 * Add yourself to the [Islandora Google Group/Mailing List](https://groups.google.com/g/islandora).
 * Join the Islandora **Slack** [using this form](https://docs.google.com/forms/d/e/1FAIpQLSdXbk6debcNd3x9ASQEI7FWA3rall7vCfAVKCQQMaP6WGxcFQ/viewform).
 
-## Committee/Governance Group Onboarding Checklist
+## Onboarding to a Governance Group/Committee
 
 For each step below, you will need to consult the [governance group wiki page](https://github.com/Islandora/islandora-community/wiki#governance-groups) of the committee you are joining, in order to find the relevant information and appropriate links. Each committee's page is listed in the sidebar of this wiki, indicated with a :notebook:
 
