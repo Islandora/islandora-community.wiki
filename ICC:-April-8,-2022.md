@@ -1,0 +1,30 @@
+
+* [ICC Membership Doc](https://docs.google.com/document/d/1V9wMQYrkgnI86o1jFdCT4Lxq72Pyff56Ug8ITQLVf-A/edit)
+* Topics Roster [L10 Document](https://docs.google.com/spreadsheets/d/1_1Qpd1pF42CxCSFniW-ZysHzi4yVePvQ2I4gZzbaLKE/edit#gid=69632518)
+* [Islandora Coordinating Committee Google Drive Folder](https://drive.google.com/drive/folders/17zssKTB3EAcrIfaBJLBBZ9Of0mRUTUnt?usp=sharing) 
+
+## Attending: 
+
+* Amy (Chair)
+* ...
+
+# Agenda
+
+* Terms of Reference
+* Code of Conduct
+* Open Meeting topics - [Suggestion form](https://docs.google.com/forms/d/1trNAwufHUFK97l4-kBsTKUWLcOWqmJgfxAwyHF9jST0/edit)
+
+## Interest Group Updates
+
+* **Metadata IG** (Rosie)
+* **IR interest group** (Bryan or Don)
+* **ISLE Interest Group** (Danny or Bryan)
+* **Documentation Interest Group** (Amy/Yamil, Melissa, or Mirko)
+ 
+## Islandora Events
+* April Open Meeting - agenda [here](https://docs.google.com/document/d/1OK4wJHzOAzVpQgUzwrhOpNhrH9eJIPDntYyYis6RRFU/edit?usp=sharing)
+
+## Action Items
+* Chair for next meeting: Amy
+ 
+# Notes
