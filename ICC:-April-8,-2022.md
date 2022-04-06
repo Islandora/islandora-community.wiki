@@ -10,8 +10,9 @@
 
 # Agenda
 
-* Terms of Reference
-* Code of Conduct
+* Review/confirm topics for April Open Meeting (agenda below under Islandora Events)
+* Terms of Reference -- are we at a point where we can vote to approve? 
+* Code of Conduct -- are we at a point where we can vote to approve?
 * Open Meeting topics - [Suggestion form](https://docs.google.com/forms/d/1trNAwufHUFK97l4-kBsTKUWLcOWqmJgfxAwyHF9jST0/edit)
 
 ## Interest Group Updates
@@ -19,7 +20,7 @@
 * **Metadata IG** (Rosie)
 * **IR interest group** (Bryan or Don)
 * **ISLE Interest Group** (Danny or Bryan)
-* **Documentation Interest Group** (Amy/Yamil, Melissa, or Mirko)
+* **Documentation Interest Group** (Yamil, Melissa, or Mirko)
  
 ## Islandora Events
 * April Open Meeting - agenda [here](https://docs.google.com/document/d/1OK4wJHzOAzVpQgUzwrhOpNhrH9eJIPDntYyYis6RRFU/edit?usp=sharing)
