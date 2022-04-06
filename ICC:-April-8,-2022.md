@@ -11,8 +11,8 @@
 # Agenda
 
 * Review/confirm topics for April Open Meeting (agenda below under Islandora Events)
-* Terms of Reference -- are we at a point where we can vote to approve? 
-* Code of Conduct -- are we at a point where we can vote to approve?
+* [Terms of Reference](https://docs.google.com/document/d/10esZuijNKsb2KKvt3d96mzRpMGrb8aHY16dzONnPwFg/edit) -- are we at a point where we can finalize and vote to approve? 
+* [Code of Conduct](https://docs.google.com/document/d/1VxyZyIFWDurlIricfDrlzvZ0F_69RPvdELA7i0HEKK4/edit) -- are we at a point where we can finalize and vote to approve?
 * Open Meeting topics - [Suggestion form](https://docs.google.com/forms/d/1trNAwufHUFK97l4-kBsTKUWLcOWqmJgfxAwyHF9jST0/edit)
 
 ## Interest Group Updates
