@@ -1,6 +1,6 @@
 ## About 
 
-Coordinating Committee members attend bimonthly (every second week) meetings.
+The Islandora Coordinating Committee Meetings are attended by members of the [Islandora Coordinating Committee (ICC)](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-%28ICC%29) bimonthly - every second week.
 
 **Find current meeting minutes here:**
 * [[Coordinating Committee (ICC) Meetings 2022]]
