@@ -25,7 +25,7 @@ By participating in the Islandora community, you agree to abide by the [Code of 
 
 &#8594; **Looking to talk deployment and devops?** You may be looking for the [Islandora Dev-Ops Github Organization](https://github.com/islandora-devops).
 
-&#8594; **Looking for the current issue queue?** The current Islandora issue queue (which gathers issues from both Islandora and Islandora-Devops repositories) can be found [here](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+user%3AIslandora-Devops).
+&#8594; **Looking for the current issue queue?** The current Islandora issue queue (which gathers issues from both Islandora and Islandora-Devops repositories) can be found [here](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+user%3AIslandora-Devops). You will need to be logged into Github to view.
 
 &#8594; **Visit the [Contributing section of our Documentation](https://islandora.github.io/documentation/contributing/CONTRIBUTING/) to learn more about how to submit bugs and use cases.**
 
