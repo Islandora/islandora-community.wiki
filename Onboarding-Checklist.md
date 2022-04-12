@@ -1,4 +1,6 @@
-This onboarding checklist is provided for the purposes of ensuring that community members (particularly in governance groups) are added to relevant channels in order to be able to do their work in the community. It also provides an overview for others who wish to understand more about how and where communication and work happens in the community.
+## About
+
+This onboarding checklist is provided for the purposes of ensuring that community members - individuals wanting to learn about contributing to Islandora for the first time, as well as members of institutions that have been appointed to governance groups - are added to relevant channels in order to be able to do their work in the community. It also provides an overview for others who wish to understand more about how and where work happens in the community.
 
 ## Read first
 
@@ -18,17 +20,6 @@ For all looking to  get involved in the Islandora community, you will want to jo
 * Add yourself to the [Islandora Google Group/Mailing List](https://groups.google.com/g/islandora).
 * Join the Islandora **Slack** [using this form](https://docs.google.com/forms/d/e/1FAIpQLSdXbk6debcNd3x9ASQEI7FWA3rall7vCfAVKCQQMaP6WGxcFQ/viewform).
 
-## Onboarding to a Governance Group/Committee
-
-For each step below, you will need to consult the [governance group wiki page](https://github.com/Islandora/islandora-community/wiki#governance-groups) of the committee you are joining, in order to find the relevant information and appropriate links. Each committee's page is listed in the sidebar of this wiki, indicated with a :notebook:
-
-* Add yourself to your committee's Google mailing list, as well as any additional channels listed under the **Communications** section.
-* Add yourself to your committee's document directory, listed under **Resources** - you may need to request access.
-* Add yourself to the [islandora Github organization](https://github.com/Islandora).
-* Update the committee's membership document(s) to reflect your name with your institutional affiliation and contact details (email, github username).
-  * Check that these changes are applied on both your committee's github page as well as the committee Google doc.
-* Remove the past past representative from your institution (where relevant) from these channels.
-
 ## Contributor License Agreements
 
 The Islandora Foundation collects Contributor License Agreements (CLAs) from project contributors. The CLAs are based on Apache's agreements; they give the Islandora Foundation non-exclusive, royalty free copyright and patent licenses for contributions. They do not transfer intellectual property ownership to the project from the contributor, nor do they otherwise limit what the creator can do with their contributions. This license is for your protection as a contributor as well as the protection of the Foundation and its users; it does not change your rights to use your own contributions for any other purpose.
@@ -42,3 +33,14 @@ Current CLAs on file can be found [here.](Contributor-License-Agreements)
 Corporate CLAs (cCLA) are for institutions that employ Islandora contributors. Individual CLAs (iCLAs) are from individual contributors, in addition to the cCLA. Getting iCLAs provides continuity in case a developer continues to contribute even after changing employment.
 
 If you have any questions, please don't hesitate to ask on the Islandora list, or to send an email to community@islandora.ca
+
+## Onboarding to a Governance Group/Committee
+
+For each step below, you will need to consult the [governance group wiki page](https://github.com/Islandora/islandora-community/wiki#governance-groups) of the committee you are joining, in order to find the relevant information and appropriate links. Each committee's page is listed in the sidebar of this wiki, indicated with a :notebook:
+
+* Add yourself to your committee's Google mailing list, as well as any additional channels listed under the **Communications** section.
+* Add yourself to your committee's document directory, listed under **Resources** - you may need to request access.
+* Add yourself to the [islandora Github organization](https://github.com/Islandora).
+* Update the committee's membership document(s) to reflect your name with your institutional affiliation and contact details (email, github username).
+  * Check that these changes are applied on both your committee's github page as well as the committee Google doc.
+* Remove the past past representative from your institution (where relevant) from these channels.
