@@ -41,6 +41,4 @@ Current CLAs on file can be found [here.](Contributor-License-Agreements)
 
 Corporate CLAs (cCLA) are for institutions that employ Islandora contributors. Individual CLAs (iCLAs) are from individual contributors, in addition to the cCLA. Getting iCLAs provides continuity in case a developer continues to contribute even after changing employment.
 
-All Foundation members and individual contributors will soon be receiving a direct email request to sign the CLAs, along with instructions on how to submit them. At a certain point later this year, we will no longer accept code contributions that are not covered by a CLA and will look to excise any legacy code that isn't covered by an agreement.
-
 If you have any questions, please don't hesitate to ask on the Islandora list, or to send an email to community@islandora.ca
