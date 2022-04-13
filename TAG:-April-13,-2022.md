@@ -14,6 +14,9 @@ Host key can be found in the description of the TAG Slack channel.
 
 ## Islandora Events
 
+* April Open Meeting
+* [IslandoraCon](https://2022.islandora.ca/)
+
 ## Action Items
  
 # Notes
