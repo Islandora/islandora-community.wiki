@@ -6,7 +6,7 @@ Host key can be found in the description of the TAG Slack channel.
 
 *
 
-# Agenda
+## Agenda
  
 * 
 
@@ -19,5 +19,5 @@ Host key can be found in the description of the TAG Slack channel.
 * [IslandoraCon](https://2022.islandora.ca/) (August)
 
 ## Action Items
- 
-# Notes
+
+## Meeting Minutes
