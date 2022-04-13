@@ -12,7 +12,7 @@ Host key can be found in the description of the TAG Slack channel.
 
 ## Islandora Events
 
-* April Open Meeting
+* [April Open Meeting](https://docs.google.com/document/d/1OK4wJHzOAzVpQgUzwrhOpNhrH9eJIPDntYyYis6RRFU/edit?usp=sharing)
   * Drupal 101 fallback
   * islandora-community wiki
 
