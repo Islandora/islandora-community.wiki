@@ -17,7 +17,7 @@ This onboarding checklist is provided for the purposes of ensuring that communit
 
 * See the [Islandora Community Calendar](https://calendar.google.com/calendar/embed?src=96s6v709n719hapqtt9m8vj588%40group.calendar.google.com&ctz=America%2FToronto).
   * You will likely want to get started by joining one of our [Weekly Open Tech Calls](https://github.com/Islandora/islandora-community/wiki/Weekly-Open-Tech-Call)!
-* *If the only permission you are missing is access to the Islandora **Slack**, you can [use this form](https://docs.google.com/forms/d/e/1FAIpQLSdXbk6debcNd3x9ASQEI7FWA3rall7vCfAVKCQQMaP6WGxcFQ/viewform) to sign up.
+* *If the *only* permission you are missing is access to the Islandora Slack, you can [use this form](https://docs.google.com/forms/d/e/1FAIpQLSdXbk6debcNd3x9ASQEI7FWA3rall7vCfAVKCQQMaP6WGxcFQ/viewform) to sign up.
 
 If you are interested in contributing code, you will need to sign a [Contributor License Agreement](#Contributor-License-Agreements). Read on to learn how CLAs work, what they are for, and how to sign one with islandora.
 
