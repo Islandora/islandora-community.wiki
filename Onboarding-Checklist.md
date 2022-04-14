@@ -22,7 +22,7 @@ The CLA forms can be found here:
 * [Individual CLA (iCLA)](https://drive.google.com/file/d/1k6eCM5EV-w4I4ErkiGj4NJwvLnXkejyk/view?usp=sharing)
 * [Corporate CLA (cCLA)](https://drive.google.com/file/d/1-SQYuHWRxvltQYgkFWpYv7nGbvJp1u8h/view?usp=sharing)
 
-Current CLAs on file can be found [here.](Contributor-License-Agreements)
+Current CLAs on file can be found [here.](https://github.com/Islandora/islandora-community/wiki/Contributor-License-Agreements)
 
 Corporate CLAs (cCLA) are for institutions that employ Islandora contributors. Individual CLAs (iCLAs) are from individual contributors, in addition to the cCLA. Getting iCLAs provides continuity in case a developer continues to contribute even after changing employment.
 
