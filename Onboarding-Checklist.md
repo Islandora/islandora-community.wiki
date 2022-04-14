@@ -9,16 +9,13 @@ This onboarding checklist is provided for the purposes of ensuring that communit
 
 ## General Onboarding
 
-For all looking to  get involved in the Islandora community, you will want to join the general Slack, Github, and Google channels. 
+**New to islandora? Looking to get started but not sure how?** Fill out the [**islandora Onboarding Form**](https://forms.gle/E3TcRhTBdzn4b5Sq7) to gain access to the islandora Slack, Google Group, and Github team, where important communications happen and announcements are made.
 
-### Basic credentials required
+* See the [Islandora Community Calendar](https://calendar.google.com/calendar/embed?src=96s6v709n719hapqtt9m8vj588%40group.calendar.google.com&ctz=America%2FToronto).
+  * You will likely want to get started by joining one of our [Weekly Open Tech Calls](https://github.com/Islandora/islandora-community/wiki/Weekly-Open-Tech-Call)!
+* If the only permission you are missing is access to the Islandora **Slack**, you can [use this form](https://docs.google.com/forms/d/e/1FAIpQLSdXbk6debcNd3x9ASQEI7FWA3rall7vCfAVKCQQMaP6WGxcFQ/viewform) to sign up.
 
-* You will use your **Github ID** to add yourself to the main [islandora repository](https://github.com/Islandora/islandora) on Github.
-  * see [[Github Organizations]].
-* By using a **Google** Email, you can RSVP to Islandora event directly.
-  * see the [Islandora Community Calendar](https://calendar.google.com/calendar/embed?src=96s6v709n719hapqtt9m8vj588%40group.calendar.google.com&ctz=America%2FToronto).
-* Add yourself to the [Islandora Google Group/Mailing List](https://groups.google.com/g/islandora).
-* Join the Islandora **Slack** [using this form](https://docs.google.com/forms/d/e/1FAIpQLSdXbk6debcNd3x9ASQEI7FWA3rall7vCfAVKCQQMaP6WGxcFQ/viewform).
+If you are interested in contributing code, you will need to sign a [Contributor License Agreement](#Contributor-License-Agreements). Read on to learn how CLAs work, what they are for, and how to sign one with islandora.
 
 ## Contributor License Agreements
 
