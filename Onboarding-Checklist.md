@@ -2,6 +2,11 @@
 
 This onboarding checklist is provided for the purposes of ensuring that community members - individuals wanting to learn about contributing to Islandora for the first time, as well as members of institutions that have been appointed to governance groups - are added to relevant channels in order to be able to do their work in the community. It also provides an overview for others who wish to understand more about how and where work happens in the community.
 
+**Overview of this Page**
+* [General Onboarding](#General-Onboarding) - for everyone getting started in the community
+* [Contributor License Agreements](#Contributor-License-Agreements) - required if you want to contribute code!
+* [Onboarding to a Governance Group/Committee](#onboarding-to-a-governance-groupcommittee) - for those recently appointed to a position on the Coordinating Committee, Leadership Group, or Technical Advisory Group!
+
 
 ## General Onboarding
 
