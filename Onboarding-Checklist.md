@@ -35,11 +35,11 @@ If you have any questions, please don't hesitate to ask on the Islandora list, o
 
 ## Onboarding to a Governance Group/Committee
 
-For each step below, you will need to consult the [governance group wiki page](https://github.com/Islandora/islandora-community/wiki#governance-groups) of the committee you are joining, in order to find the relevant information and appropriate links. Each committee's page is listed in the sidebar of this wiki, indicated with a :notebook:
+You will need to complete the [General Onboarding](#General-Onboarding) section if you have not already. Inputting information into this Google Form will allow an admin to add you to the corresponding group channels. Make sure that you indicate "Yes" to the question "Are you being added to a governance group?". This will allow you to indicate the group you have been added to in the next section.
 
-* Add yourself to your committee's Google mailing list, as well as any additional channels listed under the **Communications** section.
-* Add yourself to your committee's document directory, listed under **Resources** - you may need to request access.
-* Add yourself to the [islandora Github organization](https://github.com/Islandora).
-* Update the committee's membership document(s) to reflect your name with your institutional affiliation and contact details (email, github username).
-  * Check that these changes are applied on both your committee's github page as well as the committee Google doc.
-* Remove the past past representative from your institution (where relevant) from these channels.
+Check out the sidebar of this wiki or the [Governance groups](https://github.com/Islandora/islandora-community/wiki#governance-groups)  information section on the wiki homepage in order to find:
+
+* The role of the governance group
+* Other listed members of the governance group
+* Meeting minutes
+* and other resources!
