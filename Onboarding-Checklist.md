@@ -23,6 +23,8 @@ If you are interested in contributing code, you will need to sign a [Contributor
 
 ## Contributor License Agreements
 
+**Do you want to contribute code to islandora?** You're in the right place!
+
 The Islandora Foundation collects Contributor License Agreements (CLAs) from project contributors. The CLAs are based on Apache's agreements; they give the Islandora Foundation non-exclusive, royalty free copyright and patent licenses for contributions. They do not transfer intellectual property ownership to the project from the contributor, nor do they otherwise limit what the creator can do with their contributions. This license is for your protection as a contributor as well as the protection of the Foundation and its users; it does not change your rights to use your own contributions for any other purpose. 
 
 Corporate CLAs (cCLA) are for institutions that employ Islandora contributors. Individual CLAs (iCLAs) are from individual contributors, in addition to the cCLA. Getting iCLAs provides continuity in case a developer continues to contribute even after changing employment.
