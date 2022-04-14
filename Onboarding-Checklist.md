@@ -10,7 +10,9 @@ This onboarding checklist is provided for the purposes of ensuring that communit
 
 ## General Onboarding
 
-**New to islandora? Looking to get started but not sure how?** Fill out the [**islandora Onboarding Form**](https://forms.gle/E3TcRhTBdzn4b5Sq7): this will ask you to read and agree to the islandora [Code of Conduct](https://www.islandora.ca/code-of-conduct), as well as input your email and Github information in order to gain access to the islandora Slack, Google, and Github groups. These are channels where important communications happen and announcements are made.
+**New to islandora? Looking to get started but not sure how?** This is the place to start!
+
+**Fill out the** [**islandora Onboarding Form**](https://forms.gle/E3TcRhTBdzn4b5Sq7): this will ask you to read and agree to the islandora [Code of Conduct](https://www.islandora.ca/code-of-conduct), as well as input your email and Github information in order to gain access to the islandora Slack, Google, and Github groups. These are channels where important communications happen and announcements are made.
   * If you do not already have a Github account, you will have to make one. [Join Github here.](https://github.com/join)
 
 * See the [Islandora Community Calendar](https://calendar.google.com/calendar/embed?src=96s6v709n719hapqtt9m8vj588%40group.calendar.google.com&ctz=America%2FToronto).
@@ -21,25 +23,23 @@ If you are interested in contributing code, you will need to sign a [Contributor
 
 ## Contributor License Agreements
 
-The Islandora Foundation collects Contributor License Agreements (CLAs) from project contributors. The CLAs are based on Apache's agreements; they give the Islandora Foundation non-exclusive, royalty free copyright and patent licenses for contributions. They do not transfer intellectual property ownership to the project from the contributor, nor do they otherwise limit what the creator can do with their contributions. This license is for your protection as a contributor as well as the protection of the Foundation and its users; it does not change your rights to use your own contributions for any other purpose.
-
-The CLA forms can be found here:
-* [Individual CLA (iCLA)](https://drive.google.com/file/d/1k6eCM5EV-w4I4ErkiGj4NJwvLnXkejyk/view?usp=sharing)
-* [Corporate CLA (cCLA)](https://drive.google.com/file/d/1-SQYuHWRxvltQYgkFWpYv7nGbvJp1u8h/view?usp=sharing)
-
-Current CLAs on file can be found [here.](https://github.com/Islandora/islandora-community/wiki/Contributor-License-Agreements)
+The Islandora Foundation collects Contributor License Agreements (CLAs) from project contributors. The CLAs are based on Apache's agreements; they give the Islandora Foundation non-exclusive, royalty free copyright and patent licenses for contributions. They do not transfer intellectual property ownership to the project from the contributor, nor do they otherwise limit what the creator can do with their contributions. This license is for your protection as a contributor as well as the protection of the Foundation and its users; it does not change your rights to use your own contributions for any other purpose. 
 
 Corporate CLAs (cCLA) are for institutions that employ Islandora contributors. Individual CLAs (iCLAs) are from individual contributors, in addition to the cCLA. Getting iCLAs provides continuity in case a developer continues to contribute even after changing employment.
+
+**To complete a Contributor License Agreement (Individual or Corporate), please click [**HERE**](https://forms.gle/S9mQs8NXcZYYUsW19) to be taken to the Google Form.**
+
+Current CLAs on file can be found [here.](https://github.com/Islandora/islandora-community/wiki/Contributor-License-Agreements)
 
 If you have any questions, please don't hesitate to ask on the Islandora list, or to send an email to community@islandora.ca
 
 ## Onboarding to a Governance Group/Committee
 
-You will need to complete the [General Onboarding](#General-Onboarding) section if you have not already. Inputting information into this Google Form will allow an admin to add you to the corresponding group channels. Make sure that you indicate "Yes" to the question "Are you being added to a governance group?". This will allow you to indicate the group you have been added to in the next section.
+You will need to complete the [General Onboarding](#General-Onboarding) section if you have not already. Inputting information into this Google Form will allow an admin to add you to the corresponding group channels. Make sure that you indicate "Yes" to the question "Are you being added to a governance group?". This will allow you to indicate the group you have been added to in the next section of the form.
 
 Check out the sidebar of this wiki or the [Governance groups](https://github.com/Islandora/islandora-community/wiki#governance-groups)  information section on the wiki homepage in order to find:
 
 * The role of the governance group
 * Other listed members of the governance group
 * Meeting minutes
-* and other resources!
+* And other resources!
