@@ -9,11 +9,12 @@
 
 # Agenda
  
-* For April Open Meeting
-  * What will be part of the morning session?
+* Update: Terms of Reference and Code of Conduct shared with LG, Amy to attend next LG meeting
+* For [April Open Meeting](https://docs.google.com/document/d/1OK4wJHzOAzVpQgUzwrhOpNhrH9eJIPDntYyYis6RRFU/edit)
+  * What will be part of the morning session? 
     * Facilitate discussion about what people want to see at IslandoraCon
       * How can we welcome opinions on this?
-    * Mirador presentation?
+    * Mirador presentation? (for May?)
     * Drupal 101?
 
 ## Interest Group Updates
@@ -21,7 +22,7 @@
 * **Metadata IG** (Rosie)
 * **IR interest group** (Bryan or Don)
 * **ISLE Interest Group** (Danny or Bryan)
-* **Documentation Interest Group** (Amy/Yamil, Melissa, or Mirko)
+* **Documentation Interest Group** (Yamil, Melissa, or Mirko)
  
 ## Islandora Events
 
@@ -30,6 +31,6 @@
 * IslandoraCon
 
 ## Action Items
-* Chair for next meeting:
+* Chair for next meeting: Amy
  
 # Notes
