@@ -7,10 +7,9 @@ By participating in the Islandora community, you agree to abide by the [Code of 
 ## Islandora Quick Links
 * [Website](http://islandora.ca/)
 * [Community Event Calendar](https://calendar.google.com/calendar/u/0/embed?src=96s6v709n719hapqtt9m8vj588@group.calendar.google.com&ctz=America/Halifax)
-* [Slack Organization](https://islandora.slack.com/) - use the [signup form](https://forms.gle/uBu9ZQsUkQsx7j1a6) to join!
 
 ### Important pages in this wiki
-* [[Onboarding Checklist]]
+* [[Onboarding Checklist]] - further details on the [Onboarding form](https://forms.gle/E3TcRhTBdzn4b5Sq7) and [CLA form](https://forms.gle/S9mQs8NXcZYYUsW19) here!
 * [[Roadmap]]
 * [[Github Organizations]]
 * [[Google Mailing Lists]]
@@ -20,7 +19,9 @@ By participating in the Islandora community, you agree to abide by the [Code of 
 * [[Islandora Code Committers and Ambassadors]]
 * [[Current membership and membership levels]]
 
-### Other islandora Github organizations
+
+&#8594; **Further information on [governance groups](#Governance-groups), islandora [open meetings](#Governance-groups), and [interest groups](#Interest-Groups) are provided on this page**.
+
 &#8594; **Looking for Islandora documentation?** Islandora documentation is published as Github pages. You can visit the [documentation site](https://islandora.github.io/documentation/), or explore the [Documentation's supporting repository](https://github.com/Islandora/documentation/). 
 
 &#8594; **Looking to talk deployment and devops?** You may be looking for the [Islandora Dev-Ops Github Organization](https://github.com/islandora-devops).
