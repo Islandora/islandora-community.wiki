@@ -5,7 +5,14 @@
 
 ## Attending: 
 
-*
+* Amy Blau (Chair)
+* Greg Colati
+* Ian Song (notes)
+* Mirko Hanke
+* Rebel Cummings-Sauls
+* Rosie Le Faive
+* Drew Heise
+* Alistair Morrison
 
 # Agenda
  
@@ -34,3 +41,5 @@
 * Chair for next meeting: Amy
  
 # Notes
+* Discussed April Open Meeting (April 26)
+* **Rosie prepared some videos for her presentation about Drupal at the open meeting 
