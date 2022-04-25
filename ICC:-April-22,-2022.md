@@ -41,5 +41,7 @@
 * Chair for next meeting: Amy
  
 # Notes
+* Alistair joined the committee. Everyone did self introduction 
 ## Discussed April Open Meeting (April 26)
-* Rosie prepared some videos for her presentation about Drupal at the open meeting 
+* Rosie prepared some videos for her presentation about Drupal at the open meeting
+* Amy, Greg, and Rebel provided some suggestions for Rosie's presentation
