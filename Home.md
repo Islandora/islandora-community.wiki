@@ -9,7 +9,7 @@ By participating in the Islandora community, you agree to abide by the [Code of 
 * [Community Event Calendar](https://calendar.google.com/calendar/u/0/embed?src=96s6v709n719hapqtt9m8vj588@group.calendar.google.com&ctz=America/Halifax)
 
 ### Important pages in this wiki
-* [[Onboarding Checklist]] - further details on the [Onboarding form](https://forms.gle/E3TcRhTBdzn4b5Sq7) and [CLA form](https://forms.gle/S9mQs8NXcZYYUsW19) here!
+* **[[Onboarding Checklist]] - further details on the [Onboarding form](https://forms.gle/E3TcRhTBdzn4b5Sq7) and [CLA form](https://forms.gle/S9mQs8NXcZYYUsW19) here!**
 * [[Roadmap]]
 * [[Github Organizations]]
 * [[Google Mailing Lists]]
@@ -19,14 +19,17 @@ By participating in the Islandora community, you agree to abide by the [Code of 
 * [[Islandora Code Committers and Ambassadors]]
 * [[Current membership and membership levels]]
 
+#### On this page
 
-&#8594; **Further information on [governance groups](#Governance-groups), islandora [open meetings](#Governance-groups), and [interest groups](#Interest-Groups) are provided on this page**.
+&#8594; **Further information on 📓 [governance groups](#Governance-groups), 📆 islandora [open meetings](#Governance-groups), 📚 [interest groups](#Interest-Groups), and [resources](https://github.com/Islandora/islandora-community/wiki/Home/_edit#resources-work-in-progress) are provided on this page**.
+
+#### Other islandora organizations and projects
 
 &#8594; **Looking for Islandora documentation?** Islandora documentation is published as Github pages. You can visit the [documentation site](https://islandora.github.io/documentation/), or explore the [Documentation's supporting repository](https://github.com/Islandora/documentation/). 
 
 &#8594; **Looking to talk deployment and devops?** You may be looking for the [Islandora Dev-Ops Github Organization](https://github.com/islandora-devops).
 
-&#8594; **Looking for the current issue queue?** The current Islandora issue queue (which gathers issues from both Islandora and Islandora-Devops repositories) can be found [here](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+user%3AIslandora-Devops). You will need to be logged into Github to view.
+&#8594; **Looking for the current issue queue?** Issues listed under the Islandora organization are available in an [Github Project](https://github.com/orgs/Islandora/projects/7). 
 
 &#8594; **Visit the [Contributing section of our Documentation](https://islandora.github.io/documentation/contributing/CONTRIBUTING/) to learn more about how to submit bugs and use cases.**
 
