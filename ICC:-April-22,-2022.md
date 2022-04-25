@@ -46,3 +46,4 @@
   * Rosie prepared some videos for her presentation about Drupal at the open meeting
   * Amy, Greg, and Rebel provided some suggestions for Rosie's presentation
   * Discussed how to get the feedback about the coming IslandoraCon in August from the audience at the open meeting
+* Discussed the open meetings in May, June, and July, and decided to skip May's open meeting (due to holiday)
