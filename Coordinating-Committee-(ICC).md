@@ -1,4 +1,4 @@
-The Islandora Coordinating Committee
+The Islandora Coordinating Committee:
 
 * Helps interest groups
 * Organizes community non-sprint events
