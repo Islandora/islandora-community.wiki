@@ -41,5 +41,5 @@
 * Chair for next meeting: Amy
  
 # Notes
-* Discussed April Open Meeting (April 26)
-* **Rosie prepared some videos for her presentation about Drupal at the open meeting 
+## Discussed April Open Meeting (April 26)
+* Rosie prepared some videos for her presentation about Drupal at the open meeting 
