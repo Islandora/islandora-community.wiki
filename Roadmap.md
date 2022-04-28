@@ -8,8 +8,8 @@ Over 2022, Islandora commits to supporting the community in a smooth transition 
 * Complete tweaks to standard experience (production release for Docker/Ansible) 
 * New Islandora.ca Website Launch ✅ 
 * Islandora AGM ✅ 
-* Reorganize Github Wikis 
-  * Complete migration and communicate about the change
+* Reorganize Github Wikis  ✅ 
+  * Complete migration and communicate about the change ✅ 
 * Finalize Roadmap working document and update process 
 
 ## Q2 (to end June)
