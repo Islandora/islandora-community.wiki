@@ -13,7 +13,7 @@ Over 2022, Islandora commits to supporting the community in a smooth transition 
 * Finalize Roadmap working document and update process 
 
 ## Q2 (to end June)
-* End-user documentation sprint (Coordinated by Islandora Intern, based on “standard experience” sandbox)
+* End-user documentation sprint (based on “standard experience” sandbox)
 * Modularizing Islandora Defaults and consider a Solution-Pack-like wrapper for functionality
 * Launch “Islandora Ambassadors” Program
 * Run a comprehensive migration training and support event that provides documentation and examples of migration strategies for both new and existing users coming from 7.x.
