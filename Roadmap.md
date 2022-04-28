@@ -14,7 +14,6 @@ Over 2022, Islandora commits to supporting the community in a smooth transition 
 
 ## Q2 (to end June)
 * End-user documentation sprint (Coordinated by Islandora Intern, based on “standard experience” sandbox)
-  * How to manage Documentation Interest Group and the new document process - risks and opportunities. What are we doing user documentation against?
 * Modularizing Islandora Defaults and consider a Solution-Pack-like wrapper for functionality
 * Launch “Islandora Ambassadors” Program
 * Run a comprehensive migration training and support event that provides documentation and examples of migration strategies for both new and existing users coming from 7.x.
