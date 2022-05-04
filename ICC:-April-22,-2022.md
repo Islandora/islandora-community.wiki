@@ -46,5 +46,5 @@
   * Rosie prepared some videos for her presentation about Drupal at the open meeting
   * Amy, Greg, and Rebel provided some suggestions for Rosie's presentation
   * Discussed how to get the feedback about the coming IslandoraCon (hybrid)in August from the audience at the open meeting, and also talked about the conference logo competition and T-shirt design; simultaneous sessions: Drupal training, developers, migration, and metadata 
-* Discussed the open meetings in May, June, and July, and decided to skip May's open meeting (due to holiday)
+* Discussed the open meetings in May, June, and July, and decided to skip May's open meeting (due to holiday) [update: we discussed skipping May's open meeting, but decided to leave it on the calendar in order to discuss Code of Conduct]
 * No update from Metadata, IR, and ISLE interest groups. Mirko raised the question about the versioning of the documentations
