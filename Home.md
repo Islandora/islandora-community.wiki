@@ -9,7 +9,7 @@ By participating in the Islandora community, you agree to abide by the [Code of 
 * [Community Event Calendar](https://calendar.google.com/calendar/u/0/embed?src=96s6v709n719hapqtt9m8vj588@group.calendar.google.com&ctz=America/Halifax)
 
 ### Important pages in this wiki
-* **[[Onboarding Checklist]] - further details on the [Onboarding form](https://forms.gle/E3TcRhTBdzn4b5Sq7) and [CLA form](https://forms.gle/S9mQs8NXcZYYUsW19) here!**
+* **[[Onboarding Checklist]] - further details on the [Onboarding form](https://forms.gle/E3TcRhTBdzn4b5Sq7) and [CLA form](https://forms.gle/7YYShuaMfG7F94A87) here!**
 * [[Roadmap]]
 * [[Github Organizations]]
 * [[Google Mailing Lists]]
