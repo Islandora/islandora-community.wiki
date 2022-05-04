@@ -12,6 +12,7 @@
 * Feedback from Leadership Group on Code of Conduct and Terms of Reference
 * Planning community discussion of Code of Conduct for Open Meeting May 31.
 * Any additional action needed from ICC for IslandoraCon before CfP deadline?
+* Any discussion from April Open Meeting?
 
 ## Interest Group Updates
 
