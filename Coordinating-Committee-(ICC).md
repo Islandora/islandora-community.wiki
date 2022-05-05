@@ -8,6 +8,8 @@ The Islandora Coordinating Committee:
 
 ## Current Members 
 
+**Current Chair:** Amy Blau
+
 | Name   | Preferred Email |Github ID|Institution|
 | ----------- |----------- |----------- |----------- |
 |Rosie Le Faive |rlefaive@upei.ca|rosiel|University of Prince Edward Island|
