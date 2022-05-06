@@ -4,7 +4,8 @@
 
 ## Attending: 
 
-[please add attendees]
+* Amy Blau
+
 [indicate Chair, notes]
 
 # Agenda
