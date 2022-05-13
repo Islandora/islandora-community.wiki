@@ -7,7 +7,7 @@ Over 2022, Islandora commits to supporting the community in a smooth transition 
 ## Q1 (to end April)
 
 * New Islandora.ca Website Launch ✅ 
-* Author new [Conflict of Interest Policy](https://docs.google.com/document/d/1tR4BIUYh9RhqEa0tYuVWSD0lCDMsqk3RoWZcj-20YBo/edit)
+* Author new [Conflict of Interest Policy](https://docs.google.com/document/d/1tR4BIUYh9RhqEa0tYuVWSD0lCDMsqk3RoWZcj-20YBo/edit)✅ 
 * Islandora AGM ✅ 
 * Reorganize Github Wikis  ✅ 
   * Complete migration and communicate about the change ✅ 
