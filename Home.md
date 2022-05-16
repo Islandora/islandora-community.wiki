@@ -25,7 +25,7 @@ By participating in the Islandora community, you agree to abide by the [Code of 
 
 #### *On this page*
 
-&#8594; **Further information on 📓 [governance groups](#Governance-groups), 📆 islandora [open meetings](#Governance-groups), 📚 [interest groups](#Interest-Groups), and [resources](https://github.com/Islandora/islandora-community/wiki/Home/_edit#resources-work-in-progress) are provided on this page**.
+&#8594; **Further information on 📓 [governance groups](#Governance-groups), 📆 islandora [open meetings](#Governance-groups), and 📚 [interest groups](#Interest-Groups) are provided on this page**.
 
 #### *Other islandora organizations and projects*
 
