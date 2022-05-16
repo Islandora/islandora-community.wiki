@@ -8,23 +8,26 @@ By participating in the Islandora community, you agree to abide by the [Code of 
 * [Website](http://islandora.ca/)
 * [Community Event Calendar](https://calendar.google.com/calendar/u/0/embed?src=96s6v709n719hapqtt9m8vj588@group.calendar.google.com&ctz=America/Halifax)
 
-### Important pages in this wiki
+#### *Important pages in this wiki*
 * **[[Onboarding Checklist]] - further details on the [Onboarding form](https://forms.gle/E3TcRhTBdzn4b5Sq7) and [CLA form](https://forms.gle/7YYShuaMfG7F94A87) here!**
 * [[Roadmap]]
 * [[Github Organizations]]
 * [[Google Mailing Lists]]
 
-#### Reference pages
+#### *Reference pages*
+* Exploring the [Islandora Sandbox](https://sandbox.islandora.ca/)? You will need the [sandbox login - click here!](https://github.com/Islandora/documentation/wiki/Sandbox.Islandora.ca-online-credentials)
 * [[Contributor License Agreements]]
 * [[Islandora Code Committers and Ambassadors]]
 * [[Current membership and membership levels]]
-* [Sandbox login](https://github.com/Islandora/documentation/wiki/Sandbox.Islandora.ca-online-credentials)
+* [Conflict of Interest Policy](https://docs.google.com/document/d/1tR4BIUYh9RhqEa0tYuVWSD0lCDMsqk3RoWZcj-20YBo/edit?usp=sharing)
+* [Licensed Software Acceptance Procedure](https://docs.google.com/document/d/16_-Yk3O-gmo93ppiRmoLltkkr4fSUp1IC72hzJz6lm8/edit?usp=sharing)
 
-#### On this page
+
+#### *On this page*
 
 &#8594; **Further information on 📓 [governance groups](#Governance-groups), 📆 islandora [open meetings](#Governance-groups), 📚 [interest groups](#Interest-Groups), and [resources](https://github.com/Islandora/islandora-community/wiki/Home/_edit#resources-work-in-progress) are provided on this page**.
 
-#### Other islandora organizations and projects
+#### *Other islandora organizations and projects*
 
 &#8594; **Looking for Islandora documentation?** Islandora documentation is published as Github pages. You can visit the [documentation site](https://islandora.github.io/documentation/), or explore the [Documentation's supporting repository](https://github.com/Islandora/documentation/). 
 
