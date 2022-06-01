@@ -1,7 +1,6 @@
 
 * Notes per [Schedule](https://docs.google.com/document/d/1V9wMQYrkgnI86o1jFdCT4Lxq72Pyff56Ug8ITQLVf-A/edit)
 * [Topics List](https://docs.google.com/document/d/1Pox0AnHO2oORbQIFR1MizJmtg9SwXF-FuyHEmYlNv1k/edit)
-* Topics Roster [L10 Document](https://docs.google.com/spreadsheets/d/1_1Qpd1pF42CxCSFniW-ZysHzi4yVePvQ2I4gZzbaLKE/edit#gid=69632518)
 * [Islandora Coordinating Committee Google Drive Folder](https://drive.google.com/drive/folders/17zssKTB3EAcrIfaBJLBBZ9Of0mRUTUnt?usp=sharing) 
 * [Islandora Code of Conduct](https://www.islandora.ca/code-of-conduct)
 
