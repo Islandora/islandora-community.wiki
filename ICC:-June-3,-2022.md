@@ -66,4 +66,14 @@
 
 ## Code of Conduct
 * Drew and Amy presented at Open Meeting about other communities' codes
-* 
+* Example of recent attack on Samvera community members, even small communities aren't safe from harassment 
+* Drew suggests to hold vote on Terms of Reference, then vote on Code of Conduct and forming CoC committee in time for IslandoraCon
+* Volunteers for CoC committee potentially difficult to recruit
+* Suggestion: Ask for volunteers for limited-term CoC committee for IslandoraCon; work with IslandoraCon planning committee
+* Training and planning: e.g. DLF Bystander training, other resources used by Samvera community
+* CoC draft ready for vote? Vote on CoC during same meeting as ToR
+
+## Open Meetings during Summer
+* Possibly cancel summer Open Meeting? Alternatively use time slot for trainings
+* Amy will check in with Isabella about plans for next Open Meeting times
+* ICC will do further planning during next meeting
