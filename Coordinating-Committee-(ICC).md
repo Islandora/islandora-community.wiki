@@ -25,7 +25,7 @@ The Islandora Coordinating Committee:
 |Dara Virks|dara@born-digital.com||Born-digital|
 |Kirsta Stapelfeldt|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough/Legacy Seat|
 |Rebel Cummings-Sauls|RSauls@flvc.org||Florida Virtual Campus|
-|Alistair Morrison|a.morrison@jhu.edu||Johns Hopkins University|
+|Alistair Morrison|a.morrison@jhu.edu|jhu-alistair|Johns Hopkins University|
 |Unfilled Seat|||Florida State University|
 |Unfilled Seat|||York University|
 |Unfilled Seat|||Leiden University|
