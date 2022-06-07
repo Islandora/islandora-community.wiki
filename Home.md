@@ -29,11 +29,11 @@ By participating in the Islandora community, you agree to abide by the [Code of 
 
 #### *Other islandora organizations and projects*
 
-&#8594; **Looking for Islandora documentation?** Islandora documentation is published as Github pages. You can visit the [documentation site](https://islandora.github.io/documentation/), or explore the [Documentation's supporting repository](https://github.com/Islandora/documentation/). 
-
-&#8594; **Looking to talk deployment and devops?** You may be looking for the [Islandora Dev-Ops Github Organization](https://github.com/islandora-devops).
-
-&#8594; **Looking for the current issue queue?** Issues listed under the Islandora organization are available in an [Github Project](https://github.com/orgs/Islandora/projects/7). 
+| Project | Source Code | Issue Tracker |
+|-------------------|-------------|---------------|
+| [Islandora](https://github.com/Islandora)         | [Source Code](https://github.com/Islandora/islandora) | [Issue Tracker](https://github.com/orgs/Islandora/projects/7) |
+| [Documentation](https://islandora.github.io/documentation/)     | [Source Code](https://github.com/Islandora/documentation/) | [Issue Tracker](https://github.com/Islandora/documentation/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc) |
+| Islandora Dev-Ops | [Source Code](https://github.com/islandora-devops) | [Issue Tracker](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora-Devops+sort%3Aupdated-desc) |
 
 &#8594; **Visit the [Contributing section of our Documentation](https://islandora.github.io/documentation/contributing/CONTRIBUTING/) to learn more about how to submit bugs and use cases.**
 
