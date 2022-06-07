@@ -7,6 +7,7 @@ By participating in the Islandora community, you agree to abide by the [Code of 
 ## Islandora Quick Links
 * [Website](http://islandora.ca/)
 * [Community Event Calendar](https://calendar.google.com/calendar/u/0/embed?src=96s6v709n719hapqtt9m8vj588@group.calendar.google.com&ctz=America/Halifax)
+* [Join the islandora Slack workspace!](https://join.slack.com/t/islandora/shared_invite/zt-1ac9k1xs5-Hbeit2twqexyJCxZQg9ZBQ)
 
 #### *Important pages in this wiki*
 * **[[Onboarding Checklist]] - further details on the [Onboarding form](https://forms.gle/E3TcRhTBdzn4b5Sq7) and [CLA form](https://forms.gle/7YYShuaMfG7F94A87) here!**
