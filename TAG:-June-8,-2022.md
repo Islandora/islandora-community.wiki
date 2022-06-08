@@ -14,6 +14,8 @@ Host key can be found in the description of the TAG Slack channel.
 
 ## Islandora Events
 
+* Documentation Sprint June 20 - 29
+
 ## Action Items
  
 # Meeting Minutes
