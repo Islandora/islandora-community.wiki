@@ -16,4 +16,4 @@ Host key can be found in the description of the TAG Slack channel.
 
 ## Action Items
  
-# Notes
+# Meeting Minutes
