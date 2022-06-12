@@ -1,6 +1,6 @@
-The following is a work in progress. 
+The following is a living document.
 
-The ILG holds responsibility for defining an effective Roadmap document format, ensuring that Islandora’s broad strategic objectives are listed, and that resources made available at member institutions to make progress towards the objectives on the roadmap. 
+The Islandora Foundation LG holds responsibility for defining an effective Roadmap document format, ensuring that Islandora’s broad strategic objectives are listed, and that resources made available at member institutions to make progress towards the objectives on the roadmap. 
 
 Over 2022, Islandora commits to supporting the community in a smooth transition to the next generation of our software, and building on substantial work done in recent months for the development of the community and our feature-rich, forward-facing codebase. 
 
@@ -17,13 +17,15 @@ Over 2022, Islandora commits to supporting the community in a smooth transition 
 
 * Automate Sandbox maintenance and upkeep processes.
 * Complete tweaks to standard experience (production release for Docker/Ansible) 
-* End-user documentation sprint (based on “standard experience” sandbox)
-* Modularizing Islandora Defaults and consider a Solution-Pack-like wrapper for functionality
-* Launch “Islandora Ambassadors” Program
+* End-user documentation sprint (based on “standard experience” sandbox) - Schedule for end June
+* Scope a modularizing of Islandora Defaults and consider a Solution-Pack-like wrapper for functionality
 * Run a migration training and support event that provides documentation and examples of migration strategies for both new and existing users coming from 7.x. (Scheduled as part of May 2022 Open Meeting)
+* Present revised staffing proposal to the Leadership Group.
 
 ## Q3 (to end September)
 
+* Complete codebase refactoring to support modularization.
+* Launch “Islandora Ambassadors” Program
 * IslandoraCon 2022 with workshop pre-con (how-to sessions and demoing end user features)
 * Finalize Roadmap working document and update process 
 
