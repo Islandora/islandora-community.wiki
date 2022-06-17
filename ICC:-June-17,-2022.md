@@ -22,12 +22,12 @@
   * June Open Meeting preliminary schedule [here](https://docs.google.com/document/d/1PsVh_EsLHLma0736_9jdRE1mTfB5D7_YfXHdoTM45zE/edit?usp=sharing)
 * Determine next steps on recruiting for Code of Conduct committee and coordinating with IslandoraCon
 
-## Interest Group Updates
+## Interest Group Updates 
 
-* **Metadata IG** (Rosie)
-* **IR interest group** (Bryan or Don)
-* **ISLE Interest Group** (Danny or Bryan)
-* **Documentation Interest Group** (Yamil, Melissa, or Mirko)
+* **Metadata IG** (Rosie) - none
+* **IR interest group** (Bryan or Don) - none
+* **ISLE Interest Group** (Danny or Bryan) - none
+* **Documentation Interest Group** (Yamil, Melissa, or Mirko) - none
  
 ## Islandora Events
 
