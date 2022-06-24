@@ -6,6 +6,8 @@ The Islandora Coordinating Committee:
 * Completes projects operationalizing Islandora’s strategic direction and Roadmap
 * Stewards the Code of Conduct
 
+Find the Coordinating Committee Terms of Reference [here](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-Terms-of-Reference).
+
 ## Current Members 
 
 **Current Chair:** Amy Blau
@@ -32,19 +34,17 @@ The Islandora Coordinating Committee:
 |Unfilled Seat|||Delft University of Technology|
 |Unfilled Seat|||Tulane University|
 
+🔈 Contact via email using [islandora-coordinating-committee@googlegroups.com](mailto:islandora-coordinating-committee@googlegroups.com)!
+
+**If you are a member of the Coordinating Committee**, make sure you are a part of the #coordinating-committee channel on [slack](https://join.slack.com/t/islandora/shared_invite/zt-1ac9k1xs5-Hbeit2twqexyJCxZQg9ZBQ).
 
 ## Resources
 
-* [[Coordinating Committee Terms of Reference]]
-* [Google Drive Folder](https://drive.google.com/drive/folders/17zssKTB3EAcrIfaBJLBBZ9Of0mRUTUnt?usp=sharing)
+📁 [**ICC Google Drive Folder**](https://drive.google.com/drive/folders/17zssKTB3EAcrIfaBJLBBZ9Of0mRUTUnt?usp=sharing)
 
 ## Meeting Notes
 
 ### [[Bimonthly Islandora Coordinating Committee Meetings]]
+* [Meeting Notes 2022](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-(ICC)-Meetings-2022)
 * [Current Meeting Template](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-(ICC)-Meeting-Template)
-* [2022](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-(ICC)-Meetings-2022)
 * [Past Meeting Notes](https://github.com/Islandora/islandora/wiki#meetings-coordinating-committee-technical-advisory-group)
-
-## Communications
-* #coordinating-committee on [slack](https://docs.google.com/forms/d/e/1FAIpQLSdXbk6debcNd3x9ASQEI7FWA3rall7vCfAVKCQQMaP6WGxcFQ/viewform)
-* [islandora-coordinating-committee@googlegroups.com](mailto:islandora-coordinating-committee@googlegroups.com)
