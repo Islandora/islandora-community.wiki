@@ -5,6 +5,8 @@ The Islandora Leadership Group
 * Builds consensus and resolves conflicts
 * Organizes fundraising and membership drives
 
+Find the **Leadership Group Terms of Reference** [here](https://github.com/Islandora/islandora-community/wiki/Leadership-Group-Terms-of-Reference).
+
 ## Current Members 
 
 | Name   | Preferred Email |Github ID|Institution|
@@ -19,16 +21,13 @@ The Islandora Leadership Group
 |David Keiser-Clark|dwk2@williams.edu|dwk2|Islandora Collaboration Group - Williams College|
 |Kirsta Stapelfeldt|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough|
 
-## Resources
+🔈 Contact via email using [islandora-foundation-leadership-group@googlegroups.com](mailto:islandora-foundation-leadership-group@googlegroups.com)!
 
-* [[Leadership Group Terms of Reference]]
-* [Leadership Google Drive Folder](https://drive.google.com/drive/folders/1sIahqxndpwknINqZoHgoH8eVCA4ppG_L?usp=sharing)
+**If you are a member of the Leadership Group**, make sure you are a part of the #leadership-group channel on [slack](https://join.slack.com/t/islandora/shared_invite/zt-1ac9k1xs5-Hbeit2twqexyJCxZQg9ZBQ).
+
+## Resources
+📁 [Leadership Google Drive Folder](https://drive.google.com/drive/folders/1sIahqxndpwknINqZoHgoH8eVCA4ppG_L?usp=sharing)
 
 ## Meeting Notes
 
 * [Leadership Group L10 document](https://docs.google.com/spreadsheets/d/1jRPCl7vVBhR_1LrngnxzqWLEs-alZiMhfmkiuIXRHi0/edit?usp=sharing)
-
-## Communications
-
-* #leadership-group on [slack](https://docs.google.com/forms/d/e/1FAIpQLSdXbk6debcNd3x9ASQEI7FWA3rall7vCfAVKCQQMaP6WGxcFQ/viewform)
-* islandora-foundation-leadership-group@googlegroups.com
