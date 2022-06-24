@@ -6,7 +6,7 @@ The Islandora Coordinating Committee:
 * Completes projects operationalizing Islandora’s strategic direction and Roadmap
 * Stewards the Code of Conduct
 
-Find the Coordinating Committee Terms of Reference [here](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-Terms-of-Reference).
+Find the **Coordinating Committee Terms of Reference** [here](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-Terms-of-Reference).
 
 ## Current Members 
 
