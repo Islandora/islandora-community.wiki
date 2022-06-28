@@ -26,7 +26,7 @@ Find the **Leadership Group Terms of Reference** [here](https://github.com/Islan
 **If you are a member of the Leadership Group**, make sure you are a part of the #leadership-group channel on [slack](https://join.slack.com/t/islandora/shared_invite/zt-1ac9k1xs5-Hbeit2twqexyJCxZQg9ZBQ).
 
 ## Resources
-📁 [Leadership Google Drive Folder](https://drive.google.com/drive/folders/1sIahqxndpwknINqZoHgoH8eVCA4ppG_L?usp=sharing)
+📁 [**Leadership Google Drive Folder**](https://drive.google.com/drive/folders/1sIahqxndpwknINqZoHgoH8eVCA4ppG_L?usp=sharing)
 
 ## Meeting Notes
 
