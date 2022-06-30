@@ -14,7 +14,7 @@ Find the **Technical Advisory Group Terms of Reference** [here](https://github.c
 | Rosie Le Faive | rlefaive@upei.ca |rosiel|University of Prince Edward Island|
 | Willow Gillingham | willow@born-digital.com |wgilling|Born Digital|
 | Don Richards| highlander411@gmail.com |DonRichards|Lyrasis|
-| Seth Shaw| seth.shaw@unlv.edu |seth-shaw-unlv|University of Nevada, Las Vegas|
+| Seth Shaw| seth.e.shaw@gmail.com |seth-shaw-unlv|University of Nevada, Las Vegas|
 
 🔈 Contact using the #tag channel on islandora [slack](https://join.slack.com/t/islandora/shared_invite/zt-1ac9k1xs5-Hbeit2twqexyJCxZQg9ZBQ)!
 
