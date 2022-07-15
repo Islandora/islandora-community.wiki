@@ -30,7 +30,7 @@
 # Notes
 ## Code of Conduct Volunteers
 * 10 volunteers + Drew & Amy for Islandoracon
-* 7 of them have also vols for Code of Conduct Committee
+* 7 of them have also volunteered for Code of Conduct Committee
 https://docs.google.com/spreadsheets/d/1iQSxXQC9v34DDee0mVNsbg4OaAwT5U_2KpUZjCdUhf4/edit?usp=sharing
 
 ## Community Feedback on the Volunteers
