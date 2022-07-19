@@ -18,7 +18,6 @@ Find the **Leadership Group Terms of Reference** [here](https://github.com/Islan
 |Katie McCormick|kmccormick@fsu.edu||Florida State University|
 |Mark Jordan|mjordan@sfu.ca|mjordan|Simon Fraser University|
 |Bridget Whittle|whittle@mcmaster.ca||McMaster University|
-|David Keiser-Clark|dwk2@williams.edu|dwk2|Islandora Collaboration Group - Williams College|
 |Kirsta Stapelfeldt|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough|
 
 🔈 Contact via email using [islandora-foundation-leadership-group@googlegroups.com](mailto:islandora-foundation-leadership-group@googlegroups.com)!
