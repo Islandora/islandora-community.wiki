@@ -24,7 +24,7 @@ Find the **Coordinating Committee Terms of Reference** [here](https://github.com
 |Brandon Weigel|brandonw@bceln.ca|bondjimbond|British Columbia Electronic Library Network|
 |Bridget Whittle|whittle@mcmaster.ca||McMaster University|
 |Greg Colati|greg@uconn.edu||University of Connecticut|
-|Dara Virks|dara@born-digital.com||Born-digital|
+|Sarah Goldstein|[sarah@born-digital.com](mailto:sarah@born-digital.com)||Born-digital|
 |Kirsta Stapelfeldt|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough/Legacy Seat|
 |Rebel Cummings-Sauls|RSauls@flvc.org||Florida Virtual Campus|
 |Alistair Morrison|a.morrison@jhu.edu|jhu-alistair|Johns Hopkins University|
