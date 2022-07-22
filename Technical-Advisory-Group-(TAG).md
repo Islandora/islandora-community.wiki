@@ -15,6 +15,7 @@ Find the **Technical Advisory Group Terms of Reference** [here](https://github.c
 | Willow Gillingham | willow@born-digital.com |wgilling|Born Digital|
 | Don Richards| highlander411@gmail.com |DonRichards|Lyrasis|
 | Seth Shaw| seth.e.shaw@gmail.com |seth-shaw-unlv|University of Nevada, Las Vegas|
+| Luke Taylor| luke@discoverygarden.ca |GithubIDpending|discoverygarden|
 
 🔈 Contact using the #tag channel on islandora [slack](https://join.slack.com/t/islandora/shared_invite/zt-1ac9k1xs5-Hbeit2twqexyJCxZQg9ZBQ)!
 
