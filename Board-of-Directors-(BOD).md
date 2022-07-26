@@ -15,9 +15,8 @@ Find the **Board of Directors Terms of Reference** [here](https://github.com/Isl
 |Mark Jordan|mjordan@sfu.ca|mjordan|Simon Fraser University|Chair|
 |Donald Moses|dmoses@upei.ca|dmoses|University of Prince Edward Island|Vice-Chair|
 |Kirsta Stapelfeldt|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough|Secretary|
-|Noah Smith|noah@born-digital.com|noahwsmith|Born-Digital|Treasurer
 
-🔈 Reach out to [community@islandora.ca](mailto:community@islandora.ca)! BoD email is forthcoming.
+🔈 Reach out to [community@islandora.ca](mailto:community@islandora.ca)or contact individual board members by email. 
 
 If you are a member of the Board of Directors, make sure you are a part of the #bod channel on [slack](https://join.slack.com/t/islandora/shared_invite/zt-1ac9k1xs5-Hbeit2twqexyJCxZQg9ZBQ).
 
