@@ -40,7 +40,7 @@ Find the **Coordinating Committee Terms of Reference** [here](https://github.com
 
 ## Resources
 
-📁 [**ICC Google Drive Folder**](https://drive.google.com/drive/folders/17zssKTB3EAcrIfaBJLBBZ9Of0mRUTUnt?usp=sharing)
+📁 [**ICC Google Drive Folder**](https://drive.google.com/drive/folders/17zssKTB3EAcrIfaBJLBBZ9Of0mRUTUnt?usp=sharing)(Access Restricted)
 
 ## Meeting Notes
 
