@@ -19,7 +19,7 @@
 * **Metadata IG** (Rosie)
 * **IR interest group** (Bryan or Don)
 * **ISLE Interest Group** (Danny or Bryan)
-* **Documentation Interest Group** (Amy/Yamil, Melissa, or Mirko)
+* **Documentation Interest Group** (Yamil, Melissa, or Mirko)
  
 ## Islandora Events
 
