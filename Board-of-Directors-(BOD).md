@@ -23,9 +23,9 @@ If you are a member of the Board of Directors, make sure you are a part of the #
 
 ## Resources
 
-📁 [**Board of Directors Google Drive Folder**](https://drive.google.com/drive/folders/0Bwz4cB-A96s8S0VTdDNLZ1NmTjg?resourcekey=0-d0Sm6Gdex9ppwYUmA_UHdQ&usp=sharing)
+📁 [**Board of Directors Google Drive Folder**](https://drive.google.com/drive/folders/0Bwz4cB-A96s8S0VTdDNLZ1NmTjg?resourcekey=0-d0Sm6Gdex9ppwYUmA_UHdQ&usp=sharing)(Access Restricted)
 
 ## Meeting Notes
 
-* [In Google Drive](https://drive.google.com/drive/folders/1eruiudQQhq7atccZY-7JP0fRJLiCpVjS?usp=sharing)
+* [In Google Drive](https://drive.google.com/drive/folders/1eruiudQQhq7atccZY-7JP0fRJLiCpVjS?usp=sharing)(Access Restricted)
 
