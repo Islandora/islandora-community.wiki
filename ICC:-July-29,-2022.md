@@ -7,7 +7,7 @@
 * Alistair
 * Amy (chair)
 * Ian
-* Mirko (notes0
+* Mirko (notes)
 * Rosie
 * Sarah
 
