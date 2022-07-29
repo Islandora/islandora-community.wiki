@@ -29,7 +29,7 @@
 * [[July 13, 2022]]
 * [[July 20, 2022]]
 * [[July 27, 2022]]
-* [[August 3, 2022]]
+* [[August 3, 2022]] - not held due to IslandoraCon
 * [[August 10, 2022]]
 * [[August 17, 2022]]
 * [[August 24, 2022]]
