@@ -28,10 +28,11 @@
 ## Islandora Events
 
 ## Action Items
-*[] Amy will check in with leadership group about security response protocols, is there possibly any input ICC can provide?
-*[] ICC members will brainstorm Open Meeting topics: https://docs.google.com/document/d/1WOu6xZq1vgz1xsDJvoxU3aUzJ5JK8Hle-4_1Nur3_-4/edit 
-*[] Amy will invite suggestions for other Open Meeting topics, during IslandoraCon and during debrief
-*[] ICC members will look at lists of ICC topics/projects: https://docs.google.com/document/d/1Pox0AnHO2oORbQIFR1MizJmtg9SwXF-FuyHEmYlNv1k/edit
+[ ] Amy will check in with leadership group about security response protocols, is there possibly any input ICC can provide?
+[ ] ICC members will brainstorm Open Meeting topics: https://docs.google.com/document/d/1WOu6xZq1vgz1xsDJvoxU3aUzJ5JK8Hle-4_1Nur3_-4/edit 
+[ ] Amy will invite suggestions for other Open Meeting topics, during IslandoraCon and during debrief
+[ ] ICC members will look at lists of ICC topics/projects: https://docs.google.com/document/d/1Pox0AnHO2oORbQIFR1MizJmtg9SwXF-FuyHEmYlNv1k/edit
+[ ] Amy will ask for feedback from Kirsta on what the priority is for hosting Islandora camp
 
 # Notes
 * Leadership group updates
