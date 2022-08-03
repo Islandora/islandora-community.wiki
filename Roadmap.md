@@ -21,13 +21,13 @@ Over 2022, Islandora commits to supporting the community in a smooth transition 
 * Scope a modularizing of Islandora Defaults and consider a Solution-Pack-like wrapper for functionality
 * Run a migration training and support event that provides documentation and examples of migration strategies for both new and existing users coming from 7.x. (Scheduled as part of May 2022 Open Meeting)✅ 
   * see Project Planning for Migration session [on Youtube](https://www.youtube.com/watch?v=EMH9iz3r02k)
-* Present revised staffing proposal to the Leadership Group.
+* Present revised staffing proposal to the Leadership Group.✅ 
 
 ## Q3 (to end September)
 
 * Complete codebase refactoring to support modularization.
 * Launch “Islandora Ambassadors” Program
-* IslandoraCon 2022 with workshop pre-con (how-to sessions and demoing end user features)
+* IslandoraCon 2022 with workshop pre-con (how-to sessions and demoing end user features)✅ 
 * Finalize Roadmap working document and update process 
 
 ## Q4 (to end December)
