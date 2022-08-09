@@ -6,10 +6,11 @@
 * An IIG’s terms of reference and membership will be published on the http://islandora.ca website.
 * An IIG will report to the Islandora Coordinating Committee as appropriate.
 * Dissolution
-* The Islandora Foundation can dissolve an IIG based on the recommendation of the Islandora Coordinating Committee.
-* Terms of reference
+  * The Islandora Foundation can dissolve an IIG based on the recommendation of the Islandora Coordinating Committee.
 
-### Terms of reference are established when an IIG is established. Terms of reference should include the following:
+### Terms of reference
+
+Terms of reference are established when an IIG is established. Terms of reference should include the following:
 
 * The name of the interest group.
 * The overall purpose of the interest group.
