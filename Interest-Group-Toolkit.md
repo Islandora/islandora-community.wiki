@@ -3,7 +3,7 @@
 * Any Islandora Community Members (ICM) can organize an interest group.
 * An ‘official’ Islandora Interest Group (IIG) is one recognized by the Islandora Foundation, whereby ICM have submitted a proposal that includes a terms of reference for the IIG.
 * An IIG will have a convenor that provides leadership and manages the ‘business’ of the IIG.
-* An IIG’s terms of reference and membership will be published on the Islandora community wiki.
+* An IIG’s terms of reference and membership will be published on the [Islandora community wiki](https://github.com/Islandora/islandora-community/wiki#interest-groups).
 * An IIG will report to the Islandora Coordinating Committee as appropriate.
 
 ### Terms of reference
