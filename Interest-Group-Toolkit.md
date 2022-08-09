@@ -3,10 +3,8 @@
 * Any Islandora Community Members (ICM) can organize an interest group.
 * An ‘official’ Islandora Interest Group (IIG) is one recognized by the Islandora Foundation, whereby ICM have submitted a proposal that includes a terms of reference for the IIG.
 * An IIG will have a convenor that provides leadership and manages the ‘business’ of the IIG.
-* An IIG’s terms of reference and membership will be published on the http://islandora.ca website.
+* An IIG’s terms of reference and membership will be published on the Islandora community wiki.
 * An IIG will report to the Islandora Coordinating Committee as appropriate.
-* Dissolution
-  * The Islandora Foundation can dissolve an IIG based on the recommendation of the Islandora Coordinating Committee.
 
 ### Terms of reference
 
@@ -22,7 +20,7 @@ Terms of reference are established when an IIG is established. Terms of referenc
 
 IIG can self organize. The Islandora Coordinating Committee may establish IIGs and appoint conveners when necessary.
 IIG membership is open to interested Islandora Community Members. Those interested in participating in an IIG should message the convenor.
-The Project & Community Manager is an ex-officio member of all IIGs.
+
 
 ### Convener responsibilities
 
