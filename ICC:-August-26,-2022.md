@@ -14,7 +14,7 @@
 * Code of Conduct Committee training update
 * Some co-work time on Migration Pathways ideas?
 
-## Interest Group Updates
+## Interest Group Updates/Questions
 
 * **Metadata IG** (Rosie)
 * **IR interest group** (Bryan or Don)
