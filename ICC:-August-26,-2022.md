@@ -10,15 +10,16 @@
 
 # Agenda
  
-* Add action items from previous meetings 
-* Use topics roster spreadsheet to populate agenda items
+* August 30 Open Meeting odds and ends to confirm
+* Code of Conduct Committee training update
+* Some co-work time on Migration Pathways ideas?
 
 ## Interest Group Updates
 
 * **Metadata IG** (Rosie)
 * **IR interest group** (Bryan or Don)
 * **ISLE Interest Group** (Danny or Bryan)
-* **Documentation Interest Group** (Yamil, Melissa, or Mirko)
+* **Documentation Interest Group** (Yamil or Mirko)
  
 ## Islandora Events
 
