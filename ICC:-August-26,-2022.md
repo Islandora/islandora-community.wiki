@@ -12,9 +12,10 @@
  
 * August 30 Open Meeting odds and ends to confirm
 * Code of Conduct Committee training update
+* Interest Group Questions (Rosie)
 * Some co-work time on Migration Pathways ideas?
 
-## Interest Group Updates/Questions
+## Interest Group Updates
 
 * **Metadata IG** (Rosie)
 * **IR interest group** (Bryan or Don)
