@@ -68,20 +68,20 @@ It's on the agenda for the Open Meeting; a GDoc to share with links out to appro
 * Islandora Migrations Form:
 Rebel will introduce the form and point.
 
-* Current list of Monthly Open Meetings in the calendar event? With agendas? Brainstorming topics on a shared Google Doc? At the beginnings of each meeting, we can point to that. 
+* Current list of Monthly Open Meetings in the calendar event? With agendas? Brainstorming topics on a shared Google Doc? At the beginning of each meeting we can point to that as a resource. 
 
-* The wiki page doesn't have upcoming agendas, just past ones. Like a landing page for Open Meetings that describes them and the process. Isabella offered to build out the wiki page as it is a little sparse.
+* The wiki page doesn't have upcoming agendas, just past ones. Could there be something like a landing page for Open Meetings that describes them and the process? Isabella offered to build out the wiki page as it is a little sparse.
 
-* Offer a shared/community Google Notes Form, and one of us can keep an eye on it
+* Offer a shared/community Google Notes Form, and one of us can keep an eye on it. 
 
-* Newspapers: Rosie is going to go into some detail and explain the install profile; for Newspapers, it is an accordian view that makes use of a module to show various structural entities like years, etc.
+* Newspapers: Rosie is going to go into some detail and explain the install profile; for Newspapers, it is an accordion view that makes use of a module to show various structural entities like years, etc.
 
-Currently, this is not deployed with standard package. Do we want that? Do we want to put it in Islandora Defaults? Right now, not an easy way to implement it.
+Currently, this is not deployed with the standard package. Do we want that? Do we want to put it in Islandora Defaults? Right now, not an easy way to implement it.
 
-ICC role: used to assess new modules to be taken ownership for the Foundation. This code is in Islsndora DevOps. Does it require the same legal process? When you add new functionality to an existing module, you don't have to go through LSAP. What is role of this body
+ICC role: used to assess new modules to be taken ownership for the Foundation. This code is in Islsndora DevOps. Does it require the same legal process? When you add new functionality to an existing module, you don't have to go through LSAP. What is role of this committee in this process?
 
-Rosie wants:
-ICC's opinion if views nest in details is that a sep module to maintain? Does IF want to take over that thing? 
+What is most helpful for Rosie:
+ICC's opinion if the views should be a sep module to maintain? Does IF want to take that over? 
 If we are ok with that, perhaps we just use the LSAP and get that figured out.
 Use Open Meeting to frame take on Newspapers that Rosie is coming from the software focus; but what is the user focus?
 What does the community want and expect from newspapers module: what we have and it works, and how do we move forward for stability?
