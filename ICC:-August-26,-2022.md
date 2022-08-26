@@ -10,6 +10,7 @@
 
 # Agenda
  
+* [IslandoraCon Report](https://docs.google.com/document/d/1trW7sDJg6XjA3xQCbxlU8pGtTS3FsHBuV6Ix3Yy5q1A/edit?usp=sharing)
 * August 30 Open Meeting odds and ends to confirm
 * Code of Conduct Committee training update
 * Interest Group Questions (Rosie)
