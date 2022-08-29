@@ -13,3 +13,9 @@ Monthly open meetings are hosted by the Islandora Coordinating Committee. Everyo
   * [Drupal 101 for Islandora](https://www.youtube.com/watch?v=meRNdBxaiTE&list=PL4seFC7ELUtogpsYoN8WZLLOjJVRZFGTZ) (YouTube playlist, 12 short videos)
 * May
   * [Agenda](https://docs.google.com/document/d/11Cyz8-WlDtVEpV27wCM53Fi4twIDUSjm3YIqfcAwphc/edit?usp=sharing)
+* June
+  * [Agenda](https://docs.google.com/document/d/1PsVh_EsLHLma0736_9jdRE1mTfB5D7_YfXHdoTM45zE/edit?usp=sharing)
+* July
+  * [Agenda](https://docs.google.com/document/d/1Ce9r1gliPvRMXf2HfltS6zGw9oCWCSIQ9zC_uerfaGY/edit?usp=sharing)
+* August
+  * [Agenda](https://docs.google.com/document/d/1laWXh-4tyfw4-YTdFKxXXsi1tMGHi5tVsKmELGy9e60/edit?usp=sharing)
