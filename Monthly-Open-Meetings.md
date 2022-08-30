@@ -26,3 +26,4 @@ Monthly open meetings are hosted by the Islandora Coordinating Committee. Everyo
 * August 30
   * IslandoraCon Debrief; Newspapers; Migration Pathways
   * [Agenda](https://docs.google.com/document/d/1laWXh-4tyfw4-YTdFKxXXsi1tMGHi5tVsKmELGy9e60/edit?usp=sharing)
+  * [Shared Notes](https://docs.google.com/document/d/1enpnl9qsGK8R6m2SV5SyyYvKHARIzx9SmB9juaHTuXw/edit?usp=sharing)
