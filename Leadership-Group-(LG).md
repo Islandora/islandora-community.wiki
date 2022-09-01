@@ -14,7 +14,6 @@ Find the **Leadership Group Terms of Reference** [here](https://github.com/Islan
 |Noah Smith (Acting Chair)|noah@born-digital.com|noahwsmith|Born-Digital|
 |Luke Taylor|luke@discoverygarden.ca|lutaylor|discoverygarden inc.|
 |Donald Moses|dmoses@upei.ca|dmoses|University of Prince Edward Island|
-|John Herbert|john.herbert@lyrasis.org||Lyrasis|
 |Katie McCormick|kmccormick@fsu.edu||Florida State University|
 |Mark Jordan|mjordan@sfu.ca|mjordan|Simon Fraser University|
 |Bridget Whittle|whittle@mcmaster.ca||McMaster University|
