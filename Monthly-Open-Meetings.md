@@ -1,6 +1,10 @@
 ## About
 
-Monthly open meetings are hosted by the Islandora Coordinating Committee. Everyone is welcome! Meetings feature an "Open Q&A" session where you can ask anything of Islandora people, as well as topical demos, showcases, or special discussions. 
+Monthly Open Meetings are hosted by the Islandora Coordinating Committee. Everyone is welcome! 
+
+Meetings feature an **open Q&A session where you can ask anything of Islandora people**, as well as topical demos, showcases, or special discussions. 
+
+**Do you have suggestions for future Open Meeting topics? Would you like to present on an Islandora topic?** Please submit to the Islandora Open Meeting Suggestion Form [here](https://forms.gle/Q7524DTzn9241R2BA)!
 
 ## 2022
 * January 25
