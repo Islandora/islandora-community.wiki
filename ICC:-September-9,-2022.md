@@ -12,7 +12,6 @@ DRAFT AGENDA
 # Agenda
  
 * Interest Group discussion (current IGs)
-* Update on P/T Director of Strategic Operations
 * Update on CoC Committee training
 * Open Meeting planning: 
   * fixed segment on IF projects? (from LG)
