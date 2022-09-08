@@ -11,8 +11,9 @@
 
 # Agenda
  
-* Add action items from previous meetings 
-* Use topics roster spreadsheet to populate agenda items
+* Interest Group Updates
+* Islandora Events
+* [Add action items from previous meetings, use [topics roster](https://docs.google.com/document/d/1Pox0AnHO2oORbQIFR1MizJmtg9SwXF-FuyHEmYlNv1k/edit) to populate agenda items]
 
 ## Interest Group Updates
 
