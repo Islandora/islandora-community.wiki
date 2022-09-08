@@ -21,7 +21,7 @@ By participating in the Islandora community, you agree to abide by the [Code of 
 * [[Islandora Code Committers and Ambassadors]]
 * [[Current membership and membership levels]]
 * [Conflict of Interest Policy](https://docs.google.com/document/d/1tR4BIUYh9RhqEa0tYuVWSD0lCDMsqk3RoWZcj-20YBo/edit?usp=sharing)
-* [Licensed Software Acceptance Procedure](https://docs.google.com/document/d/16_-Yk3O-gmo93ppiRmoLltkkr4fSUp1IC72hzJz6lm8/edit?usp=sharing)
+* [Licensed Software Acceptance Procedure](https://docs.google.com/document/d/1luNwv9P19IGkka6ID27Il7xK4BTWV_Zbetridue997Y/edit?usp=sharing)
 
 
 #### *On this page*
@@ -59,6 +59,5 @@ Find the governance groups listed below, with **accompanying meeting information
 Interest groups form on any topic of interest, and are given the first right of refusal on consultation and work related to their area of interest in the Islandora community. To claim this right, they must be registered with the [Islandora Coordinating Committee](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-%28ICC%29), and report back to this group on activities at regular intervals, as well as maintaining their entry on the wiki pages below. Optionally, Interest groups may use the [Islandora Interest Group Github Organization](https://github.com/islandora-interest-groups) to manage work. 
 
 * [[List of Interest Groups]]
-* [[Interest Group Toolkit]]
 * [[How to make an Islandora Interest Group]]
 * [Islandora Interest Group Github Organization](https://github.com/islandora-interest-groups)
