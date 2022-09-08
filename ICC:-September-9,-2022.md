@@ -17,7 +17,9 @@ DRAFT AGENDA
   * fixed segment on IF projects? (from LG)
   * fixed times for Q&A
   * other feedback on Open Meeting programming
+  * [September Open Meeting Agenda](https://docs.google.com/document/d/1LXokjlpEtf-czZC8dFJdUr0JXDltlxQDO9Xtx-lFioM/edit?usp=sharing)
 * Proposal for a Public Libraries IG?
+  * Current [How to make an Interest Group](https://github.com/Islandora/islandora-community/wiki/How-to-make-an-Islandora-Interest-Group)  instructions on islandora-community wiki
 
 ## Interest Group Updates
 
