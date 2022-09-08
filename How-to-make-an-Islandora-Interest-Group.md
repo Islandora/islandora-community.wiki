@@ -11,8 +11,6 @@ The purpose of the interest group is to provide a forum for information exchange
 * An IIG’s terms of reference and membership will be published on the Islandora [community wiki](List-of-Interest-Groups).
 * An IIG will report to the Islandora Coordinating Committee as appropriate.
 
-### Dissolution
-The Islandora Foundation can dissolve an IIG based on the recommendation of the Islandora Coordinating Committee.
 ## Terms of reference
 Terms of reference are established when an IIG is established. Terms of reference should include the following:
 
@@ -25,21 +23,23 @@ Terms of reference are established when an IIG is established. Terms of referenc
 
 IIG can self organize. The Islandora Coordinating Committee may establish IIGs and appoint conveners when necessary.
 IIG membership is open to interested Islandora Community Members. Those interested in participating in an IIG should message the convenor.
-The Project & Community Manager is an ex-officio member of all IIGs.
+
 ## Convener responsibilities
 * Initiating meetings or corresponding with members in order to carry out the interest group mandate as expressed in its terms of reference.
 * Ensuring that their interest groups meet regularly.
 * Establishing, in consultation with other members of the group, a programme and a realistic set of deadlines associated with the mandate of the committee/interest group.
-* Preparing a budget indicating the need for financial assistance from the Islandora Foundation. This shall be submitted to the Project & Community Manager.
+* Preparing a budget indicating the need for financial assistance from the Islandora Foundation. 
 * Preparing and submitting reports/summaries of activities/source codes to the Islandora Coordinating Committee as frequently as desired / necessary.
-* Maintaining a records of the IIG:The terms of reference of the IIG;Meeting notes and documents for the operations of the committee/interest group;The reports of the interest group.
+* Maintaining a records of the IIG: The terms of reference of the IIG, meeting notes and documents for the operations of the committee/interest group, the reports of the interest group.
+
 ## Interest Group Member responsibilities
 IGMs are responsible for:
 * Contributing toward fulfilling the terms of reference of the IIG.
 * Responding promptly to requests or enquiries transmitted to them from the convener;
 * Making every effort to attend meetings of the IIG;
 * Fulfilling tasks assigned to them with dispatch and with due care and attention.
+
 ## Islandora Foundation Responsibilities
-* Provide a repository on GitHub for the Interest Group's activities
-* Aid in promotion and recruitment for the Interest Group
+* Provide a repository on GitHub for the Interest Group's activities.
+* Aid in promotion and recruitment for the Interest Group.
 * Provide additional support for the Interest Group's activities as approved by the Coordinating Committee.
