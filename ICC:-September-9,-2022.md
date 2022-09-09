@@ -8,7 +8,7 @@ DRAFT AGENDA
 
 [please add attendees]
 [indicate Chair, notes]
-
+* Rebel Cummings-Sauls 
 # Agenda
  
 * Interest Group discussion (current IGs)
