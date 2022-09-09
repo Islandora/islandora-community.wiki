@@ -34,3 +34,10 @@ DRAFT AGENDA
 * Chair for next meeting:
  
 # Notes
+* Interest Group discussion (current IGs)
+
+* **Metadata IG** (Rosie)
+* **IR interest group** (Bryan or Don)
+* **ISLE Interest Group** (Danny or Bryan)
+* **Documentation Interest Group** (Yamil, Melissa, or Mirko)
+ 
