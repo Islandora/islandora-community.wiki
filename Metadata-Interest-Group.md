@@ -14,4 +14,5 @@ To [become a participant, click here!](https://github.com/islandora-interest-gro
 | Name   | Preferred Email |Github ID|Institution|
 | ----------- | ----------- |----------- |----------- |
 | Paige Morfitt | morfitpb@whitman.edu | paigemorfitt | Whitman College |
-| Kristina Spurgin | kristina.spurgin@lyrasis.org | kspurgin | LYRASIS |
+| Rosemary Le Faive | rlefaive@upei.ca |rosiel|University of Prince Edward Island|
+| Chris Day | chrisday@discoverygarden.ca | | Discoverygarden | 
