@@ -1,3 +1,7 @@
+### About
+This meeting is held virtually via Zoom **every Wednesday** at [**1:00pm Eastern Time US**](https://dateful.com/convert/est-edt-eastern-time?t=13). Anyone is welcome to join and ask questions! The Zoom link is provided in the weekly meeting minutes below.
+
+### Meeting Minutes
 * [[Weekly Tech Call Current Template]]
 * [January 5, 2022](https://github.com/Islandora/documentation/wiki/January-5%2C-2022)
 * [January 12, 2022](https://github.com/Islandora/documentation/wiki/January-12%2C-2022)
