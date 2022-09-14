@@ -13,7 +13,7 @@ Find the **Technical Advisory Group Terms of Reference** [here](https://github.c
 | ----------- | ----------- |----------- |----------- |
 | Rosie Le Faive | rlefaive@upei.ca |rosiel|University of Prince Edward Island|
 | Willow Gillingham | willow@born-digital.com |wgilling|Born Digital|
-| Don Richards| highlander411@gmail.com |DonRichards|Lyrasis|
+| Don Richards| DonRichards@jhu.edu |DonRichards|Johns Hopkins University|
 | Seth Shaw| seth.e.shaw@gmail.com |seth-shaw-unlv|University of Nevada, Las Vegas|
 | Luke Taylor| luke@discoverygarden.ca |lutaylor|discoverygarden|
 
