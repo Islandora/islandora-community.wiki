@@ -17,6 +17,8 @@ Find the **Technical Advisory Group Terms of Reference** [here](https://github.c
 | Seth Shaw| seth.e.shaw@gmail.com |seth-shaw-unlv|University of Nevada, Las Vegas|
 | Luke Taylor| luke@discoverygarden.ca |lutaylor|discoverygarden|
 
+The acting ICC Chair also attends TAG meetings.
+
 🔈 Contact using the #tag channel on islandora [slack](https://join.slack.com/t/islandora/shared_invite/zt-1ac9k1xs5-Hbeit2twqexyJCxZQg9ZBQ)!
 
 ## Resources
