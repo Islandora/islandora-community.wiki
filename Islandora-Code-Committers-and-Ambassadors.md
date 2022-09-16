@@ -53,6 +53,8 @@ The following is an alphabetized list of the current Islandora 8 committers:
 | Jared Whiklo                | University of Manitoba                | whikloj        |
 | Eli Zoller                  | Arizona State University              | elizoller      |
 
+🔈 Contact via email using islandora-committers@googlegroups.com!
+
 ## Emeritus Committers
 
 The following is an alphabetized list of the prior Islandora 8 committers:
