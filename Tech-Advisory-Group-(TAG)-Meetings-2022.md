@@ -7,6 +7,7 @@
 * [[TAG: July 13, 2022]]
 * [[TAG: August 10, 2022]]
 * [[TAG: September 14, 2022]]
+* [[TAG: September 28, 2022]] (meeting one hour earlier)
 * [[TAG: October 12, 2022]]
 * [[TAG: November 9, 2022]]
 * [[TAG: December 14, 2022]]
