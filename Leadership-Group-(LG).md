@@ -11,13 +11,13 @@ Find the **Leadership Group Terms of Reference** [here](https://github.com/Islan
 
 | Name   | Preferred Email |Github ID|Institution|
 | ----------- | ----------- |----------- |----------- |
-|Noah Smith (Acting Chair)|noah@born-digital.com|noahwsmith|Born-Digital|
+|Noah Smith|noah@born-digital.com|noahwsmith|Born-Digital|
 |Luke Taylor|luke@discoverygarden.ca|lutaylor|discoverygarden inc.|
 |Donald Moses|dmoses@upei.ca|dmoses|University of Prince Edward Island|
 |Katie McCormick|kmccormick@fsu.edu||Florida State University|
 |Mark Jordan|mjordan@sfu.ca|mjordan|Simon Fraser University|
 |Bridget Whittle|whittle@mcmaster.ca||McMaster University|
-|Kirsta Stapelfeldt|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough|
+|Kirsta Stapelfeldt (Chair)|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough|
 |Amy Blau (ICC representative)|blauar@whitman.edu|amyrb|Islandora Collaboration Group (Whitman)|
 
 🔈 Contact via email using [islandora-foundation-leadership-group@googlegroups.com](mailto:islandora-foundation-leadership-group@googlegroups.com)!
