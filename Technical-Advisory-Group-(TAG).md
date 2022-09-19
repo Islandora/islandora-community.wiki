@@ -16,6 +16,7 @@ Find the **Technical Advisory Group Terms of Reference** [here](https://github.c
 | Don Richards| DonRichards@jhu.edu |DonRichards|Johns Hopkins University|
 | Seth Shaw| seth.e.shaw@gmail.com |seth-shaw-unlv|University of Nevada, Las Vegas|
 | Luke Taylor| luke@discoverygarden.ca |lutaylor|discoverygarden|
+|Amy Blau (ICC representative)|blauar@whitman.edu|amyrb|Islandora Collaboration Group (Whitman)|
 
 The acting ICC Chair also attends TAG meetings.
 
