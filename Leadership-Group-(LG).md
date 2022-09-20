@@ -18,7 +18,7 @@ Find the **Leadership Group Terms of Reference** [here](https://github.com/Islan
 |Mark Jordan|mjordan@sfu.ca|mjordan|Simon Fraser University|
 |Bridget Whittle|whittle@mcmaster.ca||McMaster University|
 |Kirsta Stapelfeldt (Chair)|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough|
-|Amy Blau (ICC representative)|blauar@whitman.edu|amyrb|Islandora Collaboration Group (Whitman)|
+|Amy Blau ([ICC representative](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-%28ICC%29)) |blauar@whitman.edu|amyrb|Islandora Collaboration Group (Whitman)|
 |Raili Throndson|Raili.Throndson@lyrasis.org| |Lyrasis|
 
 🔈 Contact via email using [islandora-foundation-leadership-group@googlegroups.com](mailto:islandora-foundation-leadership-group@googlegroups.com)!
