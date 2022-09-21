@@ -17,7 +17,7 @@ Find the **Board of Directors Terms of Reference** [here](https://github.com/Isl
 |Kirsta Stapelfeldt|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough|Secretary|
 |John Eden|[john@discoverygarden.ca](mailto:john@discoverygarden.ca)| |Discoverygarden|Treasurer
 
-🔈 Reach out to [community@islandora.ca](mailto:community@islandora.ca)or contact individual board members by email. 
+🔈 Reach out to [community@islandora.ca](mailto:community@islandora.ca) or contact individual board members by email. 
 
 If you are a member of the Board of Directors, make sure you are a part of the #bod channel on [slack](https://join.slack.com/t/islandora/shared_invite/zt-1ac9k1xs5-Hbeit2twqexyJCxZQg9ZBQ).
 
