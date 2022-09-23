@@ -30,4 +30,4 @@
 
 📆 [[Bimonthly Islandora Coordinating Committee Meetings]] for ICC members
 
-📅 see the [Islandora Community Calendar](https://calendar.google.com/calendar/embed?src=96s6v709n719hapqtt9m8vj588%40group.calendar.google.com&ctz=America%2FToronto) for more event listings
+📅 see the [Islandora Community Calendar](https://www.islandora.ca/community#event-calendar) for more event listings
