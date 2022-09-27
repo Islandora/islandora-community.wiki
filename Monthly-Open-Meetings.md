@@ -6,10 +6,8 @@ Please contact the [current chair of the ICC](https://github.com/Islandora/islan
 
 **Do you have suggestions for future Open Meeting topics?** You can also submit ideas and questions to the Islandora Open Meeting Suggestion Form [here](https://forms.gle/Q7524DTzn9241R2BA)!
 
-## 2022
-* January 25
-  * Sprint update; Q&A; Migration Roundtable/Panel
-  * [Agenda](https://docs.google.com/document/d/1xVYPJntsofu8LitlszEnRxFoMbZ7xMxWphFECXvxEnw/edit?usp=sharing)
+## Monthly Open Meetings 2022
+* [January 25](https://github.com/Islandora/islandora-community/wiki/January-2022-Open-Meeting)
 * February 22
   * New Sandbox; Q&A
   * [Agenda](https://docs.google.com/document/d/1g-ZP7hCDzJr9aR_QQHYUPMxjgGNP3_ab4nZNq1zO_YA/edit?usp=sharing)
