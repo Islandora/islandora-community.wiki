@@ -1,5 +1,3 @@
-# January Open Meeting
-
 ## Time and Place
 
 Monthly Open Meetings are hosted by the [Islandora Coordinating Committee](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-%28ICC%29). Everyone is welcome! 
