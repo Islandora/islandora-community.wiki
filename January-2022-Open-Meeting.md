@@ -7,7 +7,16 @@ Monthly Open Meetings are hosted by the [Islandora Coordinating Committee](https
 
 ## Agenda
 
-See the agenda [here](https://docs.google.com/document/d/1xVYPJntsofu8LitlszEnRxFoMbZ7xMxWphFECXvxEnw/edit?usp=sharing).
+| Time (Eastern) | Topic                                                                | Speaker(s)             |
+|----------------|----------------------------------------------------------------------|------------------------|
+| 10:00 -10:15   | Welcome                                                              |                        |
+| 10:15-11:30    | Sprint update (New Sandbox, New features)                            | Alex, Nat, and Kirsta  |
+| 11:30-12:00    | Open Q and A (Bring your Islandora questions!)                       |                        |
+| 12:00 - 12:30  | Unscheduled                                                          |                        |
+| 12:30 - 1:30   | Migration Roundtable/Panel                                           | Amy Blau and others :) |
+| 1:30 - 2:00    | Open Q and A (Bring your Islandora questions!)                       |                        |
+
+See the agenda document [here](https://docs.google.com/document/d/1xVYPJntsofu8LitlszEnRxFoMbZ7xMxWphFECXvxEnw/edit?usp=sharing).
 
 ## Resources and Recordings
 
