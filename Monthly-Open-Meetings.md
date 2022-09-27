@@ -7,11 +7,9 @@ Please contact the [current chair of the ICC](https://github.com/Islandora/islan
 **Do you have suggestions for future Open Meeting topics?** You can also submit ideas and questions to the Islandora Open Meeting Suggestion Form [here](https://forms.gle/Q7524DTzn9241R2BA)!
 
 ## Monthly Open Meetings 2022
+* [Monthly Open Meeting template](https://github.com/Islandora/islandora-community/wiki/Monthly-Open-Meeting-Template)
 * [January 25](https://github.com/Islandora/islandora-community/wiki/January-2022-Open-Meeting)
-* February 22
-  * New Sandbox; Q&A
-  * [Agenda](https://docs.google.com/document/d/1g-ZP7hCDzJr9aR_QQHYUPMxjgGNP3_ab4nZNq1zO_YA/edit?usp=sharing)
-  * [New Islandora Sandbox Demo](https://www.youtube.com/watch?v=mV05C9h37xY) (YouTube, 27:00)
+* [February 22](https://github.com/Islandora/islandora-community/wiki/February-2022-Open-Meeting)
 * April 26
   * Drupal 101; Q&A; islandora-community Wiki, github discussions, and issue templates
   * [Agenda](https://docs.google.com/document/d/1OK4wJHzOAzVpQgUzwrhOpNhrH9eJIPDntYyYis6RRFU/edit?usp=sharing)
