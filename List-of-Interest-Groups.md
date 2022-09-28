@@ -11,7 +11,7 @@ Islandora Interest Groups are gatherings of Islandora community members who come
 
 Explore archived and on-hiatus interest groups and their repositories at the links below.
 
-If you are interested in restarting an Interest Group, explore its listing, check out the [[Interest Group Toolkit]] and [contact the ICC](mailto:islandora-coordinating-committee@googlegroups.com).
+If you are interested in restarting an Interest Group, explore its listing, check out the [[How to make an Islandora Interest Group]] page and [contact the ICC](mailto:islandora-coordinating-committee@googlegroups.com).
 
 * [[Archival Interest Group]]
 * [[Dev-Ops Interest Group]]
