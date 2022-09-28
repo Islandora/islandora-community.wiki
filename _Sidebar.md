@@ -18,6 +18,8 @@
 
 :notebook: [[Technical Advisory Group (TAG)]]
 
+:notebook: [[Code of Conduct Committee]]
+
 :books: [[List of Interest Groups]]
 
 **Meetings**
