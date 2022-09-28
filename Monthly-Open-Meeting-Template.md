@@ -18,6 +18,8 @@ Monthly Open Meetings are hosted by the [Islandora Coordinating Committee](https
 
 See the agenda document [here]().
 
+## Announcements
+
 ## Resources and Recordings
 
 * Add slides and recording links here
