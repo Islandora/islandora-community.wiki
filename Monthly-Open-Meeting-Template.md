@@ -22,4 +22,5 @@ See the agenda document [here]().
 
 ## Resources and Recordings
 
+* Add link to shared notes doc 
 * Add slides and recording links here
