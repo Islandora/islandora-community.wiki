@@ -16,11 +16,11 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Willow 🪑
 
 ## Attendees
-* Willow Gillingham
+* Willow Gillingham (Chair)
 * Don Richards
 * Kevin Fletcher
 * Jim Borwick
-* Isabella
+* Isabella Nikolaidis (notes)
 
 ## Agenda
 
@@ -66,7 +66,7 @@ https://github.com/Islandora-Devops/isle-dc/pull/291
 * Don assigned.
 
 https://github.com/Islandora-Devops/isle-dc/pull/287
-* Don: probably should be labeleed as draft because there's a bunch of PRs that need to go in before this
+* Don: probably should be labeled as draft because there's a bunch of PRs that need to go in before this
 
 https://github.com/Islandora-Devops/isle-dc/pull/216
 * Don: This is tested
