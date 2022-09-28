@@ -22,6 +22,7 @@ Public Libraries Interest Group - reach out to Cary Gordon on Slack or [communit
 
 ## Resources and Recordings
 
+* Open Meeting [shared notes document](https://docs.google.com/document/d/1enpnl9qsGK8R6m2SV5SyyYvKHARIzx9SmB9juaHTuXw/edit?usp=sharing)
 * [IslandoraCon Debrief slides](https://docs.google.com/presentation/d/11l9to3gygzCUTWsF7BCJG0Zz9D2IVwDMHGfx3-O4DeE/edit#slide=id.g148f6bc84cb_0_0)
 * [Newspapers in Islandora document](https://docs.google.com/document/d/14Q9n5RigRpoqZB5eAtRA6TiTFJHhgK9IscZhW2cluv0/edit#)
 * [Migration Pathways survey questions](https://docs.google.com/spreadsheets/d/1eEG73aRZa4pBV_4J6XVZFLwfbX2Y3fzuxnHG6x-1gHU/edit?usp=sharing)
