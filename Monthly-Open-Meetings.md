@@ -8,22 +8,25 @@ Please contact the [current chair of the ICC](https://github.com/Islandora/islan
 
 ## Monthly Open Meetings 2022
 * [Monthly Open Meeting template](https://github.com/Islandora/islandora-community/wiki/Monthly-Open-Meeting-Template)
-* [January 25](https://github.com/Islandora/islandora-community/wiki/January-2022-Open-Meeting)
-* [February 22](https://github.com/Islandora/islandora-community/wiki/February-2022-Open-Meeting)
-* [April 26](https://github.com/Islandora/islandora-community/wiki/april-2022-Open-Meeting)
-  * Drupal 101; Q&A; islandora-community Wiki, github discussions, and issue templates
-  * [Agenda](https://docs.google.com/document/d/1OK4wJHzOAzVpQgUzwrhOpNhrH9eJIPDntYyYis6RRFU/edit?usp=sharing)
-  * [Drupal 101 for Islandora](https://www.youtube.com/watch?v=meRNdBxaiTE&list=PL4seFC7ELUtogpsYoN8WZLLOjJVRZFGTZ) (YouTube playlist, 12 short videos)
-* [May 31](https://github.com/Islandora/islandora-community/wiki/may-2022-Open-Meeting)
-  * CoC; Project Planning for Migration; Q&A; Service Provider Showcase
-  * [Agenda](https://docs.google.com/document/d/11Cyz8-WlDtVEpV27wCM53Fi4twIDUSjm3YIqfcAwphc/edit?usp=sharing)
-* [June 28](https://github.com/Islandora/islandora-community/wiki/june-2022-Open-Meeting)
-  * ICC Announcements; Breaking up Islandora Defaults; Doc Sprint Updates; Q&A
-  * [Agenda](https://docs.google.com/document/d/1PsVh_EsLHLma0736_9jdRE1mTfB5D7_YfXHdoTM45zE/edit?usp=sharing)
-* [July 26](https://github.com/Islandora/islandora-community/wiki/july-2022-Open-Meeting)
+* [**January 25**](https://github.com/Islandora/islandora-community/wiki/January-2022-Open-Meeting) 
+  * 2021 Winter Sprint update
+  * Migration Roundtable 
+* [**February 22**](https://github.com/Islandora/islandora-community/wiki/February-2022-Open-Meeting)
+  * Islandora Sandbox demo
+* [**April 26**](https://github.com/Islandora/islandora-community/wiki/april-2022-Open-Meeting)
+  * Drupal 101 for Islandora - [Playlist](https://www.youtube.com/watch?v=meRNdBxaiTE&list=PL4seFC7ELUtogpsYoN8WZLLOjJVRZFGTZ)
+  * Github updates: Introducing the islandora-community wiki, Github discussions, and issue templates
+* [**May 31**](https://github.com/Islandora/islandora-community/wiki/may-2022-Open-Meeting)
+  * Code of Conduct Discussion
+  * Project Planning for Islandora Migration
+  * Service Provider Showcase
+* [**June 28**](https://github.com/Islandora/islandora-community/wiki/june-2022-Open-Meeting)
+  * ICC Announcements
+  * Breaking up Islandora Defaults
+  * Documentation Sprint Updates
+* [**July 26**](https://github.com/Islandora/islandora-community/wiki/july-2022-Open-Meeting)
   * Active Bystander discussion in context of IslandoraCon CoC 
-  * [Agenda](https://docs.google.com/document/d/1Ce9r1gliPvRMXf2HfltS6zGw9oCWCSIQ9zC_uerfaGY/edit?usp=sharing)
-* [August 30](https://github.com/Islandora/islandora-community/wiki/august-2022-Open-Meeting)
-  * IslandoraCon Debrief; Newspapers; Migration Pathways
-  * [Agenda](https://docs.google.com/document/d/1laWXh-4tyfw4-YTdFKxXXsi1tMGHi5tVsKmELGy9e60/edit?usp=sharing)
-  * [Shared Notes](https://docs.google.com/document/d/1enpnl9qsGK8R6m2SV5SyyYvKHARIzx9SmB9juaHTuXw/edit?usp=sharing)
+* [**August 30**](https://github.com/Islandora/islandora-community/wiki/august-2022-Open-Meeting)
+  * IslandoraCon Debrief
+  * Newspapers Discussion
+  * Migration Pathways: Survey Questions Discussion
