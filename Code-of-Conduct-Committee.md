@@ -14,7 +14,7 @@
 
 To report a violation of the Code of Conduct, you may choose any of the following options:
 
-* Reach out to one of the Code of Conduct Committee members or IslandoraCon CoC volunteers in person, or on Slack by searching their name.
+* Reach out to one of the Code of Conduct Committee members on Slack by searching their name.
 * Email codeofconduct@islandora.ca. Only the Code of Conduct Committee members have access to this email address.
 * Submit to our [Incident Report Form](https://forms.gle/wxqHXbcYaQ2TTQr47). Reports are received by the Code of Conduct Committee.
 
