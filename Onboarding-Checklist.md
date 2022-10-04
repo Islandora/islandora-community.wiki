@@ -29,7 +29,7 @@ The Islandora Foundation collects Contributor License Agreements (CLAs) from pro
 
 Corporate CLAs (cCLA) are for institutions that employ Islandora contributors. Individual CLAs (iCLAs) are from individual contributors, in addition to the cCLA. Getting iCLAs provides continuity in case a developer continues to contribute even after changing employment.
 
-**To complete a Contributor License Agreement (Individual or Corporate), please click [**HERE**](https://forms.gle/S9mQs8NXcZYYUsW19) to be taken to the Google Form.**
+**To complete a Contributor License Agreement (Individual or Corporate), please click [**HERE**](https://forms.gle/kS6BKhaf5LBzNvj18) to be taken to the Google Form.**
 
 Current CLAs on file can be found [here.](https://github.com/Islandora/islandora-community/wiki/Contributor-License-Agreements)
 
