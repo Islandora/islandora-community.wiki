@@ -1,6 +1,6 @@
 ## Time and Place
 
-Monthly Open Meetings are hosted by the [Islandora Coordinating Committee](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-%28ICC%29). Everyone is welcome! 
+[Monthly Open Meetings](https://github.com/Islandora/islandora-community/wiki/Monthly-Open-Meetings) are hosted by the [Islandora Coordinating Committee](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-%28ICC%29). Everyone is welcome! 
 
 * **Time:** July 26, 2022, from [11:00-12:00 Eastern](https://dateful.com/convert/est-edt-eastern-time?t=11). 
 * Join us on the [Islandora Slack workspace](https://islandora.slack.com/archives/CM5PPAV28)!
