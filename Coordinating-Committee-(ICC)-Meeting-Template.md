@@ -25,6 +25,6 @@
 ## Islandora Events
 
 ## Action Items
-* Chair for next meeting:
+* Notes for next meeting:
  
 # Notes
