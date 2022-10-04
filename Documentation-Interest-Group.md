@@ -19,4 +19,4 @@ The purpose of the Islandora Documentation Interest Group is to coordinate the c
 | Yamil Suarez | ysuarez@berklee.edu | ysuarez | Berklee College |
 | Mirko Hanke | Mirko.Hanke@austin.utexas.edu | eldonquijote | University of Texas at Austin |
 | Rosie Le Faive | rlefaive@upei.ca | rosiel | University of Prince Edward Island |
-| Amy Blau | lauar@whitman.edu | amyrb | Islandora Collaboration Group (Whitman) |
+| Amy Blau | blauar@whitman.edu | amyrb | Islandora Collaboration Group (Whitman) |
