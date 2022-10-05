@@ -1,0 +1,31 @@
+* Notes per [Schedule](https://docs.google.com/document/d/1V9wMQYrkgnI86o1jFdCT4Lxq72Pyff56Ug8ITQLVf-A/edit)
+* [Topics List](https://docs.google.com/document/d/1Pox0AnHO2oORbQIFR1MizJmtg9SwXF-FuyHEmYlNv1k/edit)
+* [Islandora Coordinating Committee Google Drive Folder](https://drive.google.com/drive/folders/17zssKTB3EAcrIfaBJLBBZ9Of0mRUTUnt?usp=sharing) 
+* [Islandora Code of Conduct](https://www.islandora.ca/code-of-conduct) 
+
+## Attending: 
+
+[please add attendees]
+[indicate Chair, notes]
+
+# Agenda
+
+* 2023 IslandoraCon - University of Toronto Scarborough (August 7-11?)
+* Virtual Islandora Camp for March 2023
+* Interest Group Updates
+* Islandora Events
+* [Add action items from previous meetings, use [topics roster](https://docs.google.com/document/d/1Pox0AnHO2oORbQIFR1MizJmtg9SwXF-FuyHEmYlNv1k/edit) to populate agenda items]
+
+## Interest Group Updates
+
+* **Metadata IG** (Rosie)
+* **IR interest group** (Don)
+* **ISLE Interest Group** (Danny or Bryan)
+* **Documentation Interest Group** (Yamil or Mirko)
+ 
+## Islandora Events
+
+## Action Items
+* Notes for next meeting:
+ 
+# Notes
