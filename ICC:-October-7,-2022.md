@@ -10,11 +10,15 @@
 
 # Agenda
 
-* 2023 IslandoraCon - University of Toronto Scarborough (August 7-11?)
-* Virtual Islandora Camp for March 2023
 * Interest Group Updates
+* CoC Committee updates
+* October 25 Open Meeting planning
 * Islandora Events
-* [Add action items from previous meetings, use [topics roster](https://docs.google.com/document/d/1Pox0AnHO2oORbQIFR1MizJmtg9SwXF-FuyHEmYlNv1k/edit) to populate agenda items]
+  * 2023 IslandoraCon - University of Toronto Scarborough (August 7-11?)
+  * Virtual Islandora Camp for March 2023
+* Broader discussion of ICC role in supporting non-sprint events
+
+
 
 ## Interest Group Updates
 
