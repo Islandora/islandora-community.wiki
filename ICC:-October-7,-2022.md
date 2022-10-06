@@ -16,6 +16,7 @@
 * Islandora Events
   * 2023 IslandoraCon - University of Toronto Scarborough (August 7-11?)
   * Virtual Islandora Camp for March 2023
+  * Discuss draft [proposal for iterative development workshop](https://docs.google.com/document/d/1C_aEoaOtCoe_ZdNnTn3hvm-x4dFpQeR82wHeW7g7xyU/edit?usp=sharing) 
 * Broader discussion of ICC role in supporting non-sprint events
 
 
