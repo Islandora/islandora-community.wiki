@@ -12,7 +12,7 @@
 
 * Interest Group Updates
 * CoC Committee updates
-* October 25 Open Meeting planning
+* [October 25 Open Meeting](https://github.com/Islandora/islandora-community/wiki/October-2022-Open-Meeting) planning
   * Can we re-program from the canceled [September Open Meeting](https://docs.google.com/document/d/1RKPTOV9P7x7M4SBIdEFye5_QRjlL2aabPEU3mwIklvM/edit)?
 * Islandora Events
   * 2023 IslandoraCon - University of Toronto Scarborough (August 7-11?)
