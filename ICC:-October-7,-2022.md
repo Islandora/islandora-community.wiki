@@ -5,11 +5,11 @@
 
 ## Attending: 
 
-Amy Blau - Chair
-Drew Heles - Notes
-Mirko Hanke
-Ian Song
-Sarah Goldstein
+Amy Blau - Chair. 
+Drew Heles - Notes. 
+Mirko Hanke. 
+Ian Song. 
+Sarah Goldstein. 
 
 # Agenda / Notes
 
