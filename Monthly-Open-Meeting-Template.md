@@ -7,14 +7,15 @@
 
 ## Agenda
 
-| Time (Eastern) | Topic                                          | Speaker(s)     |
-|----------------|------------------------------------------------|----------------|
-| 10:00 - 10:15   | **Welcome**                                   |                |
-| 10:15 - 11:30   |                                               |                |
-| 11:30 - 12:00   | **Open Q&A**: Bring your Islandora questions! |                |
-| 12:00 - 12:30   | **Break**                                     |                |
-| 12:30 - 1:30    |                                               |                |
-| 1:30 - 2:00     |                                               |                |
+| Time (Eastern) | Topic                                            | Speaker(s)     |
+|----------------|--------------------------------------------------|----------------|
+| 10:00 - 10:15   | **Welcome**                                     |                |
+| 10:15 - 10:45   |                                                 |                |
+| 10:45 - 11:15   | **Community announcements from Interest Groups**|                |
+| 11:15 - 12:00   | **Open Q&A**: Bring your Islandora questions!   |                |
+| 12:00 - 12:30   | **Break**                                       |                |
+| 12:30 - 1:30    |                                                 |                |
+| 1:30 - 2:00     |                                                 |                |
 
 See the agenda document [here]().
 
