@@ -15,6 +15,8 @@ TAG terms of reference
 * [Deprecation cycle](https://docs.google.com/document/d/1jgpTRxJOsp-i9Ig32mV7bEo4nYnQpqyV-XmGr6XyxRI/edit?usp=sharing) discussion
 * [LSAP Document Review](https://docs.google.com/document/d/1luNwv9P19IGkka6ID27Il7xK4BTWV_Zbetridue997Y/edit?usp=sharing)
   * Is this ready to be brought to the Leadership Group meeting on Friday?
+* Working on [proposal for how to widen committer group while preserving permissions in codebase](https://docs.google.com/spreadsheets/d/1a7bmUkrXQ4iYyhsFbcuK0feI3f5-IjBHq9Z8wUSHmFw/edit?usp=sharing) 
+  * This proposal will come back to TAG for review once finalized, but feedback is welcome at this stage!
 
 # Meeting Minutes
 
