@@ -8,9 +8,9 @@ Host key can be found in the description of the TAG Slack channel.
 * Seth Shaw (Chair)
 * Rosie Le Faive
 * Willow Gillingham
-* Isabella Nikolaidis
 * Luke Taylor
-* Amy Balu
+* Amy Blau
+* Isabella Nikolaidis
 
 # Agenda
 
