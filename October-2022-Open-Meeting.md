@@ -10,10 +10,11 @@
 | Time (Eastern) | Topic                                          | Speaker(s)     |
 |----------------|------------------------------------------------|----------------|
 | 10:00 - 10:15   | **Welcome**                                   |                |
-| 10:15 - 11:30   |                                               |                |
-| 11:30 - 12:00   | **Open Q&A**: Bring your Islandora questions! |                |
+| 10:15 - 11:30   | **Islandora Modularization project update**   | Rosie Le Faive |
+| 11:30 - 12:00   | **Open Q&A**: Bring your Islandora questions! | Alexander O'Neill |
 | 12:00 - 12:30   | **Break**                                     |                |
-| 12:30 - 1:30    |                                               |                |
+| 12:30 - 12:45   | **Islandora Community Calendar demo**         | Isabella Nikolaidis|
+| 12:45 - 1:30    |                                               |                |
 | 1:30 - 2:00     |                                               |                |
 
 See the agenda document [here]().
