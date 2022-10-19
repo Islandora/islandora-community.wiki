@@ -14,10 +14,8 @@
 | 11:30 - 12:00   | **Open Q&A**: Bring your Islandora questions! | Alexander O'Neill |
 | 12:00 - 12:30   | **Break**                                     |                |
 | 12:30 - 12:45   | **Islandora Community Calendar demo**         | Isabella Nikolaidis|
-| 12:45 - 1:30    |                                               |                |
-| 1:30 - 2:00     |                                               |                |
+| 12:45 - 1:45    | **Open Community Discussion:** <br>What does islandora do for you? What do you want it to?                                           | Rosie Le Faive               |
 
-See the agenda document [here]().
 
 ## Announcements
 
