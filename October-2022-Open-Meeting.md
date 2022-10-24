@@ -9,7 +9,7 @@
 
 | Time (Eastern) | Topic                                          | Speaker(s)     |
 |----------------|------------------------------------------------|----------------|
-| 10:00 - 10:15   | **Welcome**                                   |                |
+| 10:00 - 10:15   | **Welcome**                                   | Sarah Goldstein|
 | 10:15 - 11:30   | **Islandora Modularization project update**   | Rosie Le Faive |
 | 11:30 - 12:00   | **Open Q&A**: Bring your Islandora questions! | Alexander O'Neill |
 | 12:00 - 12:30   | **Break**                                     |                |
@@ -18,8 +18,8 @@
 
 
 ## Announcements
+* [Islandora Internship posting](http://partnershipjobs.ca/jobs/30514) - share with your networks!
 
 ## Resources and Recordings
 
-* Add link to shared notes doc 
-* Add slides and recording links here
+* [Open Meeting suggestion form](https://forms.gle/Q7524DTzn9241R2BA)
