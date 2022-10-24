@@ -2,6 +2,9 @@
 
 Anybody can come to a weekly tech call, and can contribute to the agenda. If you have submitted an issue or pull request, please try to come to an open tech call meeting to answer questions or respond to feedback about your issue. Information for how to join is provided in the agenda. 
 
+* Time: Every Wednesday of the month, [**1:00pm Eastern Time US**](https://dateful.com/convert/est-edt-eastern-time?t=13)
+* Zoom link: https://zoom.us/j/97345581392
+
 **Find current meeting minutes here:**
 * [[Tech Call Meetings 2022]]
 
