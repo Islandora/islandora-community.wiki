@@ -149,3 +149,10 @@ because then Fedora has to send to Drupal, Drupal/Apache? has to cache in tempor
 * Seth: A lot of these sites no longer use fedora. If they use Amazon S3, there is no flysystem url to use.
   * The option would work if your file was not in Fedora. The option needs to make sure that if it's not Drupal. If it's using flysystem, to fix that, take whatever flysystem configured and redirect. It isn't just Fedora. Option needs to not just pull the fedora url, but also the flysystem configured destination is (could be fedora, might be s3, etc).
 * Seth: need to double check the flysystem api.
+
+### Other
+
+* Rosie's [Modularization update](https://gist.github.com/rosiel/a51b24a5848cc30615b281a821f40be6) from yesterday's open meeting
+
+* [Jamboard](https://jamboard.google.com/d/1_1GQGpaLgICaX8PKvOIzeiqCAm8t4v2mmrLN4Da14rM/edit?usp=sharing) from community discussion: What does Islandora do for you? What do you wish it could do?
+ 
