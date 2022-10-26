@@ -1,101 +1,88 @@
-See also: https://docs.google.com/document/d/13lq1kn7yV3h3DhrcBuryqwm7FJML44ccwhDY7EhsY5U/edit
+The **Islandora Technical Advisory Group (TAG)** operates under the [Islandora Foundation’s Bylaws](https://www.islandora.ca/by-laws), specifically Bylaw 35 (Committees). Advising on technical issues facing Islandora, and as stated on the [Islandora.ca website](https://www.islandora.ca/community), TAG:
+* Chairs the weekly [open Tech calls](https://github.com/Islandora/islandora-community/wiki/Weekly-Open-Tech-Call)
+* Organizes community sprints
+* Collaborates on technical challenges
+* Advises on future software directions
 
-The following are two TAG Terms of Reference documents taken from the archived /islandora wiki, indicated by their last edit date - we are not sure which one is most current.
 
-# Last Updated Jan 2020
+***
 
-The Technical Advisory Group reports to the Board of Directors and provides recommendations regarding the architecture and evolution of Islandora (technical roadmap) to the Technical Lead, ensuring that the priorities of the Board of Directors and members are met. Recommendations by this committee are non-binding but should represent the will of key project stakeholders.
 
-Activities include:
+As with all the groups in the Islandora Community, this group must agree to abide by the [Code of Conduct](https://www.islandora.ca/code-of-conduct). 
 
-* Remaining abreast of trends in community development and their implications for the larger code base.
-* Researching and advising on architectural decisions.
-* Advising on development and deprecation timelines for major versions.
-* Recommending priorities for community sprints.
-* At the request of the Committers, providing guidance about specific development issues.
-* Liaising with the Islandora community to clarify optimal development goals and general needs.
-* Providing guidance and support to the Technical Lead for making decisions and setting priorities. 
-* Presenting recommendations to the Board of Directors and/or Coordinating Committee regarding things such as:
-* Licensing issues
-* Spending of money (such as to hire contractors or pay for development tools)
-* Suggesting new nominees at lower levels of membership for the TAG
-* Acceptance of new modules into the code base
-* Organizing meetings and communicating regularly with stakeholders.
+Further information about this group, including current membership, is available on the [islandora-community wiki](https://github.com/Islandora/islandora-community/wiki/Technical-Advisory-Group-%28TAG%29).
 
-Meetings of the TAG will be limited to members, but agendas will be published ahead of time with a request for suggested items from the community, and notes will be published after each meeting.
+If you have recently joined TAG, fill out the [Onboarding Form](https://forms.gle/BKbwvHELJmMc9MJu6) to be added to the governance group communication channels.
 
-## Membership
-The Technical Advisory Group is nominated and elected by the Board of Directors from eligible member institutions (Partners, Collaborators, and Members) to terms of up to two years. If a member’s institution becomes ineligible (terminates membership) or a member of the TAG leaves their institution, the member will leave the TAG at the end of the month in which the member becomes ineligible. 
+**Communication Channels Checklist**
+* Technical Advisory Group [Google Drive](https://drive.google.com/drive/folders/1eDfh7xjKrTQnVN9quhtgVaTHu4K-8sJo?usp=sharing)
+* #tag on Slack
+* TAG [meeting](https://www.islandora.ca/community#event-calendar) invitation
+* Added to [islandora-committers@googlegroups.com](mailto:islandora-committers@googlegroups.com)
 
-The TAG will not exceed eight members. Representatives on the TAG should at least include, if possible:
 
-* An Islandora 7.x Committer
-* An Islandora 8 Committer
-* Representatives from two different service providers
-* Representatives from two different university libraries
+***
 
-## Relationship to Board of Directors, Islandora Coordinating Committee, and Islandora Committers
+## Purpose and Scope
 
-### Board of Directors
-The TAG reports to the Islandora Foundation Board of Directors. 
+Often there are issues of technical architecture and roadmapping that cannot be fulsomely discussed within the confines of the weekly open tech call. In these cases, TAG mobilizes around these issues, bringing together information and expertise to provide informed recommendations for how to proceed in the form of proposals. 
 
-### Islandora Coordinating Committee (Formerly Roadmap Committee)
-Where its recommendations may impact on matters of policy or community operations, the TAG may consult with the Islandora Coordinating Committee to make joint recommendations to the Board of Directors. The TAG may also make recommendations about modules being accepted under the Islandora Licensed Software Acceptance Procedure.
-
-### Islandora Committers
-The TAG may consult with Islandora Committers about development goals and other technical requirements. Islandora Committers can also refer issues to the TAG as appropriate. 
-
-# Last Updated Aug 2020
-
-The Technical Advisory Group reports to the Board of Directors and provides recommendations regarding the architecture and evolution of Islandora (technical roadmap) to the Technical Lead, ensuring that the priorities of the Board of Directors and members are met. Recommendations by this committee are non-binding but should represent the will of key project stakeholders.
-
-Activities include:
-
-* Remaining abreast of trends in community development and their implications for the larger code base.
-* Researching and advising on architectural decisions.
-* Advising on development and deprecation timelines for major versions.
-* Recommending priorities for community sprints.
-* At the request of the Committers, providing guidance about specific development issues.
-* Liaising with the Islandora community to clarify optimal development goals and general needs.
-* Providing guidance and support to the Technical Lead for making decisions and setting priorities. 
-* Presenting recommendations to the Board of Directors and/or Coordinating Committee regarding things such as:
-     * Licensing issues
-     * Spending of money (such as to hire contractors or pay for development tools)
-     * Suggesting new nominees at lower levels of membership for the TAG
-     * Acceptance of new modules into the code base
-     * Communicating and meeting with the Board of Directors as necessary
-
-Meetings of the TAG will be limited to members, but agendas will be published ahead of time with a request for suggested items from the community, and notes will be published after each meeting.
+TAG is not a formal decision making body, but rather serves as a dedicated group of committers and other interested parties willing to dig deep into issues that involve roadmapping and overarching technical issues (like semantic versioning and Drupal end of life software considerations). TAG also forwards proposals to the wider committers group, the IFLG and ICC groups where necessary.
 
 ## Membership
-The Technical Advisory Group is nominated and elected by the Board of Directors from eligible member institutions (Partners, Collaborators, and Members) to terms of up to two years. If a member’s institution becomes ineligible (terminates membership) or a member of the TAG leaves their institution, the member will leave the TAG at the end of the month in which the member becomes ineligible. 
 
-The TAG will not exceed eight members. Representatives on the TAG should at least include, if possible:
+Although meetings are open, the core membership of TAG will generally be made up of no more than 6 people. A person can become a core member by self-nomination and resulting commitment to the group. As a general guideline, being an Islandora committer is a prerequisite to membership on TAG, as this reflects a level of knowledge about Islandora code, and a commitment to the code-base. 
 
-* An Islandora 7.x Committer
-* An Islandora 8 Committer
-* Representatives from two different service providers
-* Representatives from two different university libraries
+Note: Institutions without a committer who wish to form part of the core TAG team are encouraged to nominate an Islandora committer, but should also feel reassured that:
+1. there will be robust community consultation on issues that affect all Islandora users, and
+1. TAG meetings are open meetings that anybody can attend, and are posted on the [Islandora community calendar](https://www.islandora.ca/community#event-calendar). 
 
-## Relationship to Board of Directors, Islandora Coordinating Committee, and Islandora Committers
+### Rotation of Membership
+TAG members are set for a fixed 1 year term with the intention of staggering terms, so as not to have all members rotate off at one point in time. The group share the responsibilities of TAG amongst themselves, as broadly defined at https://www.islandora.ca/community and outlined more specifically below. 
 
-### Board of Directors
-The TAG reports to the Islandora Foundation Board of Directors. 
+### TAG Roles and Responsibilities
+* The core group members are expected to attend all TAG meetings and most weekly tech calls.  
+* One representative from the TAG core group is appointed to the Leadership Group (TAG LG Representative).
+* One member of the core group will take responsibility for maintaining documentation on behalf of the group in the TAG Google drive and on the community wiki (TAG Manager). 
+* The Core Tag group individuals and their relevant roles will be identified on the Islandora community wiki page. 
+* Proposals and working documents will be stored in the TAG Google Drive. 
 
-### Islandora Coordinating Committee (Formerly Roadmap Committee)
-Where its recommendations may impact on matters of policy or community operations, the TAG may consult with the Islandora Coordinating Committee to make joint recommendations to the Board of Directors. The TAG may also make recommendations about modules being accepted under the Islandora Licensed Software Acceptance Procedure.
+#### Responsibility 1. Chairs the weekly[ open Tech calls](https://github.com/Islandora/islandora-community/wiki/Weekly-Open-Tech-Call)
 
-### Islandora Committers
-The TAG may consult with Islandora Committers about development goals and other technical requirements. Islandora Committers can also refer issues to the TAG as appropriate. 
+* TAG makes sure that the weekly tech calls are chaired, and that notes are taken. 
+* TAG will be supported in this task by the active Islandora intern, who will take notes and create shell agendas. 
 
+#### Responsibility 2. Organizes community sprints
 
-## Current Members
+* TAG Identifies and communicates with LG and ICC when a sprint should be arranged. 
+* No sprint will be organized by the Islandora Foundation without at least one core TAG member as part of the organizing team. 
 
-- Bryan Brown (Florida State University)
-- Joanna DiPasquale (Union College, ICG)
-- Jonathan Green (LYRASIS)
-- Rosie Le Faive (University of Prince Edward Island)
-- Derek Merleaux (Born-Digital)
-- Bethany Seeger (Johns Hopkins University)
-- Seth Shaw (University of Nevada, Las Vegas)
-- Jared Whiklo (University of Manitoba)
+#### Responsibility 3. Collaborates on technical challenges
+
+* TAG helps foster consensus in architecture of the project, and advises on required research and prototyping tasks.
+* TAG identifies discussion areas for technical issues and calls meetings on these topics.
+* TAG maintains a proposal log - namely a log of all proposals brought forth to the technical community and the resulting decision about the proposal. These will be stored in the TAG Google drive. 
+
+#### Responsibility 4. Advises on future software directions
+* Communicates with the ICC and ILG about the Roadmap and advises on its development.
+
+## Notes on Communication
+
+### TAG Meetings
+TAG meetings are open to anyone and visible in the [Islandora Community Calendar](https://www.islandora.ca/community#event-calendar). 
+Meetings will be called by any core TAG member on an as-needed basis, to discuss any technical topic that’s on the community’s mind - be it that of any of the core TAG group, Leadership Group, ICC or attendees of the weekly technical meetings. 
+The topics discussed by the TAG can also be seeded by the Leadership group, ICC, the Tech meeting, or otherwise by the Community. 
+Topics will be architectural or technical in nature.
+
+### TAG Slack Channel
+The TAG Slack Channel #tag is open to core members of the TAG group as well as IF staff. TAG has a responsibility to include others in proposals and update the committers group and others via the [weekly open tech call](https://github.com/Islandora/islandora-community/wiki/Weekly-Open-Tech-Call) and posts to the main Islandora communication channels (in Slack and via the Google Mailing list)
+
+### Representation on the Leadership Group
+A member of TAG will be designated to attend and join the Islandora Foundation Leadership Group (IFLG) and become part of the private Slack group for Leadership. This member will make every attempt to regularly join IFLG meetings. When unable to attend, TAG will provide updates and proposals to the Leadership Group via the slack channel or current IFLG Chair. 
+
+### Liaising with Islandora Coordinating Committee
+A designate from the ICC will be invited to all TAG meetings and will join the #tag slack channel. 
+
+## Resources 
+
+[Governance Document](https://docs.google.com/document/d/16N9zgNKPDeoLCj1xVxII48c8SeynV74OXhNVP-woQwk/edit#)
