@@ -1,7 +1,7 @@
 ## Time/Place
 
 This meeting is held virtually via Zoom, with an open channel for chatter on Slack. Anyone is welcome to join. The hosting can be claimed by anybody with the host ID. The Host ID is in the header of the TAG slack channel.
-* Time: Wednesday, 1:00pm Eastern Time US (UTC-5)
+* Time: Wednesday, 1:00pm Eastern Time US - [click to convert time zone!](https://dateful.com/convert/est-edt-eastern-time?t=13)
 * Zoom link: https://zoom.us/j/97345581392
 * Passcode: 919241
 * Join us on the Slack Islandora Channel https://islandora.slack.com/archives/CM5PPAV28
