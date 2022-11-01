@@ -10,7 +10,6 @@ Please contact the [current chair of the ICC](https://github.com/Islandora/islan
 
 ### Upcoming
 * [Monthly Open Meeting template](https://github.com/Islandora/islandora-community/wiki/Monthly-Open-Meeting-Template)
-* [**October 25**](https://github.com/Islandora/islandora-community/wiki/October-2022-Open-Meeting)
 * [**November 29**](https://github.com/Islandora/islandora-community/wiki/November-2022-Open-Meeting)
 
 ### Past
@@ -36,3 +35,4 @@ Please contact the [current chair of the ICC](https://github.com/Islandora/islan
   * IslandoraCon Debrief
   * Newspapers Discussion
   * Migration Pathways: Survey Questions Discussion
+* [**October 25**](https://github.com/Islandora/islandora-community/wiki/October-2022-Open-Meeting)
