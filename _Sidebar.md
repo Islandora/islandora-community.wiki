@@ -32,4 +32,10 @@
 
 📆 [[Bimonthly Islandora Coordinating Committee Meetings]] for ICC members
 
+**Camps and Conferences**
+
+[IslandoraCon 2022](https://2022.islandora.ca)
+[IslandoraCon 2023](https://2023.islandora.ca)
+
+
 📅 see the [Islandora Community Calendar](https://www.islandora.ca/community#event-calendar) for events and meetings.
