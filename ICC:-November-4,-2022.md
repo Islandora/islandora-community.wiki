@@ -33,6 +33,9 @@
 
 ## Action Items
 * Notes for next meeting:
+    * [ ] Amy: drafting documents to discuss ICC role
+    * [ ] Amy: check in w/ Leadership/TAG about regular updates during Open Mtg
+    * [ ] Sarah: check in about demo for Oral History module
  
 # Notes
 ## Interest Group updates
@@ -49,7 +52,7 @@
     * professional trainers have depth of experience that will be difficult to match by CoC members
     * consider options for getting training with limited resources
 
-## Next Open Meeting
+## Next Open Meeting: Nov 29th
 * [November Open Meeting](https://github.com/Islandora/islandora-community/wiki/November-2022-Open-Meeting)
 * Rosie has material for presentation/discussion about modularization project, about 1 hour's worth; tentatively planned for 12:30-1:30 time slot
 * possibly updates from Islandora Board, eg. about internship/staffing
@@ -61,3 +64,22 @@
     * consider monthly solicitation emails, messages on Slack to entice people to participate
     * suggestion: broaden scope, make meetings less 'formal', include social time to make meetings more lively
     * suggestion: encourage more 'back chatter' on Slack or in shared notes doc
+    * suggestion: revisit iterative development-workshop idea, (soliciting use cases was met with lukewarm response from leadership?)
+    * reach out to interest groups about 'take over', compressed camp/workshop during Open Meeting time slot
+    * reaching out to institutions who have implemented Islandora, to have them talk about design decisions (example: SFU IR)
+
+## Islandora camp/con/event organization 2023
+* Leadership communicated that they see events as a priority, to provide membership benefit
+* Leadership will manage Camp in March 2023
+* Role of ICC in event planning, vis-a-vis Leadership, is unclear
+* Confusing/mixed messages about ICC, governance documents saying ICC should have role in event planning, but ICC not looped in some cases
+* ICC should make their own attempt to find a role definition: draft workflow/document outlining decision points where ICC weighs in on event planning, which decisions should be made by ICC, which by others
+* discussion: event committee, peeling off event planning from ICC's roster; subcommittees for specific events (e.g. conference), management of these subcommittees?
+* discussion: Code-of-Conduct committee needs to be looped in with event planning, to manage availability
+
+## ICC priorities 2023
+* "succession planning" ICC chair position will become available, volunteers?
+* things we don't want to focus on?
+* suggestion: SOAR analysis (Strengths-Opportunities-Aspirations-Results, related to SWOT)
+* looking at proactive vs. reactive work done by ICC
+* roadmap: still on terms of reference; where does roadmap document live, what's ICC's role in updating roadmap? possibly calls for collaboration between all governance groups
