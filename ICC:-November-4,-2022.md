@@ -72,7 +72,7 @@
 * Leadership communicated that they see events as a priority, to provide membership benefit
 * Leadership will manage Camp in March 2023
 * Role of ICC in event planning, vis-a-vis Leadership, is unclear
-* Confusing/mixed messages about ICC, governance documents saying ICC should have role in event planning, but ICC not looped in some cases
+* Confusing/mixed messages about ICC, governance documents saying ICC should have role in event planning, but ICC not looped in in some cases
 * ICC should make their own attempt to find a role definition: draft workflow/document outlining decision points where ICC weighs in on event planning, which decisions should be made by ICC, which by others
 * discussion: event committee, peeling off event planning from ICC's roster; subcommittees for specific events (e.g. conference), management of these subcommittees?
 * discussion: Code-of-Conduct committee needs to be looped in with event planning, to manage availability
