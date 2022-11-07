@@ -36,6 +36,8 @@
 
 📣 [IslandoraCon 2022](https://2022.islandora.ca)
 
+📣 [[IslandoraCamp 2023]]
+
 📣 [IslandoraCon 2023](https://2023.islandora.ca)
 
 
