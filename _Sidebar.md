@@ -34,11 +34,11 @@
 
 **Camps and Conferences**
 
-📣 [IslandoraCon 2022](https://2022.islandora.ca)
+📣 Upcoming: 
+  * [[IslandoraCamp 2023]]
+  * [IslandoraCon 2023](https://2023.islandora.ca)
 
-📣 [[IslandoraCamp 2023]]
-
-📣 [IslandoraCon 2023](https://2023.islandora.ca)
+📣 [[Past Camps and Conferences]]
 
 
 📅 see the [Islandora Community Calendar](https://www.islandora.ca/community#event-calendar) for events and meetings.
