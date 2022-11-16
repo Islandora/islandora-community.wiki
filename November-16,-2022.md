@@ -11,12 +11,17 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 These are the core members of TAG and will take on chair of the meeting if there are no volunteers, and will support volunteers who are chairing for the first time: 
 
 * Don 
-* Seth
+* Seth 🪑 (for Willow)
 * Rosie
-* Willow 🪑
+* Willow 
 
 ## Attendees
-* 
+* Seth Shaw
+* Rosie Le Faive
+* Jordan Dukart
+* Adam Vessey
+* Annie Oelschlager
+* Alexander O'Neill
 
 ## Agenda
 
@@ -30,3 +35,18 @@ Note that links are to the document repository only. New issues in other reposit
 
 ## Minutes
 
+### Pull Requests
+* https://github.com/Islandora-Devops/islandora_base_theme/pull/5 -> should switch to a release version
+* https://github.com/Islandora-Devops/isle-dc/pull/312 -> are we using Docker correctly? Is ISLE (and/or starter_dev/starter) meant to be used in prod? See also an [issue where this was previously discussed](https://github.com/Islandora-Devops/isle-dc/issues/233).
+* https://github.com/Islandora/islandora/pull/905 -> new commits (toggle) need testing. Larger questions around how we are "enacting a model of referential integrity" by doing this (voiced opinions stated that we have had the mental model of "media belonging to nodes" for a while, this takes it another step farther/more useful).
+* https://github.com/Islandora/islandora-starter-site/pull/18 -> minor changes to configs (no actual changes)
+* https://github.com/Islandora/Crayfish/pull/161 -> Going back to the dev.
+* https://github.com/Islandora/documentation/pull/2187 -> live merged!
+* https://github.com/Islandora/Crayfish/pull/170 -> waiting on JW
+* https://github.com/Islandora/islandora/pull/907 -> needs re-review.
+* https://github.com/Islandora-Devops/islandora_install_profile_demo/pull/29 -> back to dev; colorbox needs to remain.
+
+### Issues
+
+* https://github.com/Islandora/documentation/issues/2190 -> can be closed, solved already.
+* https://github.com/Islandora/islandora_mirador/issues/13 -> term can't be created. Solution: use migration. or default content. Bigger solution: strip out default config.
