@@ -11,7 +11,7 @@
 |----------------|------------------------------------------------|----------------|
 | 12:00 - 12:15   | **Welcome**                                   |                |
 | 12:15 - 12:30   |  Islandora updates                            |                |
-| 12:30 - 1:00   | Modularization project updates and open discussion |                |
+| 12:30 - 1:00   | Modularization project updates and open discussion |  Rosie         |
 | 1:30 - 2:00     | **Open Q&A**: Bring your Islandora questions! |                |
 
 See the agenda document [here]().
