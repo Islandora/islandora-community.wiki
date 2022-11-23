@@ -30,7 +30,23 @@ Note that links are to the document repository only. New issues in other reposit
 
 ## Minutes
 
-### Pull Requests
-
-
 ### Issues
+
+* https://github.com/Islandora-Devops/isle-dc/issues/313 - seems to be fixed, though library stuff breaking is weird/bad.
+* https://github.com/Islandora-Devops/isle-buildkit/issues/248 - Might be contexts, causing the infinite loop (action A triggers Action B triggers Action A?) - try disabling all contexts. If we still get duplicates when triggering manually, then we can isolate the problem to the Alpaca etc part of the stack.
+* https://github.com/Islandora/islandora_mirador/issues/4 - discussing in PRs
+* https://github.com/Islandora-Devops/islandora-playbook/issues/225 - ignoring
+* https://github.com/Islandora/islandora_mirador/issues/13 - assigned to rosie.
+* https://github.com/Islandora-Devops/isle-dc/issues/306 - will be addressed in PRs
+* https://github.com/Islandora-Devops/isle-dc/issues/311 - alxp having code server errors in isle. Nigel's advice didn't help. Maybe ask Noah? Or try installing xdebug manually (Jared). 
+* https://github.com/Islandora/documentation/issues/2189 - wrong repo?
+* https://github.com/Islandora/islandora-starter-site/issues/21 - waiting on Nigel to see if there's still an issue
+* https://github.com/Islandora/islandora_mirador/issues/11 - testing if this is still a problem
+* https://github.com/Islandora-Devops/isle-buildkit/issues/261 - staying in the issue queue.
+
+### Pull Requests
+* https://github.com/Islandora/jsonld/pull/68 - Seth and Jared workign on it. 
+* https://github.com/Islandora/Crayfish/pull/170 - Seth to look at.
+* https://github.com/Islandora-Devops/islandora_install_profile_demo/pull/30/files - can merge?
+* https://github.com/Islandora/islandora/pull/911/files - Can be merged
+* https://github.com/Islandora/islandora/pull/907 - waiting on Adam/review. Mostly housekeeping.
