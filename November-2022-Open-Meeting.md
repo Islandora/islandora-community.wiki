@@ -4,6 +4,7 @@
 
 * **Time:** November 29, 2022, from [12:00-2:00 Eastern](https://dateful.com/convert/est-edt-eastern-time?t=12). 
 * Join us on the [Islandora Slack workspace](https://islandora.slack.com/archives/CM5PPAV28)!
+* [Register/join Zoom link](https://us02web.zoom.us/meeting/register/tZIpd-GqqzgoGtwVhHG_JUZsPrYuRteCyEyZ)
 
 ## Agenda
 
