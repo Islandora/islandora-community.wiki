@@ -14,6 +14,7 @@
 * Islandora Foundation updates and discussions from [Open Meeting 11/29](https://docs.google.com/document/d/12ZKE8tGh7C8nbMbx33ARPR9jylg2HYB6Mtejmlosqe0/edit)
 * Open Meeting scheduling for 2023 -- establish length and start time (Proposed: 2 hour slot at noon EST; can be shortened)
 * Finalize feedback on [Interest Group information](https://docs.google.com/document/d/1JCwYejR38yfU3sSN3A6MQx-m6-kmpqnovMROHaf2hSw/edit)
+* More work/discussion on [Event Planning Decision Points document](https://docs.google.com/document/d/1dcS31gzcbwJOeb7VNLg32dDgNClkwKqMz_rHsNf4ui8/edit)
 * ICC discussion on starter site/install profile planning as discussed in Open Meeting 11/29 -- figure out decision points and community feedback
 * Priorities for 2023 (for further discussion/SOAR analysis on Dec 18)
 
