@@ -21,4 +21,5 @@
 ## Resources and Recordings
 
 * link to [shared notes doc ](https://docs.google.com/document/d/12ZKE8tGh7C8nbMbx33ARPR9jylg2HYB6Mtejmlosqe0/edit)
-* Add slides and recording links here
+* slides and recording links
+  * [Leadership update slides](https://docs.google.com/presentation/d/1MXB6RIj7RejgrqA2jv0RE9ayHUOiTUSGHAvEGYE6ORg/edit?usp=sharing)
