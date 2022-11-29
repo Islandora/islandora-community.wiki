@@ -10,8 +10,8 @@
 
 | Time (Eastern) | Topic                                          | Speaker(s)     |
 |----------------|------------------------------------------------|----------------|
-| 12:00 - 12:15   | **Welcome**                                   |                |
-| 12:15 - 12:30   |  Islandora updates                            |                |
+| 12:00 - 12:15   | **Welcome**                                   |       Amy       |
+| 12:15 - 12:30   |  Islandora updates                            |       Kirsta      |
 | 12:30 - 1:00   | Sandbox/Starter Site discussion         |  Rosie         |
 | 1:30 - 2:00     | **Open Q&A**: Bring your Islandora questions! |                |
 
