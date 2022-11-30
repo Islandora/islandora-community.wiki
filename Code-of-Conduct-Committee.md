@@ -1,13 +1,12 @@
 ## Code of Conduct Committee members
 
+* Jeffery Antoniuk (University of Alberta)
 * Amy Blau (Whitman College)
 * Julia Corrin (Carnegie Mellon University)
+* Jocelyn Cozzo (Born Digital)
 * Angelina (Lina) Crowe (Carnegie Mellon University)
-* Drew Heles (LYRASIS)
-* Michelle Janowiecki (Johns Hopkins Sheridan Libraries)
+* Drew Heles (Lyrasis)
 * Rosie Le Faive (University of Prince Edward Island)
-* Elizabeth Padilla (BC Institute of Technology)
-* Isabella Nikolaidis (Islandora Foundation)
 * Don Richards (Johns Hopkins University)
 
 ## Help
