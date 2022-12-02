@@ -11,7 +11,7 @@
 
 # Agenda
  
-* Interest Group Updates
+* Interest Group and Code of Conduct Committee Updates
 * Islandora Events
 * [Add action items from previous meetings, use [topics roster](https://docs.google.com/document/d/1Pox0AnHO2oORbQIFR1MizJmtg9SwXF-FuyHEmYlNv1k/edit) to populate agenda items]
 
