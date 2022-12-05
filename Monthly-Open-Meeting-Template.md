@@ -13,8 +13,6 @@
 | 12:15 - 1:00    |    [Insert Session]                             |                |
 | 1:00 - 2:00     |   Open Q&A                                      |                |
 
-See the agenda document [here]().
-
 ## Announcements
 
 ## Resources and Recordings
