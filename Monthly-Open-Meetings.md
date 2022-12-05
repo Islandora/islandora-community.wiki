@@ -38,4 +38,4 @@ Please contact the [current chair of the ICC](https://github.com/Islandora/islan
   * [Leadership Group Update - ](https://docs.google.com/presentation/d/1MXB6RIj7RejgrqA2jv0RE9ayHUOiTUSGHAvEGYE6ORg/edit?usp=sharing) 
   * Priority features from current Sandbox
 
-[[Past Meetings]]
+* [Past Islandora Open Meetings](https://github.com/Islandora/islandora-community/wiki/Past-Islandora-Open-Meetings)
