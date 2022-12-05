@@ -9,13 +9,9 @@
 
 | Time (Eastern) | Topic                                            | Speaker(s)     |
 |----------------|--------------------------------------------------|----------------|
-| 10:00 - 10:15   | **Welcome**                                     |                |
-| 10:15 - 10:45   |                                                 |                |
-| 10:45 - 11:15   | **Community announcements from Interest Groups**|                |
-| 11:15 - 12:00   | **Open Q&A**: Bring your Islandora questions!   |                |
-| 12:00 - 12:30   | **Break**                                       |                |
-| 12:30 - 1:30    |                                                 |                |
-| 1:30 - 2:00     |                                                 |                |
+| 12:00 - 12:15   | Welcome & Foundation Updates                    |                |
+| 12:15 - 1:00    |    [Insert Session]                             |                |
+| 1:00 - 2:00     |   Open Q&A                                      |                |
 
 See the agenda document [here]().
 
