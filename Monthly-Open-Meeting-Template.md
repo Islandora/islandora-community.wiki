@@ -5,6 +5,8 @@
 * **Time:** February 25, 2022, from [10:00-2:00 Eastern](https://dateful.com/convert/est-edt-eastern-time?t=10). 
 * Join us on the [Islandora Slack workspace](https://islandora.slack.com/archives/CM5PPAV28)!
 
+**[Register for a calendar invite and Zoom link](https://us02web.zoom.us/meeting/register/tZIpd-GqqzgoGtwVhHG_JUZsPrYuRteCyEyZ)**
+
 ## Agenda
 
 | Time (Eastern) | Topic                                            | Speaker(s)     |
