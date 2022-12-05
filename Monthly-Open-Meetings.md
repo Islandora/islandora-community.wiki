@@ -9,7 +9,7 @@ Please contact the [current chair of the ICC](https://github.com/Islandora/islan
 ## Monthly Open Meetings 2023
 * [Monthly Open Meeting template](https://github.com/Islandora/islandora-community/wiki/Monthly-Open-Meeting-Template)
 
-* [[**January 31**]]
+* **[[January 31]]**
 * [[**February 28**]]
 * [[**March 28**]]
 * [[**April 25**]]
