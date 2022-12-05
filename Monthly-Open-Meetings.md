@@ -6,7 +6,7 @@ Please contact the [current chair of the ICC](https://github.com/Islandora/islan
 
 **Do you have suggestions for future Open Meeting topics?** You can also submit ideas and questions to the Islandora Open Meeting Suggestion Form [here](https://forms.gle/Q7524DTzn9241R2BA)!
 
-[Register for Islandora Monthly Open Meetings 2023](https://us02web.zoom.us/meeting/register/tZIpd-GqqzgoGtwVhHG_JUZsPrYuRteCyEyZ)
+**[Register for Islandora Monthly Open Meetings 2023](https://us02web.zoom.us/meeting/register/tZIpd-GqqzgoGtwVhHG_JUZsPrYuRteCyEyZ)**
 
 ## Monthly Open Meetings 2023
 * [Monthly Open Meeting template](https://github.com/Islandora/islandora-community/wiki/Monthly-Open-Meeting-Template)
