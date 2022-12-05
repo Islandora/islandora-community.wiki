@@ -9,9 +9,9 @@
 
 | Time (Eastern) | Topic                                            | Speaker(s)     |
 |----------------|--------------------------------------------------|----------------|
-| 12:00 - 12:15   | Welcome & Foundation Updates                    |                |
-| 12:15 - 1:00    |    [Insert Session]                             |                |
-| 1:00 - 2:00     |   Open Q&A                                      |                |
+| 12:00 - 12:30   | Welcome & Foundation Updates                    |                |
+| 12:30 - 2:00    |                                                 |                |
+| 2:00 - 3:00    |   [Insert Additional Sessions]                   |                |
 
 ## Announcements
 
