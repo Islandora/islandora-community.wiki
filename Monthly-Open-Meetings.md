@@ -34,6 +34,6 @@ Please contact the [current chair of the ICC](https://github.com/Islandora/islan
   * Migration Pathways: Survey Questions Discussion
 * [**October 25**](https://github.com/Islandora/islandora-community/wiki/October-2022-Open-Meeting)
 * [**November 29**](https://github.com/Islandora/islandora-community/wiki/November-2022-Open-Meeting)
-  * [Leadership Group update 2022]:https://docs.google.com/presentation/d/1MXB6RIj7RejgrqA2jv0RE9ayHUOiTUSGHAvEGYE6ORg/edit?usp=sharing
+  * [Leadership Group Update - ](https://docs.google.com/presentation/d/1MXB6RIj7RejgrqA2jv0RE9ayHUOiTUSGHAvEGYE6ORg/edit?usp=sharing) 
   * Priority features from current Sandbox
 
