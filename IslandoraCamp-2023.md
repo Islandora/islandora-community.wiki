@@ -1,1 +1,1 @@
-## More info coming soon!
+## Save the Date for a virtual event held March 20/21, 2023!
