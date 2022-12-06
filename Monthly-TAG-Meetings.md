@@ -6,6 +6,7 @@ Anybody can come to the monthly Technical Advisory Group meetings. Information f
 
 **Find current meeting minutes here:**
 * [Tech Advisory Group Meetings 2022](Tech-Advisory-Group-(TAG)-Meetings-2022)
+* [[Tech Advisory Group Meetings 2023]]
 
 ## Archived
 
