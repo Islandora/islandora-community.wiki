@@ -9,3 +9,15 @@ For more information on Monthly Tag Meetings, click [here](Monthly-TAG-Meetings)
 ## Meeting Notes
 
 * [Tag Meeting Template](https://github.com/Islandora/islandora-community/wiki/TAG-Meeting-Template)
+* [[TAG: January 11, 2023]]
+* [[TAG: February 8, 2023]]
+* [[TAG: March 8, 2023]]
+* [[TAG: April 12, 2023]]
+* [[TAG: May 10, 2023]]
+* [[TAG: June 7, 2023]]
+* [[TAG: July 12, 2023]]
+* [[TAG: August 9, 2023]]
+* [[TAG: September 13, 2023]]
+* [[TAG: October 11, 2023]]
+* [[TAG: November 8, 2023]]
+* [[TAG: December 13, 2023]]
