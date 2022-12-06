@@ -5,3 +5,7 @@ Anybody can come to the monthly Technical Advisory Group meetings. Information f
 * Zoom link: https://us02web.zoom.us/j/968367412
 
 For more information on Monthly Tag Meetings, click [here](Monthly-TAG-Meetings)
+
+## Meeting Notes
+
+* [Tag Meeting Template](https://github.com/Islandora/islandora-community/wiki/TAG-Meeting-Template)
