@@ -53,5 +53,6 @@ This meeting is held virtually via Zoom **every Wednesday** at [**1:00pm Eastern
 * [[November 30, 2022]]
 * [[December 7, 2022]]
 * [[December 14, 2022]]
+* [[December 21, 2022]]
 
 For more information on Tech Call Meetings, click [here](Weekly-Open-Tech-Call).
