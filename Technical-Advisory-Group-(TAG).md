@@ -34,6 +34,7 @@ Find the **Technical Advisory Group Terms of Reference** [here](https://github.c
 
 ### [Monthly TAG Meetings](https://github.com/Islandora/islandora-community/wiki/Tech-Advisory-Group-(TAG)-Meetings-2022)
 * [Current Meeting Template](https://github.com/Islandora/islandora-community/wiki/TAG-Meeting-Template)
-* [2022](https://github.com/Islandora/islandora-community/wiki/Tech-Advisory-Group-(TAG)-Meetings-2022)
+* [Tag meetings 2022](https://github.com/Islandora/islandora-community/wiki/Tech-Advisory-Group-(TAG)-Meetings-2022)
+* [Tag meetings 2023](https://github.com/Islandora/islandora-community/wiki/Tech-Advisory-Group-Meetings-2023)
 * [Past Meeting Notes](https://github.com/Islandora/islandora/wiki#meetings-coordinating-committee-technical-advisory-group)
 
