@@ -12,7 +12,7 @@
 # Agenda
  
 * Interest Group and Code of Conduct Committee Updates
-* Tech call discussions of [LSAP](https://docs.google.com/document/d/1PlQxWWHjzGDcXAltBW3FApNOuEZfbEvPwlXEK8v3jD0/edit#heading=h.7a596mqrh583) and [committers procedures](https://docs.google.com/document/d/15ghhATpxNBt_Vs1bRhvTTVFEzBJmNce3DpBOgugmU_g/edit#heading=h.tjrq3yu9dm3v) - Kirsta would like ICC feedback on these documents
+* Tech call discussions of [LSAP](https://docs.google.com/document/d/1PlQxWWHjzGDcXAltBW3FApNOuEZfbEvPwlXEK8v3jD0/edit#heading=h.7a596mqrh583) and [committers procedures](https://docs.google.com/document/d/15ghhATpxNBt_Vs1bRhvTTVFEzBJmNce3DpBOgugmU_g/edit#heading=h.tjrq3yu9dm3v) - Kirsta would like ICC feedback on these documents and the planned process
 * [Event planning document](https://docs.google.com/document/d/1dcS31gzcbwJOeb7VNLg32dDgNClkwKqMz_rHsNf4ui8/edit) -- finalize ICC role recommendations?
 * SOAR analysis? Might need to be held for first January meeting.
 
