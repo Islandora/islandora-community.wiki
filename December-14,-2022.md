@@ -50,7 +50,7 @@ Given the technical nature of the discussions recordings were made that will hav
 
 Discussion of https://github.com/Islandora-Devops/isle-buildkit/pull/238/files.
 
-Nigel introduced the PR and mentioned the following changes to be aware of:
+Nigel Banks introduced the PR and mentioned the following changes to be aware of:
 * No longer containing FCREPO5 as FCREPO6 exists.
 * Alpaca no longer using Karaf.
 * Everything upgraded.
