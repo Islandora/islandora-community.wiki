@@ -46,7 +46,8 @@ Note that links are to the document repository only. New issues in other reposit
 
 ## Minutes
 
-Given the technical nature of the discussions recordings were made that will have full context / notes (@rosiel to add link).
+Given the technical nature of the discussions recordings were made that will have full context / notes.
+Recordings (incl video, audio, chat) [Part 1](https://www.dropbox.com/sh/k854vz3kcrd18m1/AACAfgJCEej-5ytV9cjeZeWla?dl=0), [Part 2](https://www.dropbox.com/sh/jj4cr2tuhctbfdj/AACi1ceKvbCeJDORtdeTJA9qa?dl=0). 
 
 Discussion of https://github.com/Islandora-Devops/isle-buildkit/pull/238/files.
 
