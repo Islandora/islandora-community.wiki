@@ -19,7 +19,7 @@ These are the core members of TAG and will take on chair of the meeting if there
 
 * Yamil Suárez 🪑 
 * Seth Shaw 🗒️
-* Alexander O'Neil
+* Alexander O'Neill
 * Annie Oelschlager
 * Jordan Dukart
 * Rosie Le Faive
