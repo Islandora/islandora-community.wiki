@@ -22,7 +22,7 @@ The benefits of registering as an ‘official’ Islandora interest group are:
 * Provide updates to the community about your work as appropriate. 
 * Communicate clearly with the ICC if the Interest Group is going on hiatus or has completed its work. 
 
-**Note: **If your interest group does not fulfill these responsibilities, the Foundation may remove or recategorize the interest group within our own documentation to indicate that it doesn’t appear to be active.
+**Note:If your interest group does not fulfill these responsibilities, the Foundation may remove or recategorize the interest group within our own documentation to indicate that it doesn’t appear to be active.**
 
 ## What are the Islandora Coordinating Committee’s responsibilities to Interest Groups?
 
