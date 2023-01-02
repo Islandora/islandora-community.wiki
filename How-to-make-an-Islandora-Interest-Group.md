@@ -1,45 +1,48 @@
-## Introduction
+## What is an Islandora Interest Group?
 Islandora Interest Groups are Islandora Community Members that come together around a particular topic relevant to the Islandora ecosystem. 
 
-The purpose of the interest group is to provide a forum for information exchange, mentorship and development within a limited area of interest and to report findings, submit code, documentation, recommendations as appropriate to the Islandora Coordinating Committee on matters of wider interest relating to the area of expertise. Normally the interest group will be composed of a convener to manage the ‘business’ of the group and members of the community.
+An Islandora “Interest Group” is a recognized entity that can benefit from support and communication with the Islandora Foundation through the Islandora Coordinating Committee. Recognized Interest Groups play an important role in providing a way for critical user community input, ideas, and improvements to be communicated through to Islandora platform development and governance channels. Interest Groups help foster wider collaboration and sustainability.  
 
-## Guidelines for Islandora Interest Groups
-### Establishment
-* Any Islandora Community Members (ICM) can organize an interest group.
-* An ‘official’ Islandora Interest Group (IIG) is one recognized by the Islandora Foundation, whereby ICM have submitted a [proposal](https://github.com/Islandora/islandora-community/wiki/How-to-make-an-Islandora-Interest-Group) that includes a [terms of reference](How-to-make-an-Islandora-Interest-Group#terms-of-reference) for the IIG.
-* An IIG will have a convenor that provides leadership and manages the ‘business’ of the IIG.
-* An IIG’s terms of reference and membership will be published on the Islandora [community wiki](List-of-Interest-Groups).
-* An IIG will report to the Islandora Coordinating Committee as appropriate.
+## Why would I want to create an Interest Group?
+
+The benefits of registering as an ‘official’ Islandora interest group are:
+
+* Opportunities for input, project participation, and partnerships with Foundation initiatives and wider community activities that relate to IG scope.
+* Deeper connection and collaboration with other arms of Islandora governance. 
+* Support from the Islandora Coordinating Committee (ICC) in the form of advice, communication, opportunities via the Islandora Open Meeting and other events, and (pending approval and available funding), financial support for projects. 
+
+## What are the responsibilities if I make an Interest group?
+
+* Be open to all interested Islandora community members.
+* Adhere to the Islandora Code of Conduct
+* Communicate with the community as appropriate via Slack and the [islandora@googlegroups.com](mailto:islandora@googlegroups.com) mailing list.
+* Maintain an updated Terms of Reference, along with a list of current members, convener, and contact information in the  [Interest Group’s islandora-community wiki page]https://github.com/Islandora/islandora-community/wiki/List-of-Interest-Groups .
+* Develop and maintain a schedule of regular meetings/activities and communicate them via the IG wiki and on the appropriate Slack channel
+* Have a single point of contact to liaise regularly with the Islandora Coordinating Committee. 
+* Provide updates to the community about your work as appropriate. 
+* Communicate clearly with the ICC if the Interest Group is going on hiatus or has completed its work. 
+
+**Note:**If your interest group does not fulfill these responsibilities, the Foundation may remove or recategorize the interest group within our own documentation to indicate that it doesn’t appear to be active.
+
+## What are the Islandora Coordinating Committee’s responsibilities to Interest Groups?
+
+* Maintain an agenda item in meetings related to Interest Group updates, and invite conveners to meetings to provide those updates.
+* Provide advice and vet proposals relating to Islandora codebase and community, and forward to other governance bodies as appropriate. 
+* Help coordinate interest group updates to the Islandora community as appropriate (for example, through open meetings) 
+* Help the Interest group develop a repository in the Interest Group GitHub organization, if they want to, by coordinating with the Islandora Intern or P/T Director, Operational Strategy. Examples of other repositories are available in the [Islandora Interest Groups GitHub Organization](https://github.com/islandora-interest-groups)
 
 ## Terms of reference
-Terms of reference are established when an IIG is established. Terms of reference should include the following:
 
-* The name of the interest group.
-* The overall purpose of the interest group.
+Each interest group is responsible for developing its own terms of reference including the following:
+
+* The name of the interest group and an introduction to the purpose and scope of the group. 
+* A reference to the code of conduct. 
 * Any specific directives defining goals and tasks.
-* The interest group’s methods of operation.
-* The reporting structure and mechanism, including time and method of reporting.
-## Membership:
+* The interest group’s plans for communicating internally and with the ICC.
+* Roles and responsibilities of the convener (i.e. to initiate meetings and communicate with the ICC)
 
-IIG can self organize. The Islandora Coordinating Committee may establish IIGs and appoint conveners when necessary.
-IIG membership is open to interested Islandora Community Members. Those interested in participating in an IIG should message the convenor.
+## I'm ready to make an interest group, what do I do now? 
 
-## Convener responsibilities
-* Initiating meetings or corresponding with members in order to carry out the interest group mandate as expressed in its terms of reference.
-* Ensuring that their interest groups meet regularly.
-* Establishing, in consultation with other members of the group, a programme and a realistic set of deadlines associated with the mandate of the committee/interest group.
-* Preparing a budget indicating the need for financial assistance from the Islandora Foundation. 
-* Preparing and submitting reports/summaries of activities/source codes to the Islandora Coordinating Committee as frequently as desired / necessary.
-* Maintaining a records of the IIG: The terms of reference of the IIG, meeting notes and documents for the operations of the committee/interest group, the reports of the interest group.
+* There are many starting points for interest groups, from conversations that evolve into meetings, to people making open calls on the mailing list or Slack organization inviting members. The Islandora Foundation will often pick up or amplify messaging that you circulate when starting an interest group. 
 
-## Interest Group Member responsibilities
-IGMs are responsible for:
-* Contributing toward fulfilling the terms of reference of the IIG.
-* Responding promptly to requests or enquiries transmitted to them from the convener;
-* Making every effort to attend meetings of the IIG;
-* Fulfilling tasks assigned to them with dispatch and with due care and attention.
-
-## Islandora Foundation Responsibilities
-* Provide a repository on GitHub for the Interest Group's activities.
-* Aid in promotion and recruitment for the Interest Group.
-* Provide additional support for the Interest Group's activities as approved by the Coordinating Committee.
+* If you have an established interest group and want to have your interest group recognized by the Foundation, please reach out to the current chair of the Islandora Coordinating Committee to arrange to share your developed Terms of Reference and attend an ICC meeting. 
