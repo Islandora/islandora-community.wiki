@@ -14,10 +14,10 @@ The benefits of registering as an ‘official’ Islandora interest group are:
 ## What are the responsibilities if I make an Interest group?
 
 * Be open to all interested Islandora community members.
-* Adhere to the Islandora Code of Conduct
+* Adhere to the [Islandora Code of Conduct](https://www.islandora.ca/code-of-conduct)
 * Communicate with the community as appropriate via Slack and the [islandora@googlegroups.com](mailto:islandora@googlegroups.com) mailing list.
-* Maintain an updated Terms of Reference, along with a list of current members, convener, and contact information in the  [Interest Group’s islandora-community wiki page]https://github.com/Islandora/islandora-community/wiki/List-of-Interest-Groups .
-* Develop and maintain a schedule of regular meetings/activities and communicate them via the IG wiki and on the appropriate Slack channel
+* Maintain an updated Terms of Reference, along with a list of current members, convener, and contact information in the [Interest Group’s islandora-community wiki page](https://github.com/Islandora/islandora-community/wiki/List-of-Interest-Groups)
+* Develop and maintain a schedule of regular meetings/activities and communicate them via appropriate communication channels. 
 * Have a single point of contact to liaise regularly with the Islandora Coordinating Committee. 
 * Provide updates to the community about your work as appropriate. 
 * Communicate clearly with the ICC if the Interest Group is going on hiatus or has completed its work. 
@@ -36,7 +36,7 @@ The benefits of registering as an ‘official’ Islandora interest group are:
 Each interest group is responsible for developing its own terms of reference including the following:
 
 * The name of the interest group and an introduction to the purpose and scope of the group. 
-* A reference to the code of conduct. 
+* A reference to the [Islandora Code of Conduct](https://www.islandora.ca/code-of-conduct). 
 * Any specific directives defining goals and tasks.
 * The interest group’s plans for communicating internally and with the ICC.
 * Roles and responsibilities of the convener (i.e. to initiate meetings and communicate with the ICC)
