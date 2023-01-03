@@ -1,11 +1,11 @@
 ## What is an Islandora Interest Group?
 Islandora Interest Groups are Islandora Community Members that come together around a particular topic relevant to the Islandora ecosystem. 
 
-An Islandora “Interest Group” is a recognized entity that can benefit from support and communication with the Islandora Foundation through the [Islandora Coordinating Committee](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-%28ICC%29). Recognized Interest Groups play an important role in providing a way for critical user community input, ideas, and improvements to be communicated through to Islandora platform development and governance channels. Interest Groups help foster wider collaboration and sustainability.  
+An Islandora “Interest Group” is a recognized entity that can benefit from support and communication with the Islandora Foundation through the [Islandora Coordinating Committee](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-%28ICC%29). Interest Groups play an important role in providing a way for critical user community input, ideas, and improvements to be communicated through to Islandora platform development and governance channels. Interest Groups help foster wider collaboration and sustainability.  
 
 ## Why would I want to create an Interest Group?
 
-The benefits of registering as an ‘official’ Islandora interest group are:
+The benefits of being an Islandora interest group are:
 
 * Opportunities for input, project participation, and partnerships with Foundation initiatives and wider community activities that relate to IG scope.
 * Deeper connection and collaboration with other arms of Islandora governance. 
