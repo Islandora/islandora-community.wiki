@@ -5,7 +5,7 @@ This meeting is held virtually via Zoom **every Wednesday** at [**1:00pm Eastern
 
 ## Meeting Minutes
 
-* January 4, 2023 - cancelled
+* [[January 4, 2023]] - cancelled, but happening anyway!
 * [[January 11, 2023]]
 * [[January 18, 2023]]
 * [[January 25, 2023]]
