@@ -18,6 +18,7 @@ Conversion notes:
 * Mon Jan 09 2023 04:23:25 GMT-0800 (PST)
 * Source doc: Camp Planning Notes and Communication
 * Tables are currently converted to HTML tables.
+Note: Google Page source is maintained here: https://docs.google.com/document/d/1fxP-XCWKAesNikEHR5zvjkJBV2FfsYA4YyVxRHdhy1U/edit#
 ----->
 
 
