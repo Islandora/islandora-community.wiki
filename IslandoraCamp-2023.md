@@ -20,6 +20,7 @@ Conversion notes:
 * Tables are currently converted to HTML tables.
 Note: Google Page source is maintained here: https://docs.google.com/document/d/1fxP-XCWKAesNikEHR5zvjkJBV2FfsYA4YyVxRHdhy1U/edit#
 ----->
+![Islandora_Virtual_Camp_EventBrite](https://user-images.githubusercontent.com/467898/211310411-e41eaee4-0bde-4215-a6a0-0354b85348e3.png)
 
 
 Islandora Camp _ENGAGE_ is a Virtual (Zoom) camp that will be held March 20th and 21st, 2023. The camp brings together our community for learning and sharing about Islandora software. Come and meet others in the community and learn more about the latest and greatest in Islandora. 
