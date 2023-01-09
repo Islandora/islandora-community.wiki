@@ -1,155 +1,155 @@
-Islandora Camp ENGAGE is a Virtual (Zoom) camp that will be held March 20th and 21st, 2023. The camp brings together our community for learning and sharing about Islandora software. Come and meet others in the community and learn more about the latest and greatest in Islandora.
+<!-----
 
-By registering you agree to abide by the [Islandora Community's Code of Conduct. ](https://www.islandora.ca/code-of-conduct)
+Yay, no errors, warnings, or alerts!
 
-[Submit your ideas for Tuesday afternoon sessions. ](https://forms.gle/iuz1pvmUqhYdK6g47)
+Conversion time: 0.476 seconds.
+
+
+Using this Markdown file:
+
+1. Paste this output into your source file.
+2. See the notes and action items below regarding this conversion run.
+3. Check the rendered output (headings, lists, code blocks, tables) for proper
+   formatting and use a linkchecker before you publish this page.
+
+Conversion notes:
+
+* Docs to Markdown version 1.0β34
+* Mon Jan 09 2023 04:23:25 GMT-0800 (PST)
+* Source doc: Camp Planning Notes and Communication
+* Tables are currently converted to HTML tables.
+----->
+
+
+Islandora Camp _ENGAGE_ is a Virtual (Zoom) camp that will be held March 20th and 21st, 2023. The camp brings together our community for learning and sharing about Islandora software. Come and meet others in the community and learn more about the latest and greatest in Islandora. 
+
+By registering you agree to abide by the [Islandora Community’s Code of Conduct. ](https://www.islandora.ca/code-of-conduct)
+
+[Submit your ideas for Tuesday afternoon sessions. ](https://forms.gle/iuz1pvmUqhYdK6g47)
 
 Register now
 
-Monday, March 20th 
--------------------
 
-|
+## Monday, March 20th 
 
-Time
 
- |
-
-Description
-
- |
-|
-
-8:30-10:30 a.m. 
-
- |
-
-Islandora coffee talk
-
+<table>
+  <tr>
+   <td>Time
+   </td>
+   <td>Description
+   </td>
+  </tr>
+  <tr>
+   <td>8:30-10:30 a.m. 
+   </td>
+   <td><strong>Islandora coffee talk </strong>
+<p>
 Grab a cup of coffee and come and meet other Islandora community members and ask questions before the excitement of the day starts!
+   </td>
+  </tr>
+  <tr>
+   <td>10:30-11:00
+   </td>
+   <td><strong>Welcome and Housekeeping</strong>
+<p>
+Make the most out of your camp experience by learning our virtual practices. 
+<p>
+Unconference organizing: View submitted proposals for sessions Tuesday afternoon and <a href="https://forms.gle/iuz1pvmUqhYdK6g47">submit your own topics. </a>
+   </td>
+  </tr>
+  <tr>
+   <td>11:00 - 12:30
+   </td>
+   <td><strong>Introduction to Islandora</strong>
+<p>
+What is Islandora and what is it used for? Come and learn the high-level details of the software and how it is developed. 
+   </td>
+  </tr>
+  <tr>
+   <td>12:30-1:00
+   </td>
+   <td><strong><em>Break and social activity - Install Docker Starter Site for the afternoon sessions</em></strong>
+   </td>
+  </tr>
+  <tr>
+   <td>1:00-4:30 (with afternoon break)
+   </td>
+   <td><strong>Introducing the Islandora Starter Site pt. 1 (for developers and for site builders)</strong>
+<p>
+Learn all about the new defaults in Islandora and how to use the Starter Site to make your own Islandora instance. Bring your own 
+   </td>
+  </tr>
+  <tr>
+   <td>4:30 - 5:30
+   </td>
+   <td><strong>Islandora wind down</strong>
+<p>
+Rest and reflect on your successes and ask questions. 
+   </td>
+  </tr>
+</table>
 
- |
-|
 
-10:30-11:00
 
- |
+## Tuesday, March 21st 
 
-Welcome and Housekeeping
 
-Make the most out of your camp experience by learning our virtual practices.
-
-Unconference organizing: View submitted proposals for sessions Tuesday afternoon and [submit your own topics. ](https://forms.gle/iuz1pvmUqhYdK6g47)
-
- |
-|
-
-11:00 - 12:30
-
- |
-
-Introduction to Islandora
-
-What is Islandora and what is it used for? Come and learn the high-level details of the software and how it is developed. 
-
- |
-|
-
-12:30-1:00
-
- |
-
-Break and social activity - Install Docker Starter Site for the afternoon sessions
-
- |
-|
-
-1:00-4:30 (with afternoon break)
-
- |
-
-Introducing the Islandora Starter Site pt. 1 (for developers and for site builders)
-
-Learn all about the new defaults in Islandora and how to use the Starter Site to make your own Islandora instance. Bring your own 
-
- |
-|
-
-4:30 - 5:30
-
- |
-
-Islandora wind down
-
-Rest and reflect on your successes and ask questions. 
-
- |
-
-Tuesday, March 21st 
---------------------
-
-|
-
-Time
-
- |
-
-Description
-
- |
-|
-
-8:30-10:30 a.m. 
-
- |
-
-Islandora coffee talk
-
+<table>
+  <tr>
+   <td>Time
+   </td>
+   <td>Description
+   </td>
+  </tr>
+  <tr>
+   <td>8:30-10:30 a.m. 
+   </td>
+   <td><strong>Islandora coffee talk </strong>
+<p>
 Grab a cup of coffee and come and meet other Islandora community members and ask questions before the excitement of the day starts!
+   </td>
+  </tr>
+  <tr>
+   <td>10:30-12:00
+   </td>
+   <td>
+<ul>
 
- |
-|
+<li><em>Unconference Schedule </em>
+<strong>Welcome & How to contribute to Islandora </strong>
+<ul>
 
-10:30-12:00
+<li>Making and contributing code
 
- |
+<li>Writing documentation
 
--   Unconference Schedule
+<li>Becoming an Islandora committer
+</li>
+</ul>
+</li>
+</ul>
+   </td>
+  </tr>
+  <tr>
+   <td>12:00-12:30
+   </td>
+   <td><strong><em>Break and social activity </em></strong>
+   </td>
+  </tr>
+  <tr>
+   <td>12:30 - 4:30
+   </td>
+   <td>Unconference Sessions
+   </td>
+  </tr>
+  <tr>
+   <td>4:30 - 5:30
+   </td>
+   <td><strong>Islandora wind down </strong>
+<p>
+Hang out by the virtual fire and share your thoughts about the future of Islandora. 
+   </td>
+  </tr>
+</table>
 
-Welcome & How to contribute to Islandora 
-
--   Making and contributing code
-
--   Writing documentation
-
--   Becoming an Islandora committer
-
- |
-|
-
-12:00-12:30
-
- |
-
-Break and social activity 
-
- |
-|
-
-12:30 - 4:30
-
- |
-
-Unconference Sessions\
- |
-|
-
-4:30 - 5:30
-
- |
-
-Islandora wind down
-
-Hang out by the virtual fire and share your thoughts about the future of Islandora. 
-
- |
