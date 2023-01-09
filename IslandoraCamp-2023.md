@@ -149,7 +149,7 @@ Grab a cup of coffee and come and meet other Islandora community members and ask
    </td>
    <td><strong>Islandora wind down </strong>
 <p>
-Hang out by the virtual fire and share your thoughts about the future of Islandora. 
+Hang out and share your thoughts and ideas from the camp. 
    </td>
   </tr>
 </table>
