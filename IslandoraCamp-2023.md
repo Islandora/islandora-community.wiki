@@ -29,7 +29,7 @@ By registering you agree to abide by the [Islandora Community’s Code of Conduc
 
 [Submit your ideas for Tuesday afternoon sessions. ](https://forms.gle/iuz1pvmUqhYdK6g47)
 
-[Register now](https://www.eventbrite.ca/e/islandora-camp-2023-tickets-463658012597)
+**[Register now](https://www.eventbrite.ca/e/islandora-camp-2023-tickets-463658012597)**
 
 
 ## Monday, March 20th 
