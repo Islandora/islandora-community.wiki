@@ -31,10 +31,10 @@ Host key can be found in the description of the TAG Slack channel.
 # Meeting Minutes
 
 ## TAG administrative stuff (recap/refresh)
- *Rosie: Discussed how our meetings are open but the group, email, and google drive are closed. 
-   *Luke: raised that we would need to be careful if we bring up any critical security issue that can't be made public right away.  Rosie purposed that we do an ad-hoc closed meeting in these scenarios and Luke agreed.
-   *Luke: added bookmark for tag meeting to slack channel to help folks find it. 
- *Rosie: Rosie pointed out that the host key and conference information is pinned in the slack channel if folks need it to chair etc. 
+* Rosie: Discussed how our meetings are open but the group, email, and google drive are closed. 
+* Luke: raised that we would need to be careful if we bring up any critical security issue that can't be made public right away.  Rosie purposed that we do an ad-hoc closed meeting in these scenarios and Luke agreed.
+* Luke: added bookmark for tag meeting to slack channel to help folks find it. 
+* Rosie: Rosie pointed out that the host key and conference information is pinned in the slack channel if folks need it to chair etc. 
 
 ## Matomo
 * Rosie/Willow: brought up the item from the tech call regarding Matomo.
