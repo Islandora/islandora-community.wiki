@@ -79,7 +79,7 @@ What is Islandora and what is it used for? Come and learn the high-level details
    </td>
    <td><strong>Introducing the Islandora Starter Site pt. 1 (for developers and for site builders)</strong>
 <p>
-Learn all about the new defaults in Islandora and how to use the Starter Site to make your own Islandora instance. Bring your own 
+Learn all about the new features in Islandora and how the Starter Site can help you build your own Islandora instance. 
    </td>
   </tr>
   <tr>
