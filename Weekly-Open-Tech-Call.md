@@ -6,7 +6,7 @@ Anybody can come to a weekly tech call, and can contribute to the agenda. If you
 * Zoom link: https://zoom.us/j/97345581392
 
 **Find current meeting minutes here:**
-* [[Tech Call Meetings 2022]]
+
 * [[Tech Call Meetings 2023]]
 
 ## Archived
@@ -19,3 +19,4 @@ Notes from prior to 2022 are hosted in the [Documentation Wiki](https://github.c
 * [Tech Call Meetings 2019](https://github.com/Islandora/documentation/wiki/2019)
 * [Tech Call Meetings 2020](https://github.com/Islandora/documentation/wiki/2020)
 * [Tech Call Meetings 2021](https://github.com/Islandora/documentation/wiki/Tech-Call-2021)
+* [[Tech Call Meetings 2022]]
