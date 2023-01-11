@@ -22,7 +22,6 @@ These are the core members of TAG and will take on chair of the meeting if there
 
 Note that links are to the document repository only. New issues in other repositories or organizations will not appear in this list, and should be added by interested parties directly to the agenda.
 
-1. Open consultation of LSAP and Committers changes - Chaired by Rosie. Relevant docs are [here](https://docs.google.com/document/d/15ghhATpxNBt_Vs1bRhvTTVFEzBJmNce3DpBOgugmU_g/edit?usp=share_link) and [here](https://docs.google.com/document/d/1PlQxWWHjzGDcXAltBW3FApNOuEZfbEvPwlXEK8v3jD0/edit?usp=share_link)
 1. [PR Roundup- Link sorted by recently updated](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+user%3AIslandora-Devops+is%3Apr+draft%3Afalse+sort%3Aupdated-desc)
 1. [Issue Roundup - Link sorted by recently updated](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+user%3AIslandora-Devops+sort%3Aupdated-desc)
 1. Review of [mailing list](https://groups.google.com/g/islandora) 
