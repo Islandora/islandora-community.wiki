@@ -1,6 +1,6 @@
 ## About
 
-The meetings of the [[Technical Advisory Group]] are open to everyone. 
+The meetings of the [[Technical Advisory Group (TAG)]] are open to everyone. 
 
 * Time: Every second Wednesday of the month, [**3:00pm Eastern Time US**](https://dateful.com/convert/est-edt-eastern-time?t=15)
 * Zoom link: https://us02web.zoom.us/j/968367412 (or see the individual agendas)
