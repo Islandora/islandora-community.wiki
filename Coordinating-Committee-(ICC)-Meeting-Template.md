@@ -12,8 +12,8 @@
 # Agenda
  
 * Interest Group and Code of Conduct Committee Updates
-* Islandora Events: feedback on Islandora Camp plan from Krista
-* SOAR analysis of ICC priorities for 2023
+* Islandora Events
+* [Add action items from previous meetings, use [topics roster](https://docs.google.com/document/d/1Pox0AnHO2oORbQIFR1MizJmtg9SwXF-FuyHEmYlNv1k/edit) to populate agenda items]
 
 ## Interest Group Updates
 
