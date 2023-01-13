@@ -54,7 +54,7 @@
     * introduction of new IF intern
     * discussion about strategy/technical roadmap? very important but possibly very contentious issue, uncertain about best format for this discussion
     * discussion about role of IF/ICC as a whole? How could ICC benefit community best?
-    * Possibly invite Aryn Griffith from Lyrasis/Fedora to talk about Fedora mig
+    * Possibly invite Aryn Griffith from Lyrasis/Fedora to talk about Fedora migration toolkit
     * Amy will talk to Kirsta about her priorities, will be in touch on Slack to firm up schedule
 ## SOAR analysis
 * Strengths, Opportunities, Aspirations, Results
