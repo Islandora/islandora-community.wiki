@@ -7,7 +7,7 @@ The Islandora Foundation LG holds responsibility for defining an effective Roadm
 ## Q1 (to end March) 
 
 * Sprint for Starter Site and Sandbox replacement.
-* IslandoraCamp 2023
+* [IslandoraCamp 2023](https://github.com/Islandora/islandora-community/wiki/IslandoraCamp-2023)
 
 ## Q2 (to end June)
 
