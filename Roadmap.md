@@ -2,16 +2,9 @@ The following is a living document.
 
 The Islandora Foundation LG holds responsibility for defining an effective Roadmap document format, ensuring that Islandora’s broad strategic objectives are listed, and that resources made available at member institutions to make progress towards the objectives on the roadmap. 
 
-Over 2022, Islandora commits to supporting the community in a smooth transition to the next generation of our software, and building on substantial work done in recent months for the development of the community and our feature-rich, forward-facing codebase. 
+## Q1 (to end March)
 
-## Q1 (to end April)
-
-* New Islandora.ca Website Launch ✅ 
-* Author new [Conflict of Interest Policy](https://docs.google.com/document/d/1tR4BIUYh9RhqEa0tYuVWSD0lCDMsqk3RoWZcj-20YBo/edit)✅ 
-* Islandora AGM ✅ 
-* Reorganize Github Wikis  ✅ 
-  * Complete migration and communicate about the change ✅ 
-
+* Sprint for Starter Site and Sandbox replacement.
 
 ## Q2 (to end June)
 
@@ -32,5 +25,5 @@ Over 2022, Islandora commits to supporting the community in a smooth transition 
 
 ## Q4 (to end December)
 * end user documentation sprint 
-* 2023 Roadmap released
+* 2024 Roadmap released
 
