@@ -15,7 +15,7 @@ The Islandora Foundation LG holds responsibility for defining an effective Roadm
 
 ## Q3 (to end September)
 
-* IslandoraCon 2023
+* [IslandoraCon 2023](https://2023.islandora.ca/)
 
 ## Q4 (to end December)
 
