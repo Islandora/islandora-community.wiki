@@ -19,5 +19,5 @@ The Islandora Foundation LG holds responsibility for defining an effective Roadm
 
 ## Q4 (to end December)
 
-* 2024 Roadmap released
+* 2024 Roadmap released (as version of this page)
 
