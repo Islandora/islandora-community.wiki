@@ -42,13 +42,20 @@
 * CoC update: one resignation from committee; training for new committee members preferably by external trainers, if necessary has to be done by CoC members who attended training earlier; figuring out availability during Islandora events; committee meetings scheduled Jan/Feb
 ## Islandora events
 * IslandoraCamp 2023
+    * https://github.com/Islandora/islandora-community/wiki/IslandoraCamp-2023
     * virtual event, unconference format
     * feedback to call for ideas for Tuesday?
     * ICC suggests more clarifying language about unconference format and what happens to submitted proposals (when are they revealed/decided upon)
 * Open Meeting coming up Jan 31st
     * possible ICC contributions? discussion about Islandora priorities, presentation about SOAR analysis?
     * possible vendor contributions? Sarah will ask at born digital about Oral Histories functionality
-    * leadership update
+    * leadership update 
+    * IslandoraCamp update
     * introduction of new IF intern
     * discussion about strategy/technical roadmap? very important but possibly very contentious issue, uncertain about best format for this discussion
     * discussion about role of IF/ICC as a whole? How could ICC benefit community best?
+    * Amy will talk to Kirsta about her priorities, will be in touch on Slack to firm up schedule
+## SOAR analysis
+* Strengths, Opportunities, Aspirations, Results
+* https://docs.google.com/document/d/16PfEfThGd5zaEB2EqlFZuVZqHD8VIBBKzemQqc0E6Rk/edit
+* 
