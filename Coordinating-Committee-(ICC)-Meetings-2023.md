@@ -5,7 +5,6 @@
 * [[ICC:February 24, 2023]]
 * [[ICC:March 10, 2023]]
 * [[ICC:March 24, 2023]]
-* [[ICC:April 7, 2023]]
 * [[ICC:April 21, 2023]]
 * [[ICC:May 5, 2023]]
 * [[ICC:May 19, 2023]]
