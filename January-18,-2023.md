@@ -16,7 +16,17 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Willow 🪑
 
 ## Attendees
-* 
+* Willow Gillingham (Chair)
+* Yamil Suarez
+* Don Richards
+* Alexander O’Neill
+* Rebel Cummings-Sauls
+* Jordan Dukart
+* Adam Vessey
+* Will P
+* Annie Oelschlager
+* Rosie Le Faive
+* Rebecca Power (notes)
 
 ## Agenda
 
