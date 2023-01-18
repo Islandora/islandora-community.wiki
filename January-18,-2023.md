@@ -30,3 +30,26 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+* Pull requests: 
+    * [https://github.com/Islandora/documentation/pull/2204](https://github.com/Islandora/documentation/pull/2204)
+        * Approved. Will be helpful for Windows users. No one to test, but is a straightforward enough fix.
+    * [https://github.com/Islandora/islandora/pull/924](https://github.com/Islandora/islandora/pull/924)
+        * Indexing–will be useful. Rosie is going to review it to ensure it works, and Nole will also review it.
+    * [https://github.com/Islandora/documentation/pull/2191](https://github.com/Islandora/documentation/pull/2191)
+        * Added another commit to update a couple of things. The playbook instructions are very out of date. Alexander will test it on Mac.
+    * [https://github.com/Islandora/controlled_access_terms/pull/89](https://github.com/Islandora/controlled_access_terms/pull/89)
+        * Seth requested Willow to review.
+    * [https://github.com/Islandora/islandora/pull/913](https://github.com/Islandora/islandora/pull/913)
+        * Needs to be reviewed. 
+    * [https://github.com/Islandora/controlled_access_terms/pull/91](https://github.com/Islandora/controlled_access_terms/pull/91)
+        * Rosie will work on. 
+* Issues:
+    * [https://github.com/Islandora/documentation/issues/2205](https://github.com/Islandora/documentation/issues/2205)
+        * Jordan is going to try to find the issue happening in Drupal causing this. 
+    * [https://github.com/Islandora/documentation/issues/2200](https://github.com/Islandora/documentation/issues/2200)
+    * [https://github.com/Islandora/documentation/issues/2201](https://github.com/Islandora/documentation/issues/2201) 
+        * Enhancing Islandora as RDF metadata. Will leave so the discussion can be continued.
+    * [https://github.com/Islandora/islandora_mirador/issues/17](https://github.com/Islandora/islandora_mirador/issues/17)
+        * Alexander: A lot of people want movement on this. Placeholder for ongoing work. 
+* Reviewed Newsgroup Messages
+* Discussed the Starter Site
