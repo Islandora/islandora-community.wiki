@@ -31,7 +31,7 @@ By registering you agree to abide by the [Islandora Community’s Code of Conduc
 
 **[Register now](https://www.eventbrite.ca/e/islandora-camp-2023-tickets-463658012597)**
 
-**Please note: All the times provided are EST**
+**Please note: All the times provided are Eastern**
 
 
 ## Monday, March 20th 
