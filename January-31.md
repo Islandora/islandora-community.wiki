@@ -13,7 +13,7 @@
 |----------------|--------------------------------------------------|----------------|
 | 12:00 - 12:20   | Welcome & Foundation Updates                    |  ICC and Code of Conduct committee -- Amy<br>Islandora Foundation -- Kirsta         |
 | 12:20 - 12:45    | Migration Toolkit (Lyrasis)                 |   Arran Griffith             |
-| 12:45 - 1:15    |   Open Q&A                  |                |
+| 12:45 - 1:15    |   Open Q&A                  |  Don Richards              |
 
 ## Announcements
 
