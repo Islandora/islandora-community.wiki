@@ -7,7 +7,7 @@
 
 **[Register for a calendar invite and Zoom link](https://us02web.zoom.us/meeting/register/tZIpd-GqqzgoGtwVhHG_JUZsPrYuRteCyEyZ)**
 
-## Agenda (draft, subject to change)
+## Agenda
 
 | Time (Eastern) | Topic                                            | Speaker(s)     |
 |----------------|--------------------------------------------------|----------------|
