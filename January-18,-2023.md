@@ -17,7 +17,7 @@ These are the core members of TAG and will take on chair of the meeting if there
 
 ## Attendees
 * Willow Gillingham (chair)
-* Yamil Suarez
+* Yamil Suárez
 * Don Richards
 * Alexander O’Neill
 * Rebel Cummings-Sauls
