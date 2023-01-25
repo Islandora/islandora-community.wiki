@@ -1,0 +1,31 @@
+
+* Notes per [Schedule](https://docs.google.com/document/d/1V9wMQYrkgnI86o1jFdCT4Lxq72Pyff56Ug8ITQLVf-A/edit)
+* [Topics List](https://docs.google.com/document/d/1Pox0AnHO2oORbQIFR1MizJmtg9SwXF-FuyHEmYlNv1k/edit)
+* [Islandora Coordinating Committee Google Drive Folder](https://drive.google.com/drive/folders/17zssKTB3EAcrIfaBJLBBZ9Of0mRUTUnt?usp=sharing) 
+* [Islandora Code of Conduct](https://www.islandora.ca/code-of-conduct) 
+
+## Attending: 
+
+[please add attendees]
+[indicate Chair, notes]
+
+# Agenda
+ 
+* Interest Group Updates
+* [Code of Conduct edits](https://docs.google.com/document/d/1AU90Hs8LVAxTc5tiUg3eaoz-a9jbWK7XE25LzE8obtU/edit#heading=h.3bk63ytz60fd) to conform with best practices
+* [Open Meeting Jan 31](https://github.com/Islandora/islandora-community/wiki/January-31) [ICC update](https://docs.google.com/presentation/d/1hHqeKw5LbD0625gBlUnCQIiBqxR4J_TWxFJhTLf3jso/edit?usp=sharing), planning for Feb 28 Open Meeting
+* Event planning -- IslandoraCon 2023 planning meetings have begun
+* SOAR analysis follow-up discussion
+
+## Interest Group Updates
+
+* **Metadata IG** (Rosie)
+* **IR interest group** (Don)
+* **Documentation Interest Group** (Yamil or Mirko)
+ 
+## Islandora Events
+
+## Action Items
+* Notes for next meeting:
+ 
+# Notes
