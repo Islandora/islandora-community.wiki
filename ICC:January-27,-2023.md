@@ -15,7 +15,7 @@
 * [Code of Conduct edits](https://docs.google.com/document/d/1AU90Hs8LVAxTc5tiUg3eaoz-a9jbWK7XE25LzE8obtU/edit#heading=h.3bk63ytz60fd) to conform with best practices
 * [Open Meeting Jan 31](https://github.com/Islandora/islandora-community/wiki/January-31) [ICC update](https://docs.google.com/presentation/d/1hHqeKw5LbD0625gBlUnCQIiBqxR4J_TWxFJhTLf3jso/edit?usp=sharing), planning for Feb 28 Open Meeting
 * Event planning -- IslandoraCon 2023 planning meetings have begun
-* SOAR analysis follow-up discussion
+* SOAR analysis follow-up discussion -- meeting with Leadership Group?
 
 ## Interest Group Updates
 
