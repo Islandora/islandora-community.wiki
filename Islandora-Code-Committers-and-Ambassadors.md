@@ -110,8 +110,4 @@ If they accept, then do:
 
 # Islandora Ambassadors
 
-This year the ICC is hoping to create an "Islandora Ambassadors program" that will identify and empower Islandora contributors. This overlaps with committers, but is a wider program to share responsibility for non-code activities in the Islandora community.
-
-* Coming this year!
-* Participates as a community leader
-* Completes non-code responsibilities in the community
+Islandora Ambassadors are people that identify as contacts for newcomers (especially at events). Look for the Ambassador badge if you are new and looking for a friendly face. 
