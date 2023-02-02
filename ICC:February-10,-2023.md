@@ -1,0 +1,33 @@
+
+* Notes per [Schedule](https://docs.google.com/document/d/1V9wMQYrkgnI86o1jFdCT4Lxq72Pyff56Ug8ITQLVf-A/edit)
+* [Topics List](https://docs.google.com/document/d/1Pox0AnHO2oORbQIFR1MizJmtg9SwXF-FuyHEmYlNv1k/edit)
+* [Islandora Coordinating Committee Google Drive Folder](https://drive.google.com/drive/folders/17zssKTB3EAcrIfaBJLBBZ9Of0mRUTUnt?usp=sharing) 
+* [Islandora Code of Conduct](https://www.islandora.ca/code-of-conduct) 
+
+## Attending: 
+
+[please add attendees]
+[indicate Chair, notes]
+
+# (DRAFT) Agenda : joint meeting with Leadership Group
+
+* Discussion of strategic priorities for 2023 
+   * What are 1-2 top strategic priorities for the Islandora Community for this year?
+   * What are our strategic goals for community development of software?
+   * How can we connect our strategic goals and priorities with Roadmap development/maintenance? 
+* Interest Group and Code of Conduct Committee Updates
+* February 28 Open Meeting Planning
+
+
+## Interest Group Updates
+
+* **Metadata IG** (Rosie)
+* **IR interest group** (Don)
+* **Documentation Interest Group** (Yamil or Mirko)
+ 
+## Islandora Events
+
+## Action Items
+* Notes for next meeting:
+ 
+# Notes
