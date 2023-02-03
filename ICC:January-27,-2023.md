@@ -29,3 +29,9 @@
 * Notes for next meeting:
  
 # Notes
+* Interest Group Updates
+ * Sent most invites to the groups for a future time to come to this meeting or to the Open meeting
+ * DIG
+* * Meeting on the 18th to discuss a new wiki
+* * Pilot the wiki for the starter site, not sure if that will be Github or Mediawiki
+* * Idea is that a wiki is a lower threshold way to edit and contribute documentation
