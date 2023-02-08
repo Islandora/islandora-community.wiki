@@ -9,14 +9,12 @@
 [please add attendees]
 [indicate Chair, notes]
 
-# (DRAFT) Agenda : joint meeting with Leadership Group
+# Agenda
 
-* Discussion of strategic priorities for 2023 informed by [ICC SOAR analysis on Jan 19](https://docs.google.com/document/d/16PfEfThGd5zaEB2EqlFZuVZqHD8VIBBKzemQqc0E6Rk/edit#heading=h.nm4ve2jqjsbn)
-   * What are 1-2 top strategic priorities for the Islandora Community for this year?
-   * What are our strategic goals for community development of software?
-   * How can we connect our strategic goals and priorities with Roadmap development/maintenance? 
 * Interest Group and Code of Conduct Committee Updates
+* TAG update
 * February 28 Open Meeting Planning
+* Planning for Feb 25 ICC/LG joint meeting
 
 
 ## Interest Group Updates
