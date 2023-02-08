@@ -55,7 +55,7 @@ Note that links are to the document repository only. New issues in other reposit
 * Rosie: we don’t have the technical capacity to be a manager and can provide ways to do things within the constraints of Drupal. Anything more than providing examples and documentation is labour that needs to be paid for. But we should provide documentation and examples.
 * Google Groups thread referenced that touches on this: [https://groups.google.com/g/islandora/c/k4IR9rpiViA/m/FaIxmMj_CAAJ](https://groups.google.com/g/islandora/c/k4IR9rpiViA/m/FaIxmMj_CAAJ) 
 * Jordan: as soon as you take possession of a config and deploy it you now own it and maintain it and you should ensure that things work.
-* Will: this is a problem of our own making and is extremely usual to have more than one build system.
+* Will: this is a problem of our own making and is extremely unusual to have more than one build system.
 * Jordan: circling back, there is an onus on people that are reviewing PRs to understand (on the module side at least) what constitutes a breaking change or not. We should be including a bunch of those giant changes all at once so people don’t have to do these upgrades consistently.
 * Seth: if someone wants to do a documentation PR we can look at it then.
 * Rosie: with the starter site, where do we want the documentation to live?
