@@ -23,8 +23,8 @@ Amy contacted DevOps Interest Group (DIG) and Multi-Tenancy Interest Group (MIG)
 Last meeting discussed forward and backward compatibility. More planning has been done than is clear from the roadmap website. Vision definition should involve the community. Big initiatives like modularization especially need communication. Recent changes to structure: TAG is now a subset of commiters. Modules and components can now have maintainer, who must be commiters. When components or modules don't have a maintainer, the whole maintainer group manages and there is provision for dropping. Better communication and documentation would make it easier to join Islandora community, not having to attend meetings to learn about what is happening. Need examples of what Islandora is supposed to look like, but this challenging because goals/roadmap not worked out for all. 
 
 
-* February 28 Open Meeting Planning
-** Institutional Repo group update. 
+* February 28 Open Meeting Planning. 
+* > Institutional Repo group update. 
 
 * Planning for Feb 25 ICC/LG joint meeting
 Meeting delayed to the 25th because of misunderstanding with LG. 
