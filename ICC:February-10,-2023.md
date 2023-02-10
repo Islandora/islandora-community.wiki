@@ -24,8 +24,8 @@ Last meeting discussed forward and backward compatibility. More planning has bee
 
 
 * February 28 Open Meeting Planning. 
-* **Institutional Repo group update. 
-* **Call for topics to the community
+    * Institutional Repo group update. 
+    * Call for topics to the community
 * **Drupal Migrate as alternative to Workbench. Informal discussion about member experiences.
 * **Updates on Starter Site and Modularization?
 * **Documentation, Metadata Interest Groups updates?
