@@ -17,16 +17,14 @@ Alistair Morrison
 # Agenda
 
 * Interest Group and Code of Conduct Committee Updates
-Amy contacted DevOps Interest Group (DIG) and Multi-Tenancy Interest Group (MIG) about what support they need from ICC. Once the Starter Site is more complete they may want more support. Institutional Repository group Feb 16th will be discussing working with vendors DGI and Born Digital, and coordinating with shared Islandora. 
-
-Discussion of ways to keep better track of action items from all the committees and interest groups. Suggestions: Slack notifications? Wiki page list of links to initiatives, action items, and accomplishments. 
+Amy contacted DevOps Interest Group (DIG) and Multi-Tenancy Interest Group (MIG) about what support they need from ICC. Once the Starter Site is more complete they may want more support. Institutional Repository group Feb 16th will be discussing working with vendors DGI and Born Digital, and coordinating with shared Islandora. Discussion of ways to keep better track of action items from all the committees and interest groups. Suggestions: Slack notifications? Wiki page list of links to initiatives, action items, and accomplishments. 
 
 * Technical Advisory Group (TAG) update
 Last meeting discussed forward and backward compatibility. More planning has been done than is clear from the roadmap website. Vision definition should involve the community. Big initiatives like modularization especially need communication. Recent changes to structure: TAG is now a subset of commiters. Modules and components can now have maintainer, who must be commiters. When components or modules don't have a maintainer, the whole maintainer group manages and there is provision for dropping. Better communication and documentation would make it easier to join Islandora community, not having to attend meetings to learn about what is happening. Need examples of what Islandora is supposed to look like, but this challenging because goals/roadmap not worked out for all. 
 
 
 * February 28 Open Meeting Planning
-Institutional Repo group update. 
+** Institutional Repo group update. 
 
 * Planning for Feb 25 ICC/LG joint meeting
 Meeting delayed to the 25th because of misunderstanding with LG. 
