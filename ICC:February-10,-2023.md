@@ -24,14 +24,14 @@ Last meeting discussed forward and backward compatibility. More planning has bee
 
 
 * February 28 Open Meeting Planning. 
-* **Institutional Repo group update.** 
-* **Call for topics to the community**
-* **Drupal Migrate as alternative to Workbench. Informal discussion about member experiences.** 
-* **Updates on Starter Site and Modularization?**
-* **Documentation, Metadata Interest Groups updates?**  
-* **Code of Conduct Committee update?** 
-* **Site demos, e.g., Vassar?** 
-* **Islandora Camp preview?** 
+*     Institutional Repo group update. 
+* **Call for topics to the community
+* **Drupal Migrate as alternative to Workbench. Informal discussion about member experiences.
+* **Updates on Starter Site and Modularization?
+* **Documentation, Metadata Interest Groups updates?
+* **Code of Conduct Committee update?
+* **Site demos, e.g., Vassar? 
+* **Islandora Camp preview? 
 
 * Planning for Feb 25 ICC/LG joint meeting. See [Planning Document](https://docs.google.com/document/d/16z6hKcQd8DLNdKh86iZCJd7pO1f5CsD5Mntoq5EtRrg/edit#heading=h.hc5cagb51ca1)
 Meeting delayed to the 25th because of misunderstanding with LG. Challenges - communicating problems without being negative? It's not clear who is responsible for making big technical decisions. Is there an avenue for a constructive conversation? Could the ICC take on a role communicating to the larger community for leadership and developer community. Documenting the Roadmap. Need to communicate where the product is headed. Current roadmap does not layout strategic vision. [https://github.com/Islandora/islandora-community/wiki/Roadmap](https://github.com/Islandora/islandora-community/wiki/Roadmap). Need a roadmap for the product not just plan for what we are going to work on next. Migration has had a big impact on community. What do we do to support institutions that are still on Islandora 7? e.g., provide a MODS transform from 7 to 8, document a basic migration path. ICC will propose areas we are ready to work on improving. 
