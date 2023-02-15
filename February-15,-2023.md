@@ -12,11 +12,19 @@ These are the core members of TAG and will take on chair of the meeting if there
 
 * Don 
 * Seth
-* Rosie 🪑
-* Willow
+* Rosie 
+* Willow 🪑
 
 ## Attendees
-* 
+* Willow Gillingham (chair)
+* Don Richards
+* Jordan Dukart
+* Adam Vessey
+* Seth Shaw
+* Annie Oelschlager
+* Alexander O’Neill
+* Josh d’Entremont
+* Rebecca Power (notes)
 
 ## Agenda
 
@@ -32,3 +40,48 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+### Pull Requests
+
+
+
+* [https://github.com/Islandora/islandora/pull/928](https://github.com/Islandora/islandora/pull/928)
+    * Willow will review if possible, if not will comment on it and move on. Will talk to Noah and Gavin.
+* [https://github.com/Islandora/islandora/pull/926](https://github.com/Islandora/islandora/pull/926)
+    * Don attempted to review.
+    * Rosie is listed as a reviewer but hasn’t had the chance yet.
+    * WIllow may be able to provide better screenshots. 
+    * Don and Willow to work on after meeting.
+* [https://github.com/Islandora/islandora/pull/913](https://github.com/Islandora/islandora/pull/913)
+    * Rosie and Jordan have been discussing.
+
+
+### Issues
+
+
+
+* [https://github.com/Islandora/documentation/issues/2069](https://github.com/Islandora/documentation/issues/2069)
+    * A PR is going to be put in for this.
+* [https://github.com/Islandora/documentation/issues/2210](https://github.com/Islandora/documentation/issues/2210)
+    * Annie: no way of updating documentation.
+    * [https://github.com/Islandora/documentation/settings/installations](https://github.com/Islandora/documentation/settings/installations)
+    * The build that failed in Travis: [https://app.travis-ci.com/github/Islandora/documentation/builds/260107055](https://app.travis-ci.com/github/Islandora/documentation/builds/260107055)
+        * Couldn’t find the pull request.
+    * Annie is going to update and try to put in a new PR.
+    * Seth told it to try again and it completed so in theory it should be up-to-date.
+    * Annie checked and it is not showing up. 
+    * Annie submitted it as a PR to see if someone can commit it.
+        * [https://github.com/Islandora/documentation/pull/2211](https://github.com/Islandora/documentation/pull/2211)
+    * May be best to switch over to Github actions as Travis is still giving errors and is now requesting payment to continue.
+    * [https://github.com/marketplace/actions/deploy-mkdocs](https://github.com/marketplace/actions/deploy-mkdocs)
+    * Rebecca will raise the issue to Kirsta and bring it to next week's meeting.
+* [https://github.com/Islandora/islandora/issues/929](https://github.com/Islandora/islandora/issues/929)
+    * Seth: need to add a form to the filter.
+    * Existing filter: [https://github.com/Islandora/islandora/blob/2.x/src/Plugin/views/filter/NodeIsIslandora.php](https://github.com/Islandora/islandora/blob/2.x/src/Plugin/views/filter/NodeIsIslandora.php)
+* [https://github.com/Islandora/islandora/issues/927](https://github.com/Islandora/islandora/issues/927)
+* [https://github.com/Islandora/islandora_mirador/issues/17](https://github.com/Islandora/islandora_mirador/issues/17) 
+
+
+### Newsgroup Messages
+
+* [https://groups.google.com/g/islandora/c/9NAEQOueqdI](https://groups.google.com/g/islandora/c/9NAEQOueqdI)
+    * Ongoing discussion until the starter site is documented.
