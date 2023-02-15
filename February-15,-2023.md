@@ -40,6 +40,8 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+### Handling Feature Changes and Upgrade Paths
+* Bumped to next week.
 ### Pull Requests
 
 
