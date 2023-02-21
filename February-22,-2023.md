@@ -24,6 +24,7 @@ Note that links are to the document repository only. New issues in other reposit
 
 1. Handling Feature Changes and Upgrade Paths
 1. TravisCI and Github actions: [Documentation/Issues/2210](https://github.com/Islandora/documentation/issues/2210)
+    1. Big thanks to Adam from Kirsta & Islandora for all of the work done on this!
 1. [PR Roundup for Islandora Org- Link sorted by recently updated](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr+draft%3Afalse+sort%3Aupdated-desc+)
 1. [Issue Roundup - Link sorted by recently updated](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+sort%3Aupdated-desc)
 1. Review of [mailing list](https://groups.google.com/g/islandora) 
