@@ -11,7 +11,7 @@
 
 | Time (Eastern) | Topic                                            | Speaker(s)     |
 |----------------|--------------------------------------------------|----------------|
-| 12:00 - 12:30   | Welcome & Foundation Updates                    |  Kirsta Stapelfeldt\Amy Blau              |
+| 12:00 - 12:30   | Welcome & Foundation Updates                    |  Kirsta Stapelfeldt<br>Amy Blau              |
 | 12:30 - 1:00    |  Migration Coffee Talk               |    ICC facilitates            |
 | 1:00 - 1:30    |  Open Q & A                    |     Alexander O'Neill           |
 
