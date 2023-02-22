@@ -22,6 +22,7 @@ These are the core members of TAG and will take on chair of the meeting if there
 
 Note that links are to the document repository only. New issues in other repositories or organizations will not appear in this list, and should be added by interested parties directly to the agenda.
 
+1. Nigel visiting to talk about ISLE buildkit changes
 1. Handling Feature Changes and Upgrade Paths
 1. TravisCI and Github actions: [Documentation/Issues/2210](https://github.com/Islandora/documentation/issues/2210)
     1. Big thanks to Adam from Kirsta & Islandora for all of the work done on this!
