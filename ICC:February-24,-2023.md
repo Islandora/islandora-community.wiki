@@ -11,6 +11,7 @@
 
 # (DRAFT) Agenda : joint meeting with Leadership Group
 
+* Brief presentation to ground discussion? (Kirsta) [Presentation Slides](https://docs.google.com/presentation/d/1x0eLNikCWUZ9LQfcCz1lbv4AQEDqK3C5U4lO_zivJi4/edit?usp=sharing)
 * Discussion of strategic priorities for 2023 informed by [ICC SOAR analysis on Jan 19](https://docs.google.com/document/d/16PfEfThGd5zaEB2EqlFZuVZqHD8VIBBKzemQqc0E6Rk/edit#heading=h.nm4ve2jqjsbn)
    * What are 1-2 top strategic priorities for the Islandora Community for this year?
    * What are our strategic goals for community development of software?
