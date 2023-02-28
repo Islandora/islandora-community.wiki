@@ -20,4 +20,4 @@
 ## Resources and Recordings
 
 * [shared notes doc](https://docs.google.com/document/d/17SVhjxw_7paFpeA051Z7vFHHK7QdDkbeNQP4AlorrkE/edit?usp=share_link)
-* Add slides and recording links here
+* [slides](https://docs.google.com/presentation/d/1Y5CMibvwEW4iS_dxByczAKe-YrijHecxkbjS9HmXy-A/edit?usp=sharing)
