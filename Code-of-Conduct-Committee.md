@@ -18,4 +18,4 @@ Reports of violations will be received by CoC Committee members. You can expect 
 
 ## Code of Conduct Process
 
-The full Code of Conduct can be found [here](https://www.islandora.ca/code-of-conduct). The flowchart below outlines the Report Review and Determination Process when an incident is reported.
+The full Code of Conduct can be found [here](https://www.islandora.ca/code-of-conduct).
