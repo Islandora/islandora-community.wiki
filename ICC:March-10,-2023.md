@@ -14,7 +14,7 @@
 * Interest Group and Code of Conduct Committee Updates
 * Islandora Events: Islandora Camp March 20-21
 * Updates from LG/TAG: membership levels and recruitment; future joint meetings with LG? what makes sense?
-* Any final feedback on (Islandora Ambassador Program materials)[https://docs.google.com/document/d/1-Md0DEIBP5IuqvdJAbAmO1GT3odWpfoL0PBVeSyom0s/edit]? 
+* Any final feedback on [Islandora Ambassador Program materials](https://docs.google.com/document/d/1-Md0DEIBP5IuqvdJAbAmO1GT3odWpfoL0PBVeSyom0s/edit)? 
 * For discussion (from LG meeting) -- proposal that it might be helpful to have an Islandora newsletter to keep new developments in front of community members who are not active on the Slack. Suggestion that it could be monthly and tied to updates/presentations from Open Meeting.
 * Open Meeting planning for March 28 and beyond
 
