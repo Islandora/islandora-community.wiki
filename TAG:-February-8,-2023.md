@@ -14,7 +14,7 @@ Host key can be found in the description of the TAG Slack channel.
 * Kirsta Stapelfeldt
 * Rosie Le Faive
 * Annie Oelschlager
-* Rebecca Power (note)
+* Rebecca Power (notes)
 
 
 # Agenda
