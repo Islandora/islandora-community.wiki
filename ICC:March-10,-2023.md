@@ -15,8 +15,8 @@
 * Islandora Events: Islandora Camp March 20-21
 * Updates from LG/TAG: membership levels and recruitment; future joint meetings with LG? what makes sense?; 
 * For discussion (from LG meeting) -- proposal that it might be helpful to have an Islandora newsletter to keep new developments in front of community members who are not active on the Slack. Suggestion that it could be monthly and tied to updates/presentations from Open Meeting.
+* Open Meeting planning for March 28 and beyond
 
-* [Add action items from previous meetings, use [topics roster](https://docs.google.com/document/d/1Pox0AnHO2oORbQIFR1MizJmtg9SwXF-FuyHEmYlNv1k/edit) to populate agenda items]
 
 ## Interest Group Updates
 
