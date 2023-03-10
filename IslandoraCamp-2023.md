@@ -67,13 +67,13 @@ Unconference organizing: View submitted proposals for sessions Tuesday afternoon
    </td>
    <td><strong>Introduction to Islandora</strong>
 <p>
-What is Islandora and what is it used for? Come and learn the high-level details of the software and how it is developed. 
+What is Islandora and what is it used for? Come and learn the high-level details of the software. 
    </td>
   </tr>
   <tr>
    <td>12:30-1:00
    </td>
-   <td><strong><em>Break and social activity - Install Docker Starter Site for the afternoon sessions</em></strong>
+   <td><strong><em>Break and social activity - Confirm you've installed the Docker Starter Site for the afternoon sessions</em></strong>
    </td>
   </tr>
   <tr>
