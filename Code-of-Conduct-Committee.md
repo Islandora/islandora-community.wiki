@@ -11,8 +11,8 @@
 To report a violation of the Code of Conduct, you may choose any of the following options:
 
 * Reach out to one of the Code of Conduct Committee members on Slack by searching their name.
-* Email codeofconduct@islandora.ca. Only the Code of Conduct Committee members have access to this email address.
-* Submit to our [Incident Report Form](https://forms.gle/wxqHXbcYaQ2TTQr47). Reports are received by the Code of Conduct Committee.
+* Submit to our [Incident Report Form](https://forms.gle/wxqHXbcYaQ2TTQr47). Reports are received by the Code of Conduct Committee. This is the preferred method to report a violation.
+* If one of the other methods is not available to you, you can email codeofconduct@islandora.ca. Only the Code of Conduct Committee members have access to this email address.
 
 Reports of violations will be received by CoC Committee members. You can expect an email acknowledgement of a report normally within 24 hours of receipt. Members of the CoC Committee will meet to determine from the report whether additional information should be gathered, and to decide on the basis of their information what, if any, actions will be taken.
 
