@@ -35,7 +35,7 @@
 **Camps and Conferences**
 
 📣 Upcoming: 
-  * [[IslandoraCamp 2023]]
+
   * [IslandoraCon 2023](https://2023.islandora.ca)
 
 📣 [[Past Camps and Conferences]]
