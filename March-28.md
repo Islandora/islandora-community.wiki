@@ -19,5 +19,5 @@
 
 ## Resources and Recordings
 
-* Add link to shared notes doc 
+* [Shared Notes Doc](https://docs.google.com/document/d/1glr_oPoPGj6lGvp0SByUgNvrm0yejZPSAmaIpB6fH_0/edit?usp=sharing)
 * Add slides and recording links here
