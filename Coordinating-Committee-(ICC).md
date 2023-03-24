@@ -16,7 +16,7 @@ Find the **Coordinating Committee Terms of Reference** [here](https://github.com
 | Name   | Preferred Email |Github ID|Institution|
 | ----------- |----------- |----------- |----------- |
 |Rosie Le Faive |rlefaive@upei.ca|rosiel|University of Prince Edward Island|
-|Dan Aitken|daitken@discoverygarden.ca|qadan|Discoverygarden|
+|Jessica Branco Colati|jessica@discoverygarden.ca|jcolati|Discoverygarden|
 |Ian Song |ian_song@sfu.ca||Simon Fraser University|
 |Wei Xuan|wei.xuan@umanitoba.ca||University of Manitoba|
 |Drew Heles|drew.heles@lyrasis.org||Lyrasis|
