@@ -11,7 +11,7 @@
 
 | Time (Eastern) | Topic                                            | Speaker(s)     |
 |----------------|--------------------------------------------------|----------------|
-| 12:00 - 12:30   | Welcome & Foundation Updates                    |                |
+| 12:00 - 12:30   | Welcome & Foundation Updates                    |   Amy Blau<br>Kirsta Stapelfeldt             |
 | 12:30 - 1:00    | Open Q & A                |                |
 | 1:00 - 1:45    |   Islandora Site Demo -- Vassar College                   |   Nicole Scalessa             |
 
