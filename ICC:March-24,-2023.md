@@ -4,7 +4,7 @@
 * [Islandora Coordinating Committee Google Drive Folder](https://drive.google.com/drive/folders/17zssKTB3EAcrIfaBJLBBZ9Of0mRUTUnt?usp=sharing) 
 * [Islandora Code of Conduct](https://www.islandora.ca/code-of-conduct) 
 
-## Attending: 
+## Attending: Ian Song, Rebel Cummings-Sauls, Amy Blau, Sarah Goldstein, Drew Heles, Jess Colati 
 
 [please add attendees]
 [indicate Chair, notes]
@@ -31,3 +31,5 @@
 * Notes for next meeting:
  
 # Notes
+* Interest Group and Code of Conduct Committee Updates
+ 
