@@ -37,5 +37,13 @@ Ian Song, Rebel Cummings-Sauls, Amy Blau, Sarah Goldstein, Drew Heles, Jess Cola
   * IRIG
     * discussed next directions to create a centralized and user-focused approach to making modules and IR functionality readily available to the community
     * [notes](https://docs.google.com/document/d/1IpFSUFM8HfEaQIv008W6lxmCUwl_Xm-Wxs0V0fPWEZQ/edit#heading=h.nuw6ukhef3xx)
+  * Code of Conduct Committee
+    * planning for IslandoraCon
+  * Islandora Events
+    * Camp debrief
+      * Overall good feedback
+      * We discussed briefly a Slack conversation about recordings being available and possible changes for next Camp/events
+      * A kit for how to organize a Camp (and other institutional knowledge processes, incl)? Documenting processes and how that might help.
+
 
  
