@@ -14,8 +14,8 @@ Ian Song, Rebel Cummings-Sauls, Amy Blau, Sarah Goldstein, Drew Heles, Jess Cola
  
 * Interest Group and Code of Conduct Committee Updates
 * Islandora Events
-   * IslandoraCamp debrief
-   * IslandoraCon CFP -- do we have suggestions for programming?
+  * IslandoraCamp debrief
+  * IslandoraCon CFP -- do we have suggestions for programming?
 * Possible [schedule for joint meetings with Leadership Group](https://docs.google.com/document/d/1ye5n-y_nbQaFICFfg50biBdjFSHyFzh-NkYEiMbUemo/edit) -- discussion? Additional agenda items or framework/parameters for joint meetings?
 * April 25 Open Meeting [planning](https://docs.google.com/document/d/16z6hKcQd8DLNdKh86iZCJd7pO1f5CsD5Mntoq5EtRrg/edit#)
 
