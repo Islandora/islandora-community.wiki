@@ -35,5 +35,7 @@ Ian Song, Rebel Cummings-Sauls, Amy Blau, Sarah Goldstein, Drew Heles, Jess Cola
 * Interest Group and Code of Conduct Committee Updates
   * No updates from DIG or MIG
   * IRIG
+    * discussed next directions to create a centralized and user-focused approach to making modules and IR functionality readily available to the community
+    * [notes](https://docs.google.com/document/d/1IpFSUFM8HfEaQIv008W6lxmCUwl_Xm-Wxs0V0fPWEZQ/edit#heading=h.nuw6ukhef3xx)
 
  
