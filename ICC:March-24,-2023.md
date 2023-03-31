@@ -39,6 +39,7 @@ Ian Song, Rebel Cummings-Sauls, Amy Blau, Sarah Goldstein, Drew Heles, Jess Cola
     * [notes](https://docs.google.com/document/d/1IpFSUFM8HfEaQIv008W6lxmCUwl_Xm-Wxs0V0fPWEZQ/edit#heading=h.nuw6ukhef3xx)
   * Code of Conduct Committee
     * planning for IslandoraCon
+
   * Islandora Events
     * Camp debrief
       * Overall good feedback
