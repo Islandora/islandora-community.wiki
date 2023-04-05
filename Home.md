@@ -16,7 +16,7 @@ By participating in the Islandora community, you agree to abide by the [Code of 
 * [[Google Mailing Lists]]
 
 #### *Reference pages*
-* Exploring the [Islandora Sandbox](https://sandbox.islandora.ca/)? You will need the [sandbox login - click here!](https://github.com/Islandora/documentation/wiki/Sandbox.Islandora.ca-online-credentials)
+* Exploring the [Islandora Sandbox](https://sandbox.islandora.ca/)? You will need the [sandbox login - click here!](https://github.com/Islandora/documentation/wiki/Sandbox.Islandora.ca)
 * [[Contributor License Agreements]]
 * [[Islandora Code Committers and Ambassadors]]
 * [[Current membership and membership levels]]
