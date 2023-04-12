@@ -9,6 +9,7 @@ Host key can be found in the description of the TAG Slack channel.
 * Luke Taylor
 * Don Richards
 * Cary Gordon
+* Seth Shaw
 
 # Agenda
  
