@@ -4,7 +4,11 @@
 Host key can be found in the description of the TAG Slack channel.
 
 ## Attending: 
-[add attendees]
+Rebecca Power
+Amy Blau
+Luke Taylor
+Don Richards
+Cary Gordon
 
 # Agenda
  
