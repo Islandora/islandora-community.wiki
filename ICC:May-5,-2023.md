@@ -12,7 +12,7 @@
 # Agenda
  
 * Interest Group and Code of Conduct Committee Updates
-   * Code of Conduct Committee Incident Response Manual (FYI), recruiting volunteers for IslandoraCon and CoCC, training
+   * Code of Conduct Committee [Incident Response Manual](https://docs.google.com/document/d/1gW_lclH_WbNcumgnSPRNzMIBdUKYEq5mwq47_ttEPiM/edit?usp=sharing) (FYI), recruiting volunteers for IslandoraCon and CoCC, training
 * Islandora Roadmap and other future planning
    * make sure institutional projects are on shared spreadsheet!
    * initial thoughts on next steps
