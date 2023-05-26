@@ -18,4 +18,4 @@ Reports of violations will be received by CoC Committee members. You can expect 
 
 ## Code of Conduct Process
 
-The full Code of Conduct can be found [here](https://www.islandora.ca/code-of-conduct).
+The full Code of Conduct can be found [here](https://www.islandora.ca/code-of-conduct). Our response manual is also [available online](https://docs.google.com/document/d/1gW_lclH_WbNcumgnSPRNzMIBdUKYEq5mwq47_ttEPiM/edit#heading=h.pdshga9zeefk).
