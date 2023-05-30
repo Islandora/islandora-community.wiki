@@ -1,36 +1,31 @@
 The Islandora Foundation relies upon membership revenue in order to pay for staffing, contracts, hosting of the website, etc. The following institutions have generously contributed to the maintenance and development of the Foundation. For more information on membership, please see the [islandora website](https://www.islandora.ca/support-islandora).
 
-## Supporters
+## Partner
 
-* Boise State University
-* California Institute of Technology
-* Chinese University of Hong Kong
-* Lib4RI
-* Masaryk University
-* PALS (Program for Automated Library Systems)
-* University of Saskatchewan
-* University of Nevada, Las Vegas (UNLV)
+* [Born-Digital](https://www.born-digital.com/)
+* [discoverygarden inc.](https://www.discoverygarden.ca/)
+* [McMaster University](https://www.mcmaster.ca/)
+* [Simon Fraser University](https://www.sfu.ca/)
+* [University of Prince Edward Island](https://www.upei.ca/)
+* (University of Toronto](https://www.utoronto.ca/)
 
 ## Collaborators
 
-* British Columbia Electronic Library Network (BCELN)
-* Delft University of Technology
-* Florida Virtual Campus (FLVC)
-* Johns Hopkins University
-* Leiden University
-* Tulane University
-* University of Connecticut
-* University of Texas at Austin
-* York University
+* [Florida State University](https://www.fsu.edu/)
+* [Florida Virtual Campus (FLVC)](https://www.flvc.org/)
+* [University of Connecticut](https://uconn.edu/)
+* [University of Texas at Austin](https://www.utexas.edu/)
+* [York University](https://www.yorku.ca/)
 
-## Partner
+## Supporters
 
-* Born-Digital
-* discoverygarden inc.
-* Florida State University
-* Islandora Collaboration Group (ICG)
-* Lyrasis
-* McMaster University
-* Simon Fraser University
-* University of Prince Edward Island
-* University of Toronto
+* [California Institute of Technology](https://www.caltech.edu/)
+* [Chinese University of Hong Kong](https://www.cuhk.edu.hk/english/index.html)
+* [ICG](https://islandora-collaboration-group.github.io/icg_information/)
+* [Lib4RI](https://www.lib4ri.ch/)
+* [Masaryk University](https://www.muni.cz/en)
+* [PALS (Program for Automated Library Systems)](https://www.mnpals.org/)
+* [Tulane University](https://tulane.edu/)
+* [University of North Carolina at Charlotte(UNC)](https://www.charlotte.edu/)
+* [University of Saskatchewan](https://www.usask.ca/)
+* [University of Nevada, Las Vegas (UNLV)](https://www.unlv.edu/)
