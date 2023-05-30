@@ -7,7 +7,7 @@ The Islandora Foundation relies upon membership revenue in order to pay for staf
 * [McMaster University](https://www.mcmaster.ca/)
 * [Simon Fraser University](https://www.sfu.ca/)
 * [University of Prince Edward Island](https://www.upei.ca/)
-* (University of Toronto](https://www.utoronto.ca/)
+* [University of Toronto](https://www.utoronto.ca/)
 
 ## Collaborators
 
