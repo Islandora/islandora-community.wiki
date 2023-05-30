@@ -22,3 +22,4 @@
 
 * [link](https://docs.google.com/document/d/1gK7v8y3dUlH-cA0LkxaOetl6ihhhRwVSS-x8F5K3y5s/edit#) to shared notes doc 
 * [Slides](https://docs.google.com/presentation/d/1yt8vKeg4pxg2SkVYoACHoxtJjN7dEK-tAZPPRui_b0A/edit?usp=sharing) and recording links here
+* [DGI Migrate Slides](https://docs.google.com/presentation/d/1-JwPsqT0Kg1YrgcE9wQD9l9DysoqtUC73O_FWbD-Ztw/edit?usp=sharing), module code available [here](https://github.com/discoverygarden/islandora_open_migrate).
