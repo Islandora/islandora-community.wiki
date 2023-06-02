@@ -17,7 +17,7 @@ JOINT MEETING ICC and Islandora Leadership Group
 * Islandora Events
    * updates on IslandoraCon2023
    * Discussion of Kirsta's proposed [Short-Term Events Strategy document](https://docs.google.com/document/d/11dybh8WIrjOJlt1MO9k5x0GnywCFCJl25Fuc0OP5CXg/edit#heading=h.2byb57iw1j5c)
-   * Also relevant to events discussion: [draft ICC proposal for iterative development workshop](https://docs.google.com/document/d/1kR3mOC6ONpa0sEKTsoUt0hOCen-rb45nwFr3lLXuO-g/edit)
+   * Also relevant to events discussion: [draft ICC proposal for iterative development workshop](https://docs.google.com/document/d/1C_aEoaOtCoe_ZdNnTn3hvm-x4dFpQeR82wHeW7g7xyU/edit)
 * Drupal 10 and strategic planning
 * Islandora Foundation staffing -- ICC role?
 
