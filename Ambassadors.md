@@ -4,6 +4,8 @@ Islandora Ambassadors are individuals who are current Islandora users available 
 Ambassadors are easily identifiable and searchable within the community. At in-person events they will have a ribbon or button with a dedicated colour, and in Slack they will have an emoji next to their name as well as be part of a group managed by Foundation staff. 
 <br> <br>
 Ambassadors are also listed here in the wiki, as well as our onboarding form for new users to identify.
+<br> <br>
+If you are interested in becoming an Islandora Ambassador, know someone in the community who would be a great Ambassador, or have any questions please contact [community@islandora.ca](mailto:community@islandora.ca).
 
 ## Islandora Ambassadors
 | Name           | Slack Username |
