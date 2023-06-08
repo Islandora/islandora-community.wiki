@@ -4,6 +4,7 @@ The Islandora Coordinating Committee:
 * Organizes community non-sprint events
 * Collaborates on the creation and maintenance of the Islandora Roadmap
 * Completes projects operationalizing Islandora’s strategic direction and Roadmap
+* Supports the [Islandora Ambassador Group](https://github.com/Islandora/islandora-community/wiki/Islandora-Ambassador-Group)
 * Stewards the Code of Conduct 
 * Supports the [Code of Conduct Committee](https://github.com/Islandora/islandora-community/wiki/Code-of-Conduct-Committee)
 
