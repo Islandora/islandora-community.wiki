@@ -9,14 +9,12 @@ Ambassadors are also listed here in the wiki, as well as our onboarding form for
 <br> <br>
 If you are interested in becoming an Islandora Ambassador, know someone in the community who would be a great Ambassador, or have any questions please contact [community@islandora.ca](mailto:community@islandora.ca).
 
-## Ambassador Expectations
-Self-identify or accept invitation for Ambassador responsibilities and expectations listed here
+## Ambassadors
+
 * Respond to community members at in-person events and/or through Slack and/or the mailing list
 * Have previous knowledge and experience with Islandora
 * Identify as an Ambassador at in-person events and on Slack
 * Uphold the Code of Conduct
+* Can leave the Ambassadors list at any time
 
-## Islandora Ambassadors
-| Name           | Slack Username |
-|----------------|----------------|
-|                |                |
+
