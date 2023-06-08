@@ -10,10 +10,10 @@ The Islandora Foundation LG holds responsibility for defining an effective Roadm
 * Launch updated Sandbox.islandora.ca featuring the Starter Site ✅
 
 ## May 2023
-* [Open meeting](https://github.com/Islandora/islandora-community/wiki/Monthly-Open-Meetings)featuring Migration with Github:[Islandora Workbench](https://github.com/mjordan/islandora_workbench): [Watch on YouTube](https://youtu.be/dqnjaR0hLBo) ✅ 
+* [Open meeting](https://github.com/Islandora/islandora-community/wiki/Monthly-Open-Meetings) featuring Migration with [Islandora Workbench (GitHub link)](https://github.com/mjordan/islandora_workbench): [Watch on YouTube](https://youtu.be/dqnjaR0hLBo) ✅ 
 
 ## June 2023
-* [Open meeting](https://github.com/Islandora/islandora-community/wiki/Monthly-Open-Meetings) featuring Migration with Github:[dgi_migrate](https://github.com/discoverygarden/dgi_migrate): [Watch on YouTube](https://youtu.be/WsaxeDwCxcM) ✅ 
+* [Open meeting](https://github.com/Islandora/islandora-community/wiki/Monthly-Open-Meetings) featuring Migration with [dgi_migrate (GitHub link)](https://github.com/discoverygarden/dgi_migrate): [Watch on YouTube](https://youtu.be/WsaxeDwCxcM) ✅ 
 
 ## July 2023
 * [IslandoraCon 2023](https://2023.islandora.ca/)
