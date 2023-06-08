@@ -4,8 +4,18 @@ The Islandora Foundation LG holds responsibility for defining an effective Roadm
 
 (Mark ✅  when done)
 
-## TODO
 
-* March:[IslandoraCamp 2023](https://github.com/Islandora/islandora-community/wiki/IslandoraCamp-2023)✅ 
-* July: [IslandoraCon 2023](https://2023.islandora.ca/)
-* August-October: D10 Readiness
+## March
+* Launch [Islandora Starter Site](https://github.com/Islandora-Devops/islandora-starter-site) and [ISLE Site Template](https://github.com/Islandora-Devops/isle-site-template) at [IslandoraCamp 2023](https://github.com/Islandora/islandora-community/wiki/IslandoraCamp-2023)✅ 
+
+## May
+* Open meeting featuring Migration with [Islandora Workbench](https://github.com/mjordan/islandora_workbench): [Watch on YouTube](https://youtu.be/dqnjaR0hLBo)
+
+## June
+* Open meeting featuring Migration with [dgi_migrate](https://github.com/discoverygarden/dgi_migrate): [Watch on YouTube](https://youtu.be/WsaxeDwCxcM)
+
+## July
+* [IslandoraCon 2023](https://2023.islandora.ca/)
+
+## August
+* Drupal 10 readiness review
