@@ -108,6 +108,3 @@ If they accept, then do:
 4. Add to committers wiki page: Islandora Committers (this page)
 5. Announce the new committer ([templates/committerAnnounce.txt](https://raw.githubusercontent.com/Islandora/documentation/master/docs/contributing/templates/committerAnnounce.txt)) to [main community google list](https://groups.google.com/g/islandora).
 
-# Islandora Ambassadors
-
-Islandora Ambassadors are people that identify as contacts for newcomers (especially at events). Look for the Ambassador badge if you are new and looking for a friendly face. 
