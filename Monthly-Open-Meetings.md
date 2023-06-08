@@ -1,4 +1,4 @@
-## About
+## About Open Meetings
 
 **[Register for Islandora Monthly Open Meetings 2023](https://us02web.zoom.us/meeting/register/tZIpd-GqqzgoGtwVhHG_JUZsPrYuRteCyEyZ)**
 
