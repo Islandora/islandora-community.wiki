@@ -12,16 +12,18 @@ TEMPLATE
 # Agenda
  
 * Interest Group and Code of Conduct Committee Updates
-* Islandora Events
-* [Add action items from previous meetings, use [topics roster](https://docs.google.com/document/d/1Pox0AnHO2oORbQIFR1MizJmtg9SwXF-FuyHEmYlNv1k/edit) to populate agenda items]
+   * MIG, DIG, IRIG
+   * LAC_GLAM IG next steps
+   * Interest Group activity at IslandoraCon?
+* June Open Meeting
+   * IF, AGM, Code of Conduct updates
+   * Metadata coffee talk
+* August Open Meeting and Open Meetings for Fall 2023
+* IF staffing discussion, also ICC roles (chair recruitment for 2024)
+* check back on status of Islandora projects doc?
 
-## Interest Group Updates
 
-* **Metadata IG** (Rosie)
-* **IR interest group** (Don)
-* **Documentation Interest Group** (Yamil or Mirko)
- 
-## Islandora Events
+
 
 ## Action Items
 * Notes for next meeting:
