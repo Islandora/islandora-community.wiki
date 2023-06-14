@@ -26,7 +26,7 @@ Host key can be found in the description of the TAG Slack channel.
             * Willow suggested refactoring. The code isn’t amazing–there is a better way. Would this benefit us?
         * Rosie to do an audit on features provided by the install profile. Then we can do a survey to see who is installing the profile and what features do they need to be comfortable moving away from the install profile. And from this we can deprecate. 
     * Our copy of the Advanced Search module. Will deprecate when advanced search is added to Drupal. Can be added to the info file.
-        * Seth: add `lifecycle: deprecated` to the info file.`lifecycle_link: [https://www.drupal.org/node/3223395#s-aggregator](https://www.drupal.org/node/3223395#s-aggregator)`
+        * Seth: add `lifecycle: deprecated` to the info file.`lifecycle_link [https://www.drupal.org/node/3223395#s-aggregator](https://www.drupal.org/node/3223395#s-aggregator)`
 * Creating a working group for this issue: [https://github.com/Islandora/documentation/issues/1481](https://github.com/Islandora/documentation/issues/1481)
     * Happens during ingest with workbench with derivatives running. No one can consistently replicate it which has made it a challenge to fix. Happening further in the back-end. Seth suspects this is a rest issue. 
     * Amy added to the August Open Meeting to discuss. 
