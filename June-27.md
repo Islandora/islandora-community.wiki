@@ -12,7 +12,7 @@
 | Time (Eastern) | Topic                                            | Speaker(s)     |
 |----------------|--------------------------------------------------|----------------|
 | 12:00 - 12:05   | Welcome & Ice-breaker                    |  Amy Blau              |
-| 12:05 - 12:30    | IslandoraCon & AGM updates; Code of Conduct and Active Bystander overview              |   Amy Blau             |
+| 12:05 - 12:30    | IslandoraCon & AGM updates; Code of Conduct and Active Bystander overview              |   Kirsta Stapelfeldt<br>Amy Blau</br>             |
 | 12:30 - 1:00    |   Open Q & A                     |                |
 | 1:00 - 2:00    |   Metadata Coffee Talk                 |  Metadata Interest Group co-conveners              |
 
