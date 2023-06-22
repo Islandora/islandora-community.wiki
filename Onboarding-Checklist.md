@@ -19,6 +19,8 @@ This onboarding checklist is provided for the purposes of ensuring that communit
   * You will likely want to get started by joining one of our [Weekly Open Tech Calls](https://github.com/Islandora/islandora-community/wiki/Weekly-Open-Tech-Call)!
 * If the *only* permission you are missing is access to the Islandora Slack, you can [sign up directly here!](https://join.slack.com/t/islandora/shared_invite/zt-1ac9k1xs5-Hbeit2twqexyJCxZQg9ZBQ)
 
+We also have Islandora Ambassadors available to help ease you into the community and answer any questions you have! Check out the list of current Islandora Ambassadors [here](https://github.com/Islandora/islandora-community/wiki/Islandora-Ambassador-Group).
+
 If you are interested in contributing code, you will need to sign a [Contributor License Agreement](#Contributor-License-Agreements). Read on to learn how CLAs work, what they are for, and how to sign one with islandora.
 
 ## Contributor License Agreements
