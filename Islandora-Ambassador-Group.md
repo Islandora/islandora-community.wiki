@@ -5,8 +5,6 @@ Ambassadors are easily identifiable and searchable within the community. At in-p
 ![image](https://github.com/Islandora/islandora-community/assets/122306010/341fe6d4-e188-418a-8a0b-630f13ae5943))
  next to their name as well as are part of a group managed by Foundation staff that can be tagged in posts using #ambassadors. 
 <br> <br>
-Ambassadors are also listed here in the wiki, as well as our onboarding form for new users to identify.
-<br> <br>
 If you are interested in becoming an Islandora Ambassador, know someone in the community who would be a great Ambassador, or have any questions please contact [community@islandora.ca](mailto:community@islandora.ca).
 
 ## Ambassadors
