@@ -20,5 +20,5 @@
 
 ## Resources and Recordings
 
-* Add link to shared notes doc 
-* Add slides and recording links here
+* [Shared Notes Doc](https://docs.google.com/document/d/1sEbsSDz_y7cpupmKy6LQlvN9sflQH7p8CqzmXKHoAvI/edit) 
+* [Slides](https://docs.google.com/presentation/d/1Rertem-P7_3RL6NeTeJk94uxwuiiiAIkSjBlFbDtD-Y/edit#slide=id.g1edba3f5d28_2_6)
