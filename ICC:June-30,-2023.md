@@ -13,7 +13,7 @@
 
 * ICC representative updates 
 * Interest Group and Code of Conduct Committee Updates
-   * Proposal for LAC-GLAM Islandora Interest Group
+   * [Proposal for LAC-GLAM Islandora Interest Group](https://docs.google.com/document/d/1znWLtgciO9puz7LqEM03eBYyQJSpYbJqYsFIK0cB-so/edit)
 * IslandoraCon updates
 * Open Meeting planning
    * feedback from June Open Meeting we should compile use cases for oral histories
