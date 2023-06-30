@@ -30,7 +30,7 @@
 
 📆 [[Monthly Open Meetings]]
 
-📆 [[Bimonthly Islandora Coordinating Committee Meetings]] for ICC members
+📆 [[Biweekly Islandora Coordinating Committee Meetings]] for ICC members
 
 **Camps and Conferences**
 
