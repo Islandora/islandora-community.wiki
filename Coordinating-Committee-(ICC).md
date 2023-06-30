@@ -46,7 +46,7 @@ Find the **Coordinating Committee Terms of Reference** [here](https://github.com
 
 ## Meeting Notes
 
-### [[Bimonthly Islandora Coordinating Committee Meetings]]
+### [[Biweekly Islandora Coordinating Committee Meetings]]
 * [Meeting Notes 2022](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-(ICC)-Meetings-2022)
 * [Meeting Notes 2023](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-(ICC)-Meetings-2023)
 * [Current Meeting Template](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-(ICC)-Meeting-Template)
