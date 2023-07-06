@@ -1,0 +1,18 @@
+Professional Service Providers are a valued part of the Islandora community, offering installation, migration, custom development, long-term maintenance and support, training, and other related services.
+‍
+Below is a list of service companies that both work on Islandora and support the project and community.
+
+## [Born-Digital](https://www.born-digital.com/)
+Born-Digital offers Islandora installation services on our clients’ own virtual hardware and on selected cloud hosts (AWS, Azure, GCP), migrations and upgrades, as well as custom development, training, long-term support and maintenance services. We offer flexible engagements which complement each client’s specific expertise and capabilities.
+
+## [Discoverygarden](https://www.discoverygarden.ca/)
+Discoverygarden has been implementing Islandora systems for organizations around the world since 2010. We have worked with clients ranging from Universities, Museums, Public Libraries, Law Libraries, Manufacturing, Government, Enterprise, Archives and more.
+
+## [Agile Humanities Agency](https://agilehumanities.ca/)
+Agile Humanities Agency is a software, design, and consulting collective. We work with academic researchers and institutions, educational and cultural-heritage organizations, trade publishers and university presses, and other creative companies. We're a network designed for collaboration.
+
+## [Catalyst](https://www.catalyst.net.nz/)
+Catalyst enables your success with open source. Services include UX and design, eLearning, web solutions, bespoke development, accessibility, and more.
+
+## [Drupal Service Providers](https://www.drupal.org/drupal-services)
+Drupal development shops can also help with components of Islandora and are listed on [Drupal.org](http://drupal.org/).
