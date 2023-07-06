@@ -14,5 +14,6 @@ Agile Humanities Agency is a software, design, and consulting collective. We wor
 ## [Catalyst](https://www.catalyst.net.nz/)
 Catalyst enables your success with open source. Services include UX and design, eLearning, web solutions, bespoke development, accessibility, and more.
 
-## [Drupal Service Providers](https://www.drupal.org/drupal-services)
-Drupal development shops can also help with components of Islandora and are listed on [Drupal.org](http://drupal.org/).
+## Further Resources 
+* Drupal development shops can also help with components of Islandora and are listed on [Drupal.org](https://www.drupal.org/drupal-services).
+* Service Providers that are members of the Foundation are also listed [on the Islandora Website](https://www.islandora.ca/service-providers)
