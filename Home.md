@@ -18,8 +18,8 @@ By participating in the Islandora community, you agree to abide by the [Code of 
 #### *Reference pages*
 * Exploring the [Islandora Sandbox](https://sandbox.islandora.ca/)? You will need the [sandbox login - click here!](https://github.com/Islandora/documentation/wiki/Sandbox.Islandora.ca)
 * [[Contributor License Agreements]]
-* [Islandora Code Committers](https://github.com/Islandora/islandora-community/wiki/Islandora-Committers)
-* [Islandora Ambassador Group](https://github.com/Islandora/islandora-community/wiki/Islandora-Ambassador-Group)
+* [[Islandora Code Committers]]
+* [[Islandora Ambassador Group]]
 * [[Current membership and membership levels]]
 * [[Islandora Service Providers]]
 * [Conflict of Interest Policy](https://docs.google.com/document/d/1tR4BIUYh9RhqEa0tYuVWSD0lCDMsqk3RoWZcj-20YBo/edit?usp=sharing)
@@ -46,7 +46,7 @@ Islandora’s governance groups collaborate to maintain the code and community a
 
 Find the governance groups listed below, with **accompanying meeting information** indicated with a 📆 . Islandora’s meetings are community-coordinated and open to anybody interested in or currently working with Islandora (unless otherwise indicated).
 
-  * [[Islandora Code Committers and Ambassadors]]
+  * [[Islandora Code Committers]] and [[Islandora Ambassador Group]]
   * [[Technical Advisory Group (TAG)]]
     * 📆 [[Weekly Open Tech Call]]
     * 📆 [[Monthly TAG Meetings]]
