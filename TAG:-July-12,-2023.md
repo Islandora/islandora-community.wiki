@@ -4,12 +4,7 @@
 Host key can be found in the description of the TAG Slack channel.
 
 ## Attending: 
-* Rosie Le Faive (chair)
-* Seth Shaw
-* Amy Blau
-* Willow Gillingham
-* Don Richards
-* Rebecca Power (notes)
+*
 
 # Agenda
  
