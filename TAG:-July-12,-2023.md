@@ -25,6 +25,7 @@ Host key can be found in the description of the TAG Slack channel.
         * Linked Agent By Role [https://github.com/Islandora/controlled_access_terms/pull/89](https://github.com/Islandora/controlled_access_terms/pull/89) 
         * Access control via Groups
         * Compound Objects [https://github.com/Islandora-Devops/islandora-starter-site/pull/68](https://github.com/Islandora-Devops/islandora-starter-site/pull/68) 
+        * Tabs to go between books and pages
     * Going to organise a sprint with Kirsta & Rebecca to work on these features
     * Went through Islandora Dev-ops and decided what themes to deprecate come Drupal 10
         * Deprecating 2 themes and one other item
