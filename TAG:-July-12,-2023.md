@@ -21,7 +21,7 @@ Host key can be found in the description of the TAG Slack channel.
 # Meeting Minutes
 * Deprecation 
     * Survey Audit Completed
-    * Desired Features: 
+    * [Desired Features](https://docs.google.com/spreadsheets/d/1NxMUShbec0I04A0mvIiyOUK4geg2hIV1fRIJwhGJ0Bo/edit#gid=0): 
         * Linked Agent By Role [https://github.com/Islandora/controlled_access_terms/pull/89](https://github.com/Islandora/controlled_access_terms/pull/89) 
         * Access control via Groups
         * Compound Objects [https://github.com/Islandora-Devops/islandora-starter-site/pull/68](https://github.com/Islandora-Devops/islandora-starter-site/pull/68) 
