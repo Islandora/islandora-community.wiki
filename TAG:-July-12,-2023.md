@@ -28,7 +28,7 @@ Host key can be found in the description of the TAG Slack channel.
         * Tabs to go between books and pages
     * Going to organise a sprint with Kirsta & Rebecca to work on these features
     * Went through Islandora Dev-ops and decided what themes to deprecate come Drupal 10
-        * Deprecating 2 themes and one other item
+        * Deprecating 2 themes and Install Profile
         * Rosie to make announcement and start deprecation process
 * DIG is doing a doc-a-thon
 
