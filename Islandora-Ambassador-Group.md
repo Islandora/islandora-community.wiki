@@ -15,4 +15,12 @@ If you are interested in becoming an Islandora Ambassador, know someone in the c
 * Uphold the Code of Conduct
 * Can leave the Ambassadors list at any time
 
-
+## Ambassadors List
+* Amy Blau
+* Mark Jordan
+* Rosie LeFaive
+* Donald Moses
+* Don Richards
+* Noah Smith
+* Alan Stanley
+* Kirsta Stapelfeldt
