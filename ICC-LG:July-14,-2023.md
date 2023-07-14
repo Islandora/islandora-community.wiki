@@ -5,7 +5,7 @@ JOINT MEETING ICC and Islandora Leadership Group
 * [Islandora Coordinating Committee Google Drive Folder](https://drive.google.com/drive/folders/17zssKTB3EAcrIfaBJLBBZ9Of0mRUTUnt?usp=sharing) 
 * [Islandora Code of Conduct](https://www.islandora.ca/code-of-conduct) 
 
-## Attending: 
+## Attending: Kirsta, Rosie, Jessica Colati, Mark Jordan, Donald Moses, Drew Heles, Isan Song, Mirko Hanke, Sarah Goldstein
 
 ## Agenda:
 
