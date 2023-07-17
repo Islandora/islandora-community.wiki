@@ -6,7 +6,7 @@ The Islandora Board of Directors
 * Forms groups in service of the development of Islandora code and community
 * Organizes the Annual General Meeting
 
-Find the **Board of Directors Terms of Reference**[here](https://github.com/Islandora/islandora-community/wiki/Board-of-Directors-Terms-of-Reference).
+Find the **Board of Directors Terms of Reference** [here](https://github.com/Islandora/islandora-community/wiki/Board-of-Directors-Terms-of-Reference).
 
 ## Current Members 
 
