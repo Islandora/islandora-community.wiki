@@ -1,1 +1,1 @@
-See: https://docs.google.com/document/d/159iOVIZMT-mw-JuksuIIV3FM7RSbtmgvUPDg9UOLleo/edit#heading=h.qrztoeargxqj
+[View the Google Document version of the Board's current Terms of Reference](https://docs.google.com/document/d/159iOVIZMT-mw-JuksuIIV3FM7RSbtmgvUPDg9UOLleo/edit#heading=h.qrztoeargxqj)
