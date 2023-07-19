@@ -34,7 +34,7 @@ This meeting is held virtually via Zoom **every Wednesday** at [**1:00pm Eastern
 * [[July 5, 2023]]
 * [[July 12, 2023]]
 * [[July 19, 2023]]
-* [[July 26, 2023]]
+* [[July 26, 2023]] (Cancelled due to IslandoraCon)
 * [[August 2, 2023]]
 * [[August 9, 2023]]
 * [[August 16, 2023]]
