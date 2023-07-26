@@ -12,7 +12,12 @@ Host key can be found in the description of the TAG Slack channel.
 * Add action items from previous meetings 
   * Interest Group updates?
   * Islandora Events?
- 
+* Modules on Drupal.org
+  * overview of mirroring mechanism
+  * routine to create releases on Drupal.org
+  * recommendation to require `islandora/islandora` vs `drupal/islandora`
+* Managing the [Committers List](https://islandora.github.io/documentation/contributing/committers/)
+
 # Meeting Minutes
 
 # Action Items
