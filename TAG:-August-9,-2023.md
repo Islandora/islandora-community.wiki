@@ -21,7 +21,7 @@ Host key can be found in the description of the TAG Slack channel.
 * LSAP proposal: Islandora Mirador Integration
     * code: https://github.com/roblib/mirador-integration-islandora
     * proposal: https://groups.google.com/g/islandora/c/GgLAZ2wKgGM
-
+* Add standing item for LSAP requests to agenda?
 
 # Meeting Minutes
 
