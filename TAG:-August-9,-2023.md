@@ -17,6 +17,7 @@ Host key can be found in the description of the TAG Slack channel.
   * routine to create releases on Drupal.org
   * recommendation to require `islandora/islandora` vs `drupal/islandora`
 * Managing the [Committers List](https://islandora.github.io/documentation/contributing/committers/)
+* Planning for Islandora 3.x
 
 # Meeting Minutes
 
