@@ -6,8 +6,6 @@
 
 ## Attending: 
 
-
-
 # Agenda
 
 * LSAP: Mirador Integration
