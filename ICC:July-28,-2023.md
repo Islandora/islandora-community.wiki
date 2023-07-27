@@ -5,7 +5,7 @@
 * [Islandora Code of Conduct](https://www.islandora.ca/code-of-conduct) 
 
 ## Attending: 
-Sarah, Drew, Nicole (guest), Amy (chair), Ian, Mirko, Rebel, Rosie, Brandon, Wei; Nick Ruest also joining us
+
 
 
 # Agenda
