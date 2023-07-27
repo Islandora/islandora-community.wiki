@@ -29,8 +29,8 @@ Find the **Coordinating Committee Terms of Reference** [here](https://github.com
 |Sarah Goldstein|[sarah@born-digital.com](mailto:sarah@born-digital.com)||Born-digital|
 |Kirsta Stapelfeldt|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough/Legacy Seat|
 |Rebel Cummings-Sauls|RSauls@flvc.org||Florida Virtual Campus|
-|Alistair Morrison|a.morrison@jhu.edu|jhu-alistair|Johns Hopkins University|
 |Nick Ruest|ruestn@yorku.ca|ruebot|York University|
+|Unfilled Seat|||Johns Hopkins University|
 |Unfilled Seat|||Florida State University|
 |Unfilled Seat|||Leiden University|
 |Unfilled Seat|||Delft University of Technology|
