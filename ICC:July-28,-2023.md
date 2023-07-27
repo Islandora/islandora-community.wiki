@@ -12,6 +12,7 @@
 * [LSAP](https://docs.google.com/document/d/1PlQxWWHjzGDcXAltBW3FApNOuEZfbEvPwlXEK8v3jD0/edit): Mirador Integration
     * https://groups.google.com/g/islandora/c/GgLAZ2wKgGM
 * plan upcoming ICC/LG meetings
+* check-in on August Open Meeting planning
 
 ## Interest Group Updates
 
