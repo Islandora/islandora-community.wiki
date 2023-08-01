@@ -1,5 +1,5 @@
 ## Introduction
-The purpose of the Liberal Arts Colleges and GLAM Interest Group is to make digital repository resources easy to use and accessible, particularly to under-resourced and smaller institutions, so that Islandora is a sustainable long-term solution for our members. 
+The purpose of the LAC and GLAM Interest Group is to make digital repository resources easy to use and accessible, particularly to under-resourced and smaller institutions, so that Islandora is a sustainable long-term solution for our members. 
 
 ## Communications
 
