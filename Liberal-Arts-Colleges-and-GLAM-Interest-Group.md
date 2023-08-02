@@ -21,3 +21,7 @@ The interest group will meet once a month virtually, **first Thursdays, 2-3PM ES
 * A call for agenda items will be posted to the Islandora Google Group one week prior to the meeting. 
 * A convener will appoint a note taker for the meeting and meeting notes will be made available online. 
 * A convener will submit occasional reports on interest group activities to the Islandora Coordinating Committee.
+
+# Communications:
+
+Join our Slack Channel: [https://islandora.slack.com/archives/C05L9HFF9JL](https://islandora.slack.com/archives/C05L9HFF9JL)
