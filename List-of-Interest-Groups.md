@@ -6,7 +6,7 @@ Islandora Interest Groups are gatherings of Islandora community members who come
 * [[Documentation Interest Group]]
 * [[Metadata Interest Group]]
 * [[Institutional Repositories Interest Group]]
-* [[LAC and GLAM Interest Group]]
+* [LAC-GLAM Interest Group](https://github.com/Islandora/islandora-community/wiki/Liberal-Arts-Colleges-and-GLAM-Interest-Group)
 
 ## Past Interest Groups & Interest Groups on Hiatus
 
