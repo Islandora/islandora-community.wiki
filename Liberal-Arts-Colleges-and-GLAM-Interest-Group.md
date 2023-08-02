@@ -4,8 +4,8 @@ The purpose of the Liberal Arts Colleges and GLAM Interest Group is to make digi
 
 # Conveners
 
-Nicole Scalessa ([nscalessa@vassar.edu](mailto:nscalessa@vassar.edu))
-Emily Higgs Kopin ([ehiggs1@swarthmore.edu](mailto:ehiggs1@swarthmore.edu))
+* Nicole Scalessa ([nscalessa@vassar.edu](mailto:nscalessa@vassar.edu))
+* Emily Higgs Kopin ([ehiggs1@swarthmore.edu](mailto:ehiggs1@swarthmore.edu))
 
 # Specific goals, activities, and outcomes include: 
 
