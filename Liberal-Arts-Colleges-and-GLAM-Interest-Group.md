@@ -4,16 +4,16 @@ The purpose of the Liberal Arts Colleges and GLAM Interest Group is to make digi
 
 # Conveners
 
-Nicole Scalessa (nscalessa@vassar.edu)
-Emily Higgs Kopin (ehiggs1@swarthmore.edu)
+Nicole Scalessa ([nscalessa@vassar.edu](mailto:nscalessa@vassar.edu))
+Emily Higgs Kopin ([ehiggs1@swarthmore.edu](mailto:ehiggs1@swarthmore.edu))
 
 # Specific goals, activities, and outcomes include: 
 
-Build a vibrant, supportive, and equitable group that collectively supports open-source software as critical to providing access and preserving a wide array of cultural heritage and scholarly materials.
-Collaboratively identify pain points in Islandora systems management and find solutions. 
-Document best practices and workflows that meet the unique needs of under-resourced and smaller institutions.
-Provide feedback to the Islandora Foundation regarding issues, concerns, and features specific to under-resourced and smaller institutions.
-The interest group will abide by the set of principles in the [Code of Conduct](https://www.islandora.ca/code-of-conduct) that articulate the values of the Islandora Foundation.
+* Build a vibrant, supportive, and equitable group that collectively supports open-source software as critical to providing access and preserving a wide array of cultural heritage and scholarly materials.
+* Collaboratively identify pain points in Islandora systems management and find solutions. 
+* Document best practices and workflows that meet the unique needs of under-resourced and smaller institutions.
+* Provide feedback to the Islandora Foundation regarding issues, concerns, and features specific to under-resourced and smaller institutions.
+* The interest group will abide by the set of principles in the [Code of Conduct](https://www.islandora.ca/code-of-conduct) that articulate the values of the Islandora Foundation.
 
 # Meetings:
 
