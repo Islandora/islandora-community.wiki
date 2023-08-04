@@ -12,8 +12,8 @@ Find the **Board of Directors Terms of Reference** [here](https://github.com/Isl
 
 | Name   | Preferred Email |Github ID|Institution|Role|
 | ----------- | ----------- |----------- |----------- |----------- |
-|Mark Jordan|mjordan@sfu.ca|mjordan|Simon Fraser University|Chair|
-|Donald Moses|dmoses@upei.ca|dmoses|University of Prince Edward Island|Vice-Chair|
+|Donald Moses|dmoses@upei.ca|dmoses|University of Prince Edward Island|Chair|
+|Noah Smith|noah@born-digital.com|noahwsmith|Born-Digital|Vice-Chair|
 |Kirsta Stapelfeldt|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough|Secretary|
 |John Eden|[john@discoverygarden.ca](mailto:john@discoverygarden.ca)| |Discoverygarden|Treasurer
 
