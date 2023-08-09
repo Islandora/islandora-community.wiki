@@ -23,6 +23,7 @@ Host key can be found in the description of the TAG Slack channel.
     * code: https://github.com/roblib/mirador-integration-islandora
     * proposal: https://groups.google.com/g/islandora/c/GgLAZ2wKgGM
 * Add standing item for LSAP requests to agenda?
+* TAG role in future strategic planning?
 
 # Meeting Minutes
 
