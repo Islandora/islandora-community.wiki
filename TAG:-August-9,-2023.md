@@ -24,6 +24,7 @@ Host key can be found in the description of the TAG Slack channel.
     * proposal: https://groups.google.com/g/islandora/c/GgLAZ2wKgGM
 * Add standing item for LSAP requests to agenda?
 * TAG role in future strategic planning?
+* IF Open Meeting TAG Issue 1481: a bug related to large ingests (talk about it if it’s still an issue?)
 
 # Meeting Minutes
 
