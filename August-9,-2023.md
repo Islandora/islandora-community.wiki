@@ -82,7 +82,6 @@ These are the core members of TAG and will take on chair of the meeting if there
 * [https://github.com/Islandora-Devops/isle-site-template/pull/9](https://github.com/Islandora-Devops/isle-site-template/pull/9)
     * Rosie & Nigel working on.
 * [https://github.com/Islandora-Devops/isle-buildkit/pull/284](https://github.com/Islandora-Devops/isle-buildkit/pull/284)
-* 
 
 
 ### Issues
