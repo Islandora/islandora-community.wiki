@@ -11,15 +11,20 @@
 
 # Agenda
  
-* Interest Group and Code of Conduct Committee Updates
+* Interest Group, TAG, and Code of Conduct Committee Updates
+  * Interest group representatives to ICC outside of member institutions?
 * Islandora Events
+  * IslandoraCon survey; recap planned for August Open Meeting
 * Mirador LSAP follow-up
+* Survey or other community input on events and priorities
+* Planning for strategic planning
 
 ## Interest Group Updates
 
 * **Metadata IG** (Rosie)
 * **IR interest group** (Don)
 * **Documentation Interest Group** (Yamil or Mirko)
+* **LAC-GLAM Interest Group**
  
 ## Islandora Events
 
