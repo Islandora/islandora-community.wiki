@@ -16,6 +16,7 @@
 * Islandora Events
   * IslandoraCon survey; recap planned for August Open Meeting
 * Mirador LSAP follow-up
+* Community planning doc follow-up
 * Survey or other community input on events and priorities
 * Planning for strategic planning
 
