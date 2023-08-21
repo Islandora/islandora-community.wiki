@@ -52,7 +52,7 @@ Find the governance groups listed below, with **accompanying meeting information
     * 📆 [[Monthly TAG Meetings]]
   * [[Coordinating Committee (ICC)]]
     * 📆 [[Monthly Open Meetings]] 
-    * 📆 [[Bimonthly Islandora Coordinating Committee Meetings]] (only ICC members)
+    * 📆 [Bimonthly Islandora Coordinating Committee Meetings](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-(ICC)-Meetings-2023) (only ICC members)
   * [[Leadership Group (LG)]]
   * [[Board of Directors (BOD)]]
 
