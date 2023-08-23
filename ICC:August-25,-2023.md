@@ -14,7 +14,7 @@
 * Interest Group and Code of Conduct Committee Updates
 * Islandora Events
   * Plan for Coffee Talk at August Open Meeting
-  * Finalize Events survey for after Open Meeting
+  * Finalize [Events survey](https://docs.google.com/document/d/1sstjUxSUw5PNX8y8Ai71IaYYxx36_Uv_6gGDswy9E6Y/edit) for after Open Meeting
   * Quick September Open Meeting check-in
 * [Islandora Community Project Dashboard](https://docs.google.com/spreadsheets/d/1Q67_hhk_6VrbTUy9f-dUUc4qBoDp0AztLQ4MHFUhYE4/edit#gid=0) -- feedback from LG (does it currently fulfill goal of inspiring new collaboration? -- maybe include info specifying what kinds of collaboration are sought -- how will it be updated?), decide on distribution
 * Joint work with LG 
