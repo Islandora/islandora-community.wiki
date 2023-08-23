@@ -20,7 +20,6 @@ Find the **Coordinating Committee Terms of Reference** [here](https://github.com
 |Jessica Branco Colati|jessica@discoverygarden.ca|jcolati|Discoverygarden|
 |Ian Song |ian_song@sfu.ca||Simon Fraser University|
 |Wei Xuan|wei.xuan@umanitoba.ca||University of Manitoba|
-|Drew Heles|drew.heles@lyrasis.org||Lyrasis|
 |Amy Blau|blauar@whitman.edu|amyrb|Islandora Collaboration Group (Whitman)|
 |Mirko Hanke|Mirko.Hanke@austin.utexas.edu|eldonquijote|University of Texas at Austin|
 |Brandon Weigel|brandonw@bceln.ca|bondjimbond|British Columbia Electronic Library Network|
