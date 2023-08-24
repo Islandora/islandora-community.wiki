@@ -20,7 +20,7 @@
 * Joint work with LG 
    * Sept 8 and Oct 6 are set dates, LG plans to meet on Nov 10, Dec 8, Jan 19 -- can we move to these dates, or ask them to move to our schedule?
    * LG needs to finalize IF staffing, will need some time to work on items separate from ICC stuff
-
+* ICC chair recruitment
 
 ## Interest Group Updates
 
