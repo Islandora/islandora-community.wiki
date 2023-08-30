@@ -35,3 +35,15 @@
 * Notes for next meeting:
  
 # Notes
+* Interest Group and Code of Conduct Committee Updates
+   * MIG:
+     * Need input on where to store documentation; will consult with DIG
+   * DIG:
+     * Present at Open Meeting
+* IRIG:
+    * We have a site (thank you Rosie!) and we’re collection content to put in there while we discuss content types and metadata. Maybe something at Sept Open Meeting?
+* LAC-GLAM
+    * Will recruit at Open Meeting
+* CoC
+    * Needs to do some recruiting
+    * Drew agreed to help with some things but it’s not a long term thing
