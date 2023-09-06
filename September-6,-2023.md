@@ -16,7 +16,17 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Willow 🪑
 
 ## Attendees
-* 
+* Willow Gillingham (chair)
+* Seth Shaw
+* Joe Corall
+* Jordan Dukart
+* John d’Entremont
+* Rosie Le Faive
+* Stephen Szanati
+* Annie Oelschlager
+* Yamil Suárez
+* Don Richards
+* Rebecca Power (notes)
 
 ## Agenda
 
@@ -32,3 +42,42 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+### Pull Requests
+
+
+
+* [https://github.com/Islandora/islandora/pull/974](https://github.com/Islandora/islandora/pull/974)
+    * Merged
+* [https://github.com/Islandora/advanced_search/pull/36](https://github.com/Islandora/advanced_search/pull/36)
+    * Willow to review
+* [https://github.com/Islandora/islandora/pull/973](https://github.com/Islandora/islandora/pull/973)
+    * Seth to review
+* [https://github.com/Islandora/openseadragon/pull/55](https://github.com/Islandora/openseadragon/pull/55)
+    * Waiting on testing instructions
+    * Linked to: [https://github.com/Islandora/openseadragon/pull/51](https://github.com/Islandora/openseadragon/pull/51)
+* [https://github.com/Islandora/islandora/pull/968](https://github.com/Islandora/islandora/pull/968)
+    * Rosie to review
+* [https://github.com/Islandora/controlled_access_terms/pull/89](https://github.com/Islandora/controlled_access_terms/pull/89)
+    * Willow to review
+* [https://github.com/Islandora/islandora_bagit/pull/68](https://github.com/Islandora/islandora_bagit/pull/68)
+* [https://github.com/Islandora-Devops/isle-dc/pull/353](https://github.com/Islandora-Devops/isle-dc/pull/353)
+    * Merged
+* [https://github.com/Islandora-Devops/isle-buildkit/pull/284](https://github.com/Islandora-Devops/isle-buildkit/pull/284)
+* [https://github.com/Islandora-Devops/isle-dc/pull/349](https://github.com/Islandora-Devops/isle-dc/pull/349)
+* [https://github.com/Islandora-Devops/islandora-starter-site/pull/100](https://github.com/Islandora-Devops/islandora-starter-site/pull/100)
+    * Rosie: could try to do a sprint for this
+
+
+### Issues
+
+
+
+* [https://github.com/Islandora/islandora/issues/975](https://github.com/Islandora/islandora/issues/975)
+* [https://github.com/Islandora/documentation/issues/2256](https://github.com/Islandora/documentation/issues/2256)
+* [https://github.com/Islandora/islandora/issues/972](https://github.com/Islandora/islandora/issues/972)
+* [https://github.com/Islandora-Devops/isle-site-template/issues/17](https://github.com/Islandora-Devops/isle-site-template/issues/17)
+* [https://github.com/Islandora-Devops/isle-dc/issues/357](https://github.com/Islandora-Devops/isle-dc/issues/357)
+* [https://github.com/Islandora-Devops/isle-dc/issues/355](https://github.com/Islandora-Devops/isle-dc/issues/355)
+* [https://github.com/Islandora-Devops/isle-dc/issues/356](https://github.com/Islandora-Devops/isle-dc/issues/356)
+    * A lot of issues related to PHP8 and Drush 12
+    * Don to look into the pipe issues and PRs 346 and 347 
