@@ -16,6 +16,8 @@ Host key can be found in the description of the TAG Slack channel.
   * overview of mirroring mechanism
   * routine to create releases on Drupal.org
   * recommendation to require `islandora/islandora` vs `drupal/islandora`
+* Node-media direction
+* ICC/LG ideating where islandora would be
  
 # Meeting Minutes
 
