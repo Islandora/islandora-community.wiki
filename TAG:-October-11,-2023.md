@@ -12,6 +12,10 @@ Host key can be found in the description of the TAG Slack channel.
 * Add action items from previous meetings 
   * Interest Group updates?
   * Islandora Events?
+* Think about events for next year
+* Read over node-media direction switch proposal
+* Think about ICC/LG roadmap: where do you want to see islandora in 18 months? Goals for the community & software
+
  
 # Meeting Minutes
 
