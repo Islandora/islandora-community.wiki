@@ -10,13 +10,26 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 These are the core members of TAG and will take on chair of the meeting if there are no volunteers, and will support volunteers who are chairing for the first time: 
 
-* Don 🪑
+* Don
 * Seth
-* Rosie
+* Rosie 🪑
 * Willow
 
 ## Attendees
-* 
+* Rosie Le Faive 🪑
+* Josh d’Entremont
+* Yamil Suárez
+* Seth Shaw
+* Annie Oelschlager
+* Jordan Dukart
+* Stephen Szanati
+* Willow Gillingham
+* Alexander O’Neill
+* Adam Vessey
+* Cary Gordon
+* Don Richards
+* Rebecca Power ✏️
+
 
 ## Agenda
 
