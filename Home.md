@@ -20,7 +20,7 @@ By participating in the Islandora community, you agree to abide by the [Code of 
 * [[Contributor License Agreements]]
 * [[Islandora Committers]]
 * [[Islandora Ambassador Group]]
-* [[Current membership and membership levels]]
+* [[Current membership and support levels]]
 * [[Islandora Service Providers]]
 * [Conflict of Interest Policy](https://docs.google.com/document/d/1tR4BIUYh9RhqEa0tYuVWSD0lCDMsqk3RoWZcj-20YBo/edit?usp=sharing)
 * [Licensed Software Acceptance Procedure](https://docs.google.com/document/d/1luNwv9P19IGkka6ID27Il7xK4BTWV_Zbetridue997Y/edit?usp=sharing)
