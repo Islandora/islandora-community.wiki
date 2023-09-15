@@ -1,4 +1,4 @@
-The Islandora Foundation relies upon membership revenue in order to pay for staffing, contracts, hosting of the website, etc. The following institutions have generously contributed to the maintenance and development of the Foundation. For more information on membership, please see the [islandora website](https://www.islandora.ca/support-islandora).
+The Islandora Foundation relies upon membership revenue in order to pay for staffing, contracts, hosting of the website, etc. The following institutions have generously contributed to the maintenance and development of the Foundation. For more information on membership and support levels, please see the [islandora website](https://www.islandora.ca/support-islandora).
 
 ## Partner
 
