@@ -29,7 +29,6 @@ Find the **Coordinating Committee Terms of Reference** [here](https://github.com
 |Nick Ruest|ruestn@yorku.ca|ruebot|York University|
 |Unfilled Seat|||Johns Hopkins University|
 |Unfilled Seat|||Florida State University|
-|Unfilled Seat|||Tulane University|
 |Unfilled Seat|||University of Toronto Scarborough|
 
 🔈 Contact via email using [islandora-coordinating-committee@googlegroups.com](mailto:islandora-coordinating-committee@googlegroups.com)!
