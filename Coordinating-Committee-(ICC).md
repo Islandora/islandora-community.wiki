@@ -26,7 +26,6 @@ Find the **Coordinating Committee Terms of Reference** [here](https://github.com
 |Bridget Whittle|whittle@mcmaster.ca||McMaster University|
 |Greg Colati|greg@uconn.edu||University of Connecticut|
 |Sarah Goldstein|[sarah@born-digital.com](mailto:sarah@born-digital.com)||Born-digital|
-|Kirsta Stapelfeldt|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough/Legacy Seat|
 |Rebel Cummings-Sauls|RSauls@flvc.org||Florida Virtual Campus|
 |Nick Ruest|ruestn@yorku.ca|ruebot|York University|
 |Unfilled Seat|||Johns Hopkins University|
@@ -34,6 +33,7 @@ Find the **Coordinating Committee Terms of Reference** [here](https://github.com
 |Unfilled Seat|||Leiden University|
 |Unfilled Seat|||Delft University of Technology|
 |Unfilled Seat|||Tulane University|
+|Unfilled Seat|||University of Toronto Scarborough|
 
 🔈 Contact via email using [islandora-coordinating-committee@googlegroups.com](mailto:islandora-coordinating-committee@googlegroups.com)!
 
