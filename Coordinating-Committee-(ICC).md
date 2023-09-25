@@ -29,8 +29,6 @@ Find the **Coordinating Committee Terms of Reference** [here](https://github.com
 |Nick Ruest|ruestn@yorku.ca|ruebot|York University|
 |Unfilled Seat|||Johns Hopkins University|
 |Unfilled Seat|||Florida State University|
-|Unfilled Seat|||Leiden University|
-|Unfilled Seat|||Delft University of Technology|
 |Unfilled Seat|||Tulane University|
 |Unfilled Seat|||University of Toronto Scarborough|
 
