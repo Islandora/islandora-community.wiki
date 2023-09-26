@@ -23,11 +23,13 @@ Find the **Coordinating Committee Terms of Reference** [here](https://github.com
 |Mirko Hanke|Mirko.Hanke@austin.utexas.edu|eldonquijote|University of Texas at Austin|
 |Bridget Whittle|whittle@mcmaster.ca||McMaster University|
 |Greg Colati|greg@uconn.edu||University of Connecticut|
+|Brandon Weigel|brandonw@bceln.ca|bondjimbond|British Columbia Electronic Library Network|
 |Sarah Goldstein|[sarah@born-digital.com](mailto:sarah@born-digital.com)||Born-digital|
 |Rebel Cummings-Sauls|RSauls@flvc.org||Florida Virtual Campus|
 |Nick Ruest|ruestn@yorku.ca|ruebot|York University|
 |Unfilled Seat|||Florida State University|
 |Unfilled Seat|||University of Toronto Scarborough|
+|Unfilled Seat|||Leiden University|
 
 🔈 Contact via email using [islandora-coordinating-committee@googlegroups.com](mailto:islandora-coordinating-committee@googlegroups.com)!
 
