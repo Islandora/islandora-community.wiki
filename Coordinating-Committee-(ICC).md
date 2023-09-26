@@ -21,7 +21,6 @@ Find the **Coordinating Committee Terms of Reference** [here](https://github.com
 |Ian Song |ian_song@sfu.ca||Simon Fraser University|
 |Amy Blau|blauar@whitman.edu|amyrb|Whitman|
 |Mirko Hanke|Mirko.Hanke@austin.utexas.edu|eldonquijote|University of Texas at Austin|
-|Brandon Weigel|brandonw@bceln.ca|bondjimbond|British Columbia Electronic Library Network|
 |Bridget Whittle|whittle@mcmaster.ca||McMaster University|
 |Greg Colati|greg@uconn.edu||University of Connecticut|
 |Sarah Goldstein|[sarah@born-digital.com](mailto:sarah@born-digital.com)||Born-digital|
