@@ -16,6 +16,9 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Willow 🪑
 
 ## Attendees
+* Don
+* Seth
+* Willow
 * Cary Gordon
 * Rebecca Power
 * Annie Oelschlager
