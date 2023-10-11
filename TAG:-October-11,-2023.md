@@ -15,6 +15,7 @@ Host key can be found in the description of the TAG Slack channel.
 * Think about events for next year
 * Read over node-media direction switch proposal
 * Think about ICC/LG roadmap: where do you want to see islandora in 18 months? Goals for the community & software
+* Crayfits move to Islandora
 
  
 # Meeting Minutes
