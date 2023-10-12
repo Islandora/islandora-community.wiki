@@ -11,7 +11,8 @@
 [indicate Chair, notes]
 
 # Agenda
- 
+
+* IF Membership drive update (Noah) 
 * Discussion of hiring
 * Recap of SOAR analysis from previous joint meeting
 * Strategic planning next steps
