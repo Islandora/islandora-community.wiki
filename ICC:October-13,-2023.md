@@ -12,11 +12,12 @@
 
 # Agenda
  
+* Discussion of hiring
 * Recap of SOAR analysis from previous joint meeting
 * Strategic planning next steps
    * additional meetings to put on calendar
    * aspects of planning for meetings
-* Discussion of hiring, software roadmap/goals, events and community goals
+* Discussion of software roadmap/goals, events and community goals
    * events survey results so far
 
 
