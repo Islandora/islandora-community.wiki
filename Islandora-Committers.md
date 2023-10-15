@@ -32,7 +32,7 @@ The alphabetized list of the current Islandora committers can be found on the Is
 
 ## Emeritus Committers
 
-The alphabetized list of the Islandora Emeritus committers can be found on the Islandora documentation site on this [page](https://islandora.github.io/documentation/contributing/committers/#emeritus-committers).
+The alphabetized list of the current Islandora Emeritus committers can be found on the Islandora documentation site on this [page](https://islandora.github.io/documentation/contributing/committers/#emeritus-committers).
 
 
 ## Guidelines for assessing new candidates for committership
