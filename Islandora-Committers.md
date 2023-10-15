@@ -25,43 +25,14 @@ Committers share the following responsibilities:
 
 ## Committers
 
-The following is an alphabetized list of the current Islandora 8 committers:
+The alphabetized list of the current Islandora committers can be found on the Islandora documentation site on this [page](https://islandora.github.io/documentation/contributing/committers/#committers).
 
-| Name                        | Organization                          | Github username |
-|-----------------------------|---------------------------------------|----------------|
-| Daniel Aitken               | discoverygarden                       | qadan          |
-| Melissa Anez                | LYRASIS                               | manez          |
-| Bryan Brown                 | Florida State University              | bryjbrown      |
-| Jordan Dukart               | discoverygarden                       | jordandukart   |
-| Debbie Flitner              | Arizona State University              | dflitner       |
-| Willow Gillingham           | Born-Digital              | wgilling       |
-| Jonathan Green              | LYRASIS                               | jonathangreen  |
-| Jonathan Hunt               | Catalyst.Net                          | kayakr         | 
-| Mark Jordan                 | Simon Fraser University               | mjordan        |
-| Danny Lamb                  | Born-Digital                 | dannylamb      |
-| Natkeeran Ledchumykanthan   | University of Toronto Scarborough     | natkeeran      |
-| Rosie Le Faive              | University of Prince Edward Island    | rosiel         |
-| Gavin Morris                | Born-Digital                          | g7morris       |
-| Alexander O'Neill           | University of Prince Edward Island    | alxp           | 
-| Don Richards                | Independent Contractor                         | DonRichards    |
-| Bethany Seeger              | Johns Hopkins University              | bseeger        |
-| Seth Shaw                   | University of Nevada, Las Vegas       | seth-shaw-unlv |
-| Alan Stanley                | Agile Humanities                      | ajstanley      |
-| Adam Vessey                 | discoverygarden                       | adam-vessey    |
-| Jared Whiklo                | University of Manitoba                | whikloj        |
-| Eli Zoller                  | Arizona State University              | elizoller      |
 
 🔈 Contact via email using islandora-committers@googlegroups.com!
 
 ## Emeritus Committers
 
-The following is an alphabetized list of the prior Islandora 8 committers:
-
-| Name                        | Organization                      |
-|-----------------------------|-----------------------------------|
-| Aaron Coburn                | Amherst College                   |
-| Diego Pino                  | METRO                             |
-| Nick Ruest                  | York University                   |
+The alphabetized list of the Islandora Emeritus committers can be found on the Islandora documentation site on this [page](https://islandora.github.io/documentation/contributing/committers/#emeritus-committers).
 
 
 ## Guidelines for assessing new candidates for committership
