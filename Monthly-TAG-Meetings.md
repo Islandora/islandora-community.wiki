@@ -8,6 +8,7 @@ The meetings of the [[Technical Advisory Group (TAG)]] are open to everyone.
 ## Meeting Minutes
 
 * [[Tech Advisory Group Meetings 2023]]
+* [[Tech Advisory Group Meetings 2024]]
 
 ### Archived Minutes
 
