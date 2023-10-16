@@ -8,6 +8,7 @@ Anybody can come to a weekly tech call, and can contribute to the agenda. If you
 **Find current meeting minutes here:**
 
 * [[Tech Call Meetings 2023]]
+* [[Tech Call Meetings 2024]]
 
 ## Archived
 
