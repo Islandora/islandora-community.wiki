@@ -4,6 +4,7 @@ The Islandora Coordinating Committee Meetings are attended by members of the [Is
 
 **Find current meeting minutes here:**
 * [[Coordinating Committee (ICC) Meetings 2023]]
+* [[Coordinating Committee (ICC) Meetings 2024]]
 
 ## Archived
 
