@@ -23,5 +23,20 @@ Please contact the [current chair of the ICC](https://github.com/Islandora/islan
 * **[[October 31]]**
 * **[[November 28]]**
 
+## Monthly Open Meetings 2024
+* [Monthly Open Meeting template](https://github.com/Islandora/islandora-community/wiki/Monthly-Open-Meeting-Template)
+
+* January 30: **[[January Open Meeting]]**
+* February 27: **[[February Open Meeting]]**
+* March 26: **[[March Open Meeting]]**
+* April 30: **[[April Open Meeting]]**
+* May 28: **[[May Open Meeting]]**
+* June 25: **[[June Open Meeting]]**
+* July 30: **[[July Open Meeting]]**
+* August 27: **[[August Open Meeting]]**
+* September 24: **[[September Open Meeting]]**
+* October 29: **[[October Open Meeting]]**
+* November 26: **[[November Open Meeting]]**
+
 
 * [Past Islandora Open Meetings](https://github.com/Islandora/islandora-community/wiki/Past-Islandora-Open-Meetings)
