@@ -14,6 +14,7 @@
 * Strategic planning planning
      * Identify/discuss: What specific tasks do we need to accomplish with LG? On our own?
      * Will inviting LG to our remaining meetings this fall accomplish this, or do we need additional time?
+* Islandora Foundation Activities discussion
 * Islandora Events
      * Look at additional survey results and calendar for ideas about scheduling
      * Could we pull in IG folks to help with the big picture planning?
