@@ -11,7 +11,7 @@
 
 | Time (Eastern) | Topic                                            | Speaker(s)     |
 |----------------|--------------------------------------------------|----------------|
-| 12:00 - 12:30   | Welcome & various updates   <br>Adopter membership level and Contributor program</br><br>Drupal 10 ahead</br>                |   Amy Blau<br> Rebecca Power</br><br> Rosie LeFaive</br>             |
+| 12:00 - 12:30   | Welcome & various updates   <br>Adopter support level and Contributor program</br><br>Drupal 10 ahead</br>                |   Amy Blau<br> Rebecca Power</br><br> Rosie LeFaive</br>             |
 | 12:30 - 1:00    | Open Q & A                |                |
 | 1:00 - 2:00    |  What's brewing in your Islandora Cauldron? Discussion of current and upcoming projects, bugs, collaborations                  |                |
 
