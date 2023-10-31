@@ -6,8 +6,9 @@
 
 ## Attending: 
 
-[please add attendees]
-[indicate Chair, notes]
+Amy, Sarah, Brandon, Nick
+
+shared notes
 
 # Agenda
  
@@ -30,6 +31,18 @@
 ## Islandora Events
 
 ## Action Items
-* Notes for next meeting:
+
  
 # Notes
+
+* Strategic planning planning
+  * Amy to verify meeting schedule and coordinate agendas with LG; Sarah to help determine agenda items and milestones
+  * Debrief on LG/ICC meeting of 2023-10-13
+     - RACI matrix to define who will do what in the process; ICC role in hiring process is to consult, but it is the board’s responsibility to undertake the hiring
+     - SOAR document includes summary/synthesis of conversation to try to identify points of agreement as goalposts
+     - Focus on opportunities and results quadrants in meeting with LG
+* Hiring contribution document available for ICC comments (Amy to remind in Slack)
+* Islandora Events
+  * We should look at additional survey results and calendar for scheduling ideas
+  * One day camp or similar for spring? Who has final responsibility for scheduling and planning?
+* Open Meeting scheduling review
