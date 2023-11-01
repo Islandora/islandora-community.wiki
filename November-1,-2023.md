@@ -16,7 +16,17 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Willow 🪑
 
 ## Attendees
-* 
+* Willow Gillingham 🪑
+* Seth Shaw
+* Don Richards
+* Alexander O’Neill
+* Josh d’Entremont
+* Rosie Le Faive
+* Annie Oelschlager
+* Stephen Szanati
+* Yamil Suárez
+* Adam Vessey
+* Rebecca Power ✏️
 
 ## Agenda
 
@@ -33,3 +43,47 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+### Pull Requests
+
+
+
+* [https://github.com/Islandora-Devops/isle-buildkit/pull/295](https://github.com/Islandora-Devops/isle-buildkit/pull/295)
+    * Waiting on approval before getting merged
+* [https://github.com/Islandora-Devops/isle-site-template/pull/26](https://github.com/Islandora-Devops/isle-site-template/pull/26)
+    * Merged
+* [https://github.com/Islandora-Devops/isle-dc/pull/366](https://github.com/Islandora-Devops/isle-dc/pull/366)
+    * Annie to test
+* [https://github.com/Islandora-Devops/islandora-starter-site/pull/117](https://github.com/Islandora-Devops/islandora-starter-site/pull/117)
+    * Alexander to test
+* [https://github.com/Islandora-Devops/isle-dc/pull/363](https://github.com/Islandora-Devops/isle-dc/pull/363)
+    * Merged
+* [https://github.com/Islandora/islandora/pull/987](https://github.com/Islandora/islandora/pull/987)
+    * Merged
+* [https://github.com/Islandora/openseadragon/pull/57](https://github.com/Islandora/openseadragon/pull/57)
+    * Annie to test
+* [https://github.com/Islandora/islandora/pull/986](https://github.com/Islandora/islandora/pull/986)
+* [https://github.com/Islandora/Crayfish/pull/178](https://github.com/Islandora/Crayfish/pull/178)
+    * Seth to test
+* [https://github.com/Islandora/islandora/pull/985](https://github.com/Islandora/islandora/pull/985)
+    * Willow to review
+
+
+### Issues
+
+
+
+* [https://github.com/Islandora-Devops/isle-buildkit/issues/293](https://github.com/Islandora-Devops/isle-buildkit/issues/293)
+* [https://github.com/Islandora-Devops/isle-buildkit/issues/269](https://github.com/Islandora-Devops/isle-buildkit/issues/269) 
+* [https://github.com/Islandora-Devops/isle-dc/issues/356](https://github.com/Islandora-Devops/isle-dc/issues/356) 
+* [https://github.com/Islandora-Devops/isle-site-template/issues/25](https://github.com/Islandora-Devops/isle-site-template/issues/25)
+* [https://github.com/Islandora-Devops/islandora-starter-site/issues/112](https://github.com/Islandora-Devops/islandora-starter-site/issues/112) 
+* [https://github.com/Islandora-Devops/isle-site-template/issues/13](https://github.com/Islandora-Devops/isle-site-template/issues/13) 
+    * Rosie to update when there’s more info
+* [https://github.com/Islandora-Devops/isle-site-template/issues/14](https://github.com/Islandora-Devops/isle-site-template/issues/14)
+    * Rosie to respond to Nigel’s feedback
+* [https://github.com/Islandora-Devops/isle-site-template/issues/16](https://github.com/Islandora-Devops/isle-site-template/issues/16)
+* [https://github.com/Islandora-Devops/isle-site-template/issues/22](https://github.com/Islandora-Devops/isle-site-template/issues/22)
+    * Waiting for Nigel
+* [https://github.com/Islandora/islandora/issues/989](https://github.com/Islandora/islandora/issues/989) 
+* [https://github.com/Islandora/Crayfish/issues/176](https://github.com/Islandora/Crayfish/issues/176) 
+* [https://github.com/Islandora/islandora/issues/988](https://github.com/Islandora/islandora/issues/988) 
