@@ -19,5 +19,6 @@
 
 ## Resources and Recordings
 
-* Add link to shared notes doc 
-* Add slides and recording links here
+* [Shared notes](https://docs.google.com/document/d/15ZGenahRk3hgnV4Iz7dyAyOrg3tTFXKRjOhtwibjJzw/edit?usp=sharing)
+* [Slides](https://docs.google.com/presentation/d/18ibkBsLWvil3T4RFyPq4Ys7PFHTfcdxY4d1zuWOUFKQ/edit?usp=sharing)
+* [Drupal 10: Full Steam Ahead recording](https://youtu.be/mJsZwzPwU7A)
