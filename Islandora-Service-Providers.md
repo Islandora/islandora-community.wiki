@@ -18,6 +18,9 @@ Agile Humanities Agency is a software, design, and consulting collective. We wor
 ## [Catalyst](https://www.catalyst.net.nz/)
 Catalyst enables your success with open source. Services include UX and design, eLearning, web solutions, bespoke development, accessibility, and more.
 
+## [LibOps](https://www.libops.io/)
+LibOps allows anyone to create an Islandora 2 repository instantly. You manage your Drupal code while LibOps manages all Islandora services.
+
 ## Further Resources 
 * Drupal development shops can also help with components of Islandora and are listed on [Drupal.org](https://www.drupal.org/drupal-services).
 * Service Providers that are members of the Foundation are also listed [on the Islandora Website](https://www.islandora.ca/service-providers)
