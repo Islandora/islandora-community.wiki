@@ -10,13 +10,20 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 These are the core members of TAG and will take on chair of the meeting if there are no volunteers, and will support volunteers who are chairing for the first time: 
 
-* Don 🪑
+* Don
 * Seth
 * Rosie
 * Willow
 
 ## Attendees
-* 
+* Yamil Suárez 🪑
+* Seth Shaw
+* Willow Gillingham
+* Alexander O’Neill
+* Annie Oelschlager
+* Rosie Le Faive
+* Joe Corall
+* Rebecca Power ✏️
 
 ## Agenda
 
@@ -33,3 +40,39 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+### Pull Requests
+
+
+
+* [https://github.com/Islandora/islandora/pull/991](https://github.com/Islandora/islandora/pull/991)
+    * Merged
+* [https://github.com/Islandora/controlled_access_terms/pull/110](https://github.com/Islandora/controlled_access_terms/pull/110)
+    * Seth to test
+* [https://github.com/Islandora/openseadragon/pull/57](https://github.com/Islandora/openseadragon/pull/57)
+    * Annie to test
+* [https://github.com/Islandora/islandora/pull/986](https://github.com/Islandora/islandora/pull/986)
+    * Annie to test
+* [https://github.com/Islandora/islandora_mirador/pull/34](https://github.com/Islandora/islandora_mirador/pull/34)
+    * Alexander to review
+* [https://github.com/Islandora/openseadragon/pull/55](https://github.com/Islandora/openseadragon/pull/55)
+* [https://github.com/Islandora-Devops/isle-buildkit/pull/299](https://github.com/Islandora-Devops/isle-buildkit/pull/299)
+* [https://github.com/Islandora-Devops/isle-dc/pull/366](https://github.com/Islandora-Devops/isle-dc/pull/366) 
+* [https://github.com/Islandora-Labs/islandora_awesome/pull/70](https://github.com/Islandora-Labs/islandora_awesome/pull/70) 
+* [https://github.com/Islandora-Devops/islandora-starter-site/pull/117](https://github.com/Islandora-Devops/islandora-starter-site/pull/117) 
+
+
+### Issues
+
+
+
+* [https://github.com/Islandora/controlled_access_terms/issues/111](https://github.com/Islandora/controlled_access_terms/issues/111)
+* [https://github.com/Islandora/controlled_access_terms/issues/109](https://github.com/Islandora/controlled_access_terms/issues/109) 
+* [https://github.com/Islandora/islandora/issues/989](https://github.com/Islandora/islandora/issues/989) 
+* [https://github.com/Islandora-Devops/isle-buildkit/issues/301](https://github.com/Islandora-Devops/isle-buildkit/issues/301) 
+* [https://github.com/Islandora-Devops/isle-site-template/issues/27](https://github.com/Islandora-Devops/isle-site-template/issues/27) 
+* [https://github.com/Islandora-Devops/isle-buildkit/issues/293](https://github.com/Islandora-Devops/isle-buildkit/issues/293) 
+    * [https://www.drupal.org/docs/getting-started/system-requirements/php-requirements](https://www.drupal.org/docs/getting-started/system-requirements/php-requirements) 
+* [https://github.com/Islandora-Devops/isle-buildkit/issues/298](https://github.com/Islandora-Devops/isle-buildkit/issues/298) 
+* [https://github.com/Islandora-Devops/isle-dc/issues/356](https://github.com/Islandora-Devops/isle-dc/issues/356) 
+* [https://github.com/Islandora-Devops/isle-buildkit/issues/269](https://github.com/Islandora-Devops/isle-buildkit/issues/269)
+    * Annie to comment
