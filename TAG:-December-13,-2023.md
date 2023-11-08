@@ -11,12 +11,9 @@ Host key can be found in the description of the TAG Slack channel.
  
 * Interest Group updates?
 * Islandora Events?
-* Node-media direction switch proposal update
-* Rosie to write to the mailing list about version updates
-    * Here’s what to expect in 3.0
-    * Drupal updates are small
-    * Version updates aren’t a big deal
-* Roadmap: spend next 4 weeks coming up with lists to bring back to the group
+* Amy to make a document for people to contribute to
+  * Contribute to document on what activities need to be done when it comes to the technical side of maintaining the code
+  * Roadmap ideas
  
 # Meeting Minutes
 
