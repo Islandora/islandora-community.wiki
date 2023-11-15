@@ -16,18 +16,18 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Willow
 
 ## Attendees
-* Yamil Suárez
+* Don Richards 🪑
 * Seth Shaw
-* Willow Gillingham
-* Annie Oelschlager
 * Rosie Le Faive
-* Rebecca Power
-* Jordan Dukart
+* Willow Gillingham
 * Stephen Szanati
-* Cary Gordon
-* Don Richards
+* Annie Oelschlager
 * Jared Whiklo
-* Josh d'Entremont
+* Jordan Dukart
+* Josh d’Entremont
+* Cary Gordon
+* Yamil Suárez
+* Rebecca Power ✏️
 
 ## Agenda
 
@@ -44,3 +44,51 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+### Pull Requests
+
+
+
+* [https://github.com/Islandora/openseadragon/pull/57](https://github.com/Islandora/openseadragon/pull/57)
+    * Merged
+* [https://github.com/Islandora/islandora/pull/986](https://github.com/Islandora/islandora/pull/986)
+    * Merged
+* [https://github.com/Islandora/openseadragon/pull/55](https://github.com/Islandora/openseadragon/pull/55) 
+* [https://github.com/Islandora-Devops/islandora-starter-site/pull/117](https://github.com/Islandora-Devops/islandora-starter-site/pull/117)
+    * Merged
+    * And merged [https://github.com/Islandora/openseadragon/pull/57](https://github.com/Islandora/openseadragon/pull/57) and [https://github.com/Islandora/islandora/pull/986](https://github.com/Islandora/islandora/pull/986)
+* [https://github.com/Islandora-Devops/isle-buildkit/pull/299](https://github.com/Islandora-Devops/isle-buildkit/pull/299) 
+* [https://github.com/Islandora-Devops/isle-dc/pull/366](https://github.com/Islandora-Devops/isle-dc/pull/366) 
+
+
+### Issues
+
+
+
+* [https://github.com/Islandora/documentation/issues/2270](https://github.com/Islandora/documentation/issues/2270) 
+    * Need group input: what should we do to communicate change in packagist that will show islandora as ‘abandoned’.
+        * Going to look into packagist forums and FAQ to see if someone else has dealt with this and how they proceeded.
+        * Could we add a message to the README. Publish a final version under islandora/islandora. Then alter the README back and publish under Drupal/islandora
+* [https://github.com/Islandora/controlled_access_terms/issues/111](https://github.com/Islandora/controlled_access_terms/issues/111)
+* [https://github.com/Islandora-Devops/islandora-starter-site/issues/122](https://github.com/Islandora-Devops/islandora-starter-site/issues/122)
+    * [https://www.drupal.org/node/1349080](https://www.drupal.org/node/1349080) 
+    * Started in Drupal 7 and has persisted since 
+    * Look into query tagging
+        * RE: Query tagging node’s for an example [https://git.drupalcode.org/project/drupal/-/blob/10.2.x/core/modules/node/node.module?ref_type=heads#L965-981](https://git.drupalcode.org/project/drupal/-/blob/10.2.x/core/modules/node/node.module?ref_type=heads#L965-981) 
+* [https://github.com/Islandora-Devops/islandora-starter-site/issues/121](https://github.com/Islandora-Devops/islandora-starter-site/issues/121) 
+    * [https://github.com/Islandora/islandora/blob/2.x/composer.json#L41-L43](https://github.com/Islandora/islandora/blob/2.x/composer.json#L41-L43) 
+* [https://github.com/Islandora-Devops/islandora-starter-site/issues/120](https://github.com/Islandora-Devops/islandora-starter-site/issues/120)
+* [https://github.com/Islandora-Devops/islandora-playbook/issues/269](https://github.com/Islandora-Devops/islandora-playbook/issues/269) 
+    * Legwork is done, just needs to be turned into a PR
+* [https://github.com/Islandora-Devops/isle-buildkit/issues/298](https://github.com/Islandora-Devops/isle-buildkit/issues/298) 
+* [https://github.com/Islandora-Devops/isle-dc/issues/356](https://github.com/Islandora-Devops/isle-dc/issues/356) 
+
+
+### Newsgroup Messages
+
+
+
+* [https://groups.google.com/g/islandora/c/92Vs7fHgnok](https://groups.google.com/g/islandora/c/92Vs7fHgnok) 
+    * Seth responded
+* [https://groups.google.com/g/islandora/c/llX3FcTqSUg](https://groups.google.com/g/islandora/c/llX3FcTqSUg) 
+    * This is Islandora Legacy
+    * Jared responded
