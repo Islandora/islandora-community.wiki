@@ -11,7 +11,7 @@
 
 | Time (Eastern) | Topic                                            | Speaker(s)     |
 |----------------|--------------------------------------------------|----------------|
-| 12:00 - 12:30   | Welcome & Foundation Updates                    | Amy Blau               |
+| 12:00 - 12:30   | Welcome & Foundation Updates                    | ICC and IF representatives               |
 | 12:30 - 1:00    | Open Q & A                |                |
 | 1:00 - 2:00    |   Oral History site demos and discussion: Tri-College Consortium (Bryn Mawr, Haverford, Swarthmore)            | Jessica Bright  <br>Elizabeth Jones-Minsinger</br> <br>Emily Higgs Kopin</br>              |
 
