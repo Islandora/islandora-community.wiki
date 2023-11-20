@@ -29,3 +29,6 @@ The Islandora Foundation relies upon membership revenue in order to pay for staf
 * [University of North Carolina at Charlotte(UNC)](https://www.charlotte.edu/)
 * [University of Saskatchewan](https://www.usask.ca/)
 * [University of Nevada, Las Vegas (UNLV)](https://www.unlv.edu/)
+
+## Contributors
+* Yamil Suárez
