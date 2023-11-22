@@ -16,7 +16,7 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Willow
 
 ## Attendees
-* * Yamil Suárez 🪑
+* Yamil Suárez 🪑
 * Joe Corall
 * Josh d’Entremont
 * Rosie Le Faive
