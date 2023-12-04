@@ -1,6 +1,6 @@
 The Technical Advisory Group
 
-* Chairs the weekly open Tech calls
+* Chairs the [Weekly Open Tech Call](https://github.com/Islandora/islandora-community/wiki/Weekly-Open-Tech-Call)
 * Organizes community sprints
 * Collaborates on technical challenges
 * Advises on future software directions
@@ -27,14 +27,14 @@ Find the **Technical Advisory Group Terms of Reference** [here](https://github.c
 
 ## Meeting Notes
 
-### [Weekly Open Tech Call](https://github.com/Islandora/islandora-community/wiki/Tech-Call-Meetings-2024)
+### [Weekly Open Tech Call](https://github.com/Islandora/islandora-community/wiki/Weekly-Open-Tech-Call)
 * [Current Meeting Template](https://github.com/Islandora/islandora-community/wiki/Weekly-Tech-Call-Current-Template)
 
 * [Open Tech Call Meetings 2023](https://github.com/Islandora/islandora-community/wiki/Tech-Call-Meetings-2023)
 * [Open Tech Call Meetings 2024](https://github.com/Islandora/islandora-community/wiki/Tech-Call-Meetings-2024)
 * [Past Meeting Notes](https://github.com/Islandora/documentation/wiki/#archived-islandora-tech-calls)
 
-### [Monthly TAG Meetings](https://github.com/Islandora/islandora-community/wiki/Tech-Advisory-Group-(TAG)-Meetings-2024)
+### [Monthly TAG Meetings](https://github.com/Islandora/islandora-community/wiki/Technical-Advisory-Group-%28TAG%29)
 * [Current Meeting Template](https://github.com/Islandora/islandora-community/wiki/TAG-Meeting-Template)
 * [TAG Meetings 2023](https://github.com/Islandora/islandora-community/wiki/Tech-Advisory-Group-Meetings-2023)
 * [TAG Meetings 2024](https://github.com/Islandora/islandora-community/wiki/Tech-Advisory-Group-Meetings-2024)
