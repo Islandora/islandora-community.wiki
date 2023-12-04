@@ -30,13 +30,13 @@ Find the **Technical Advisory Group Terms of Reference** [here](https://github.c
 ### [Weekly Open Tech Call](https://github.com/Islandora/islandora-community/wiki/Tech-Call-Meetings-2024)
 * [Current Meeting Template](https://github.com/Islandora/islandora-community/wiki/Weekly-Tech-Call-Current-Template)
 
-* [2023](https://github.com/Islandora/islandora-community/wiki/Tech-Call-Meetings-2023)
-* [2024](https://github.com/Islandora/islandora-community/wiki/Tech-Call-Meetings-2024)
+* [Open Tech Call Meetings 2023](https://github.com/Islandora/islandora-community/wiki/Tech-Call-Meetings-2023)
+* [Open Tech Call Meetings 2024](https://github.com/Islandora/islandora-community/wiki/Tech-Call-Meetings-2024)
 * [Past Meeting Notes](https://github.com/Islandora/documentation/wiki/#archived-islandora-tech-calls)
 
 ### [Monthly TAG Meetings](https://github.com/Islandora/islandora-community/wiki/Tech-Advisory-Group-(TAG)-Meetings-2024)
 * [Current Meeting Template](https://github.com/Islandora/islandora-community/wiki/TAG-Meeting-Template)
-* [Tag meetings 2023](https://github.com/Islandora/islandora-community/wiki/Tech-Advisory-Group-Meetings-2023)
-* [Tag meetings 2024](https://github.com/Islandora/islandora-community/wiki/Tech-Advisory-Group-Meetings-2024)
+* [TAG Meetings 2023](https://github.com/Islandora/islandora-community/wiki/Tech-Advisory-Group-Meetings-2023)
+* [TAG Meetings 2024](https://github.com/Islandora/islandora-community/wiki/Tech-Advisory-Group-Meetings-2024)
 * [Past Meeting Notes](https://github.com/Islandora/islandora/wiki#meetings-coordinating-committee-technical-advisory-group)
 
