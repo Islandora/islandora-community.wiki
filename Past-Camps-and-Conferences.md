@@ -1,6 +1,6 @@
 ## 2023
-[IslandoraCon 2023](https://2023.islandora.ca) - (July) 
-[IslandoraCamp 2023](https://github.com/Islandora/islandora-community/wiki/IslandoraCamp-2023) - (March)
+* [IslandoraCon 2023](https://2023.islandora.ca) - (July) 
+* [IslandoraCamp 2023](https://github.com/Islandora/islandora-community/wiki/IslandoraCamp-2023) - (March)
 
 ## 2022
 * [IslandoraCon 2022](https://2022.islandora.ca) - University of Prince Edward Island
