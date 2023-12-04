@@ -8,7 +8,7 @@
 
 The Islandora Technical Advisory Group (TAG) operates under the [Islandora Foundation’s Bylaws](https://www.islandora.ca/by-laws), specifically Bylaw 35 (Committees). Advising on technical issues facing Islandora, and as stated on the[ Islandora.ca website](https://www.islandora.ca/community), TAG:
 
-* Chairs the weekly[ open Tech calls](https://github.com/Islandora/islandora-community/wiki/Weekly-Open-Tech-Call)
+* Chairs the [Weekly Open Tech Call](https://github.com/Islandora/islandora-community/wiki/Weekly-Open-Tech-Call)
 * Organizes community sprints
 * Collaborates on technical challenges
 * Advises on future software directions
