@@ -9,7 +9,7 @@ For more information on Monthly Tag Meetings, click [here](Monthly-TAG-Meetings)
 
 ## Meeting Notes
 
-* [Tag Meeting Template](https://github.com/Islandora/islandora-community/wiki/TAG-Meeting-Template)
+* [TAG Meeting Template](https://github.com/Islandora/islandora-community/wiki/TAG-Meeting-Template)
 * [[TAG: January 10, 2024]]
 * [[TAG: February 14, 2024]]
 * [[TAG: March 13, 2024]]
