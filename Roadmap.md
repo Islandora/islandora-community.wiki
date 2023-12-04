@@ -16,7 +16,7 @@ The Islandora Foundation LG holds responsibility for defining an effective Roadm
 * [Open meeting](https://github.com/Islandora/islandora-community/wiki/Monthly-Open-Meetings) featuring Migration with [dgi_migrate (GitHub link)](https://github.com/discoverygarden/dgi_migrate)**OR **[Watch on YouTube](https://youtu.be/WsaxeDwCxcM) ✅ 
 
 ## July 2023
-* [IslandoraCon 2023](https://2023.islandora.ca/)
+* [IslandoraCon 2023](https://2023.islandora.ca/) ✅
 
 ## August 2023
 * Drupal 10 readiness review
