@@ -11,17 +11,18 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 These are the core members of TAG and will take on chair of the meeting if there are no volunteers, and will support volunteers who are chairing for the first time: 
 
 * Don
-* Seth
+* Seth 🪑
 * Rosie
-* Willow 🪑
+* Willow
 
 ## Attendees
-* Seth Shaw
+* Seth Shaw 🪑
+* Josh d’Entremont
 * Cary Gordon
-* Josh d'Entremont
-* Rebecca Power
-* Jordon Dukart
+* Jordan Dukart
 * Joe Corall
+* Annie Oelschlager
+* Rebecca Power ✏️
 
 ## Agenda
 
@@ -38,3 +39,30 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+### Pull Requests
+
+
+
+* [https://github.com/Islandora/islandora/pull/997](https://github.com/Islandora/islandora/pull/997)
+    * Being worked on, will return to
+* [https://github.com/Islandora-Devops/isle-dc/pull/369](https://github.com/Islandora-Devops/isle-dc/pull/369)
+    * Being worked on
+
+
+### Issues
+
+
+
+* [https://github.com/Islandora/documentation/issues/2272](https://github.com/Islandora/documentation/issues/2272)
+    * Related to PR997 above
+* [https://github.com/Islandora/documentation/issues/1896](https://github.com/Islandora/documentation/issues/1896)
+    * Discussed last week–Jared to report back
+* [https://github.com/Islandora-Devops/isle-buildkit/issues/314](https://github.com/Islandora-Devops/isle-buildkit/issues/314)
+* [https://github.com/Islandora-Devops/isle-dc/issues/356](https://github.com/Islandora-Devops/isle-dc/issues/356) 
+
+
+### ISLE DC & ISLE SITE TEMPLATE
+
+
+
+* Josh is going to post in Slack to start the conversation about whether we should continue to have both. 
