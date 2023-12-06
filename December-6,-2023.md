@@ -16,7 +16,12 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Willow 🪑
 
 ## Attendees
-* 
+* Seth Shaw
+* Cary Gordon
+* Josh d'Entremont
+* Rebecca Power
+* Jordon Dukart
+* Joe Corall
 
 ## Agenda
 
