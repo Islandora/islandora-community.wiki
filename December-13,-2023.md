@@ -16,7 +16,17 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Willow
 
 ## Attendees
-* 
+* Don Richards 🪑
+* Cary Gordon
+* Josh d'Entremont
+* Jordan Dukart
+* Rosie Le Faive
+* Rebecca Power
+* Annie Oelschlager
+* Joe Corall
+* Stephen Szanati
+* Alexander O'Neill
+* Seth Shaw
 
 ## Agenda
 
