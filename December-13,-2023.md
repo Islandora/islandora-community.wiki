@@ -17,17 +17,17 @@ These are the core members of TAG and will take on chair of the meeting if there
 
 ## Attendees
 * Don Richards 🪑
+* Josh d’Entremont
 * Cary Gordon
-* Josh d'Entremont
 * Jordan Dukart
 * Rosie Le Faive
-* Rebecca Power
+* Seth Shaw
 * Annie Oelschlager
 * Joe Corall
 * Stephen Szanati
-* Alexander O'Neill
-* Seth Shaw
+* Alexander O’Neill
 * Adam Vessey
+* Rebecca Power ✏️
 
 ## Agenda
 
@@ -44,3 +44,26 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+### Pull Requests
+
+
+
+* [https://github.com/Islandora/islandora/pull/1001](https://github.com/Islandora/islandora/pull/1001)
+* [https://github.com/Islandora-Devops/isle-site-template/pull/28](https://github.com/Islandora-Devops/isle-site-template/pull/28) 
+    * Seth to test
+* [https://github.com/Islandora-Devops/isle-buildkit/pull/317/files](https://github.com/Islandora-Devops/isle-buildkit/pull/317/files)
+
+
+### Issues
+
+
+
+* [https://github.com/Islandora/documentation/issues/2273](https://github.com/Islandora/documentation/issues/2273)
+    * Related to last week and Slack’s discussion
+    * Where do we go next with this?
+        * Having just one is better to lower the bar of entry for new users and reduce workload, but removing one would take away from users that currently use it.
+        * [https://islandora.slack.com/archives/CM6F4C4VA/p1700085632149719](https://islandora.slack.com/archives/CM6F4C4VA/p1700085632149719) 
+    * Going to take to TAG
+* [https://github.com/Islandora-Devops/isle-dc/issues/371](https://github.com/Islandora-Devops/isle-dc/issues/371) 
+* [https://github.com/Islandora-Devops/isle-buildkit/issues/314](https://github.com/Islandora-Devops/isle-buildkit/issues/314) 
+    * Nigel & Gavin are handling
