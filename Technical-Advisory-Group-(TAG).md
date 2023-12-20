@@ -11,7 +11,7 @@ Find the **Technical Advisory Group Terms of Reference** [here](https://github.c
 
 | Name   | Preferred Email |Github ID|Institution|
 | ----------- | ----------- |----------- |----------- |
-| Rosie Le Faive | rlefaive@upei.ca |rosiel|University of Prince Edward Island|
+| Annie Oelschlager | aoelschlager@niu.edu |aOelschlager|Northern Illinois University|
 | Willow Gillingham | willow@born-digital.com |wgilling|Born Digital|
 | Don Richards| DonRichards@jhu.edu |DonRichards|Johns Hopkins University|
 | Seth Shaw| seth.e.shaw@gmail.com |seth-shaw-unlv|University of Nevada, Las Vegas|
