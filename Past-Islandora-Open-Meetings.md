@@ -1,3 +1,17 @@
+## 2023
+
+* **[[January 31]]**
+* **[[February 28]]**
+* **[[March 28]]**
+* **[[April 25]]**
+* **[[May 30]]**
+* **[[June 27]]**
+* **[[July 25]]**
+* **[[August 29]]**
+* **[[September 26]]**
+* **[[October 31]]**
+* **[[November 28]]**
+
 ## 2022
 
 * [**January 25**](https://github.com/Islandora/islandora-community/wiki/January-2022-Open-Meeting) 
