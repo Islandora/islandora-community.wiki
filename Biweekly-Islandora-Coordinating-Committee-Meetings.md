@@ -3,11 +3,12 @@
 The Islandora Coordinating Committee Meetings are attended by members of the [Islandora Coordinating Committee (ICC)](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-%28ICC%29) biweekly: every second week.
 
 **Find current meeting minutes here:**
-* [[Coordinating Committee (ICC) Meetings 2023]]
 * [[Coordinating Committee (ICC) Meetings 2024]]
 
 ## Archived
 
+
+* [[Coordinating Committee (ICC) Meetings 2023]]
 * [[Coordinating Committee (ICC) Meetings 2022]]
 
 Notes from prior to 2022 are hosted in the archived islandora wiki at the links below.
