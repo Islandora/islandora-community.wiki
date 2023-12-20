@@ -16,7 +16,13 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Willow
 
 ## Attendees
-* 
+* Seth Shaw 🪑
+* Don Richards
+* Rosie Le Faive
+* Alexander O’Neill
+* Annie Oelschlager
+* Yamil Suárez
+* Rebecca Power ✏️
 
 ## Agenda
 
@@ -33,3 +39,41 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+### Pull Requests
+
+
+
+* [https://github.com/Islandora/islandora/pull/968](https://github.com/Islandora/islandora/pull/968) 
+    * [https://patch-diff.githubusercontent.com/raw/Islandora/islandora/pull/968.patch](https://patch-diff.githubusercontent.com/raw/Islandora/islandora/pull/968.patch)
+* [https://github.com/Islandora/islandora/pull/1001](https://github.com/Islandora/islandora/pull/1001) 
+    * Merged
+* [https://github.com/Islandora/islandora/pull/997](https://github.com/Islandora/islandora/pull/997)
+    * Tests failing, still being worked on
+* [https://github.com/Islandora-Devops/isle-imagemagick/pull/1](https://github.com/Islandora-Devops/isle-imagemagick/pull/1)
+    * Nigel is reviewing, will leave to him
+    * Closed
+* [https://github.com/Islandora-Devops/islandora-playbook/pull/270](https://github.com/Islandora-Devops/islandora-playbook/pull/270) 
+    * Seth to test
+* [https://github.com/Islandora-Devops/isle-site-template/pull/28](https://github.com/Islandora-Devops/isle-site-template/pull/28)
+
+
+### Issues
+
+
+
+* [https://github.com/Islandora/documentation/issues/2275](https://github.com/Islandora/documentation/issues/2275)
+    * DIG will likely handle
+* [https://github.com/Islandora/documentation/issues/2274](https://github.com/Islandora/documentation/issues/2274) 
+    * Rosie to comment
+* [https://github.com/Islandora-Devops/islandora-playbook/issues/269](https://github.com/Islandora-Devops/islandora-playbook/issues/269)
+    * Rosie to look into
+* [https://github.com/Islandora-Devops/isle-dc/issues/371](https://github.com/Islandora-Devops/isle-dc/issues/371)
+    * This happens occasionally–Annie will advise to try again
+
+
+### Newsgroup Messages
+
+
+
+* [https://groups.google.com/g/islandora/c/bMGTQTNWoG4](https://groups.google.com/g/islandora/c/bMGTQTNWoG4)
+    * Seth responding
