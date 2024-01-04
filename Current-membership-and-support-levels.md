@@ -27,8 +27,12 @@ The Islandora Foundation relies upon membership revenue in order to pay for staf
 * [PALS (Program for Automated Library Systems)](https://www.mnpals.org/)
 * [Tulane University](https://tulane.edu/)
 * [University of North Carolina at Charlotte(UNC)](https://www.charlotte.edu/)
-* [University of Saskatchewan](https://www.usask.ca/)
 * [University of Nevada, Las Vegas (UNLV)](https://www.unlv.edu/)
 
+## Adopter
+
+* [University of Saskatchewan](https://www.usask.ca/)
+
 ## Contributors
+
 * Yamil Suárez
