@@ -32,6 +32,7 @@ The Islandora Foundation relies upon membership revenue in order to pay for staf
 ## Adopter
 
 * [University of Saskatchewan](https://www.usask.ca/)
+* [Whitman College](https://www.whitman.edu//)
 
 ## Contributors
 
