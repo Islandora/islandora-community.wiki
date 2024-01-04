@@ -37,3 +37,4 @@ The Islandora Foundation relies upon membership revenue in order to pay for staf
 ## Contributors
 
 * Yamil Suárez
+* Amy Blau
