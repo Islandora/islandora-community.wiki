@@ -13,7 +13,6 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Don 🪑
 * Seth
 * Annie
-* Willow
 
 ## Attendees
 * Don Richards
@@ -41,3 +40,32 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+Pull requests - Islandora
+
+* https://github.com/Islandora/islandora_scholar/pull/335 -- Joe tested, will leave a comment.
+* https://github.com/Islandora/documentation/pull/2280 -- Looks easy but no testers.
+
+Issues - Islandora
+
+* https://github.com/Islandora/documentation/issues/2277 -- Issue is with Drush with drupal 10 on the playbook.
+* https://github.com/Islandora/documentation/issues/2279 -- Looks like a documentation thing. No further comments given.
+
+Google Group
+
+* Playbook issue related to 2277.
+
+Pull requests - Islandora Devops
+
+* https://github.com/Islandora-Devops/islandora-playbook/pull/273 -- Would be difficult to test without having that OS. Should be brought up in TAG.
+* https://github.com/Islandora-Devops/isle-site-template/pull/29 -- Alex will test.
+* https://github.com/Islandora-Devops/islandora-playbook/pull/271 -- Playbook issue related to 2277.
+
+Issues - islandora Devops
+
+* https://github.com/Islandora-Devops/isle-dc/issues/371 - Yamil left a comment but the author hasn't responded. He will close the ticket.
+
+Labs - nothing changed.
+
+Discussions - nothing changed.
+
+Other - Talk about if anyone has tried removing Features yet.
