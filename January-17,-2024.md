@@ -23,6 +23,7 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Cary Gordon
 * Joe Corral
 * Yamil Suarez
+* Alexander O'Neill
 
 ## Agenda
 
