@@ -16,7 +16,11 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Willow
 
 ## Attendees
-* 
+* Don Richards
+* Josh d'Entremont
+* Stephen Szanati
+* Annie Oelschlager
+* Cary Gordon
 
 ## Agenda
 
