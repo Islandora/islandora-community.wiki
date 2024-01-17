@@ -24,6 +24,7 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Joe Corral
 * Yamil Suarez
 * Alexander O'Neill
+* Jessica Branco Colati
 
 ## Agenda
 
