@@ -15,7 +15,16 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Annie
 
 ## Attendees
-* 
+* Annie Oelschlager 🪑 
+* Seth Shaw 🗒️ 
+* Don Richards
+* Rosie Le Faive
+* Yamil Suarez
+* Adam Vessey
+* Alexander O'Neil
+* Joe Corall
+* Josh d'Entremont
+* Nat Kanthan
 
 ## Agenda
 
@@ -32,3 +41,21 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+
+1. https://github.com/Islandora/islandora_scholar/pull/335: 
+	Islandora7, we need a legacy committer to approve/merge. Don will take care of it.
+1. https://github.com/Islandora/documentation/pull/2280:
+	Looks good. Live merge.
+1. https://github.com/Islandora/islandora/pull/997: 
+	Failing tests need to be addressed. Not sure if this is the best way to address it. Collective shrug for how to move forward.
+1. https://github.com/Islandora/documentation/issues/2279: 
+	No one felt the need to further the discussion during the call.
+1. https://github.com/Islandora/documentation/issues/2277: 
+	Will comment asking if it can be closed now.
+1. https://github.com/Islandora-Devops/islandora-playbook/pull/274: 
+	Seth doesn't recall hitting this but will test.
+1. https://github.com/Islandora-Devops/islandora-starter-site/pull/123: 
+	Standard Drupal updates. Annie or Alex will test.
+1. https://github.com/Islandora-Devops/isle-dc/issues/372: 
+	Multiple issues although site template seems to work.
+1. Rosie brought up the idea of pushing Islandora functionality into class interfaces.
