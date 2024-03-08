@@ -21,6 +21,9 @@ Catalyst enables your success with open source. Services include UX and design, 
 ## [LibOps](https://www.libops.io/)
 LibOps allows anyone to create an Islandora 2 repository instantly. You manage your Drupal code while LibOps manages all Islandora services.
 
+## [Cherry Hill Company](https://chillco.com/)
+Cherry Hill builds Islandora systems. We have over 10 years of experience in Islandora development and deployment, backed by 19 years of Drupal development experience. We specialize in deploying Islandora 2 to AWS, and also offer installation on client infrastructure. We work with your budget.
+
 ## Further Resources 
 * Drupal development shops can also help with components of Islandora and are listed on [Drupal.org](https://www.drupal.org/drupal-services).
 * Service Providers that are members of the Foundation are also listed [on the Islandora Website](https://www.islandora.ca/service-providers)
