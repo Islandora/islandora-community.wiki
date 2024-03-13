@@ -20,7 +20,9 @@
 * **Metadata IG** (Rosie)
 * **IR interest group** (Don)
 * **Documentation Interest Group** (Yamil or Mirko)
-    * 
+  * DIG discussed suggestion to have list of conferences possibly relevant for members of Islandora community/ Islandora foundation staff: DIG thinks this is not documentation, but if it is of interest, it should live on one of the community wikis or on the website
+  * Link to documentation from website could be made more visible, who is responsible?
+  * Planning to fully integrate Islandora Cookbook with documentation, deprecate Cookbook repository
  
 ## Islandora Events
 
