@@ -10,10 +10,11 @@
 [indicate Chair, notes]
 
 # Agenda
- 
+
+* Review of comments, developments in governance proposal
+* March and April Open Meeting updates
+* Establish a committee for IslandoraCon 2026? 
 * Interest Group and Code of Conduct Committee Updates
-* Islandora Events
-* [Add action items from previous meetings, use [topics roster](https://docs.google.com/document/d/1Pox0AnHO2oORbQIFR1MizJmtg9SwXF-FuyHEmYlNv1k/edit) to populate agenda items]
 
 ## Interest Group Updates
 
