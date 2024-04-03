@@ -15,6 +15,7 @@
     * draft email and forms
 * Open Meeting planning
     * April and May
+* information on AGM to share with the community?
 
 
 
