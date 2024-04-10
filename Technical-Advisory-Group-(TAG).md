@@ -14,7 +14,7 @@ Find the **Technical Advisory Group Terms of Reference** [here](https://github.c
 | Annie Oelschlager | aoelschlager@niu.edu |aOelschlager|Northern Illinois University|
 | Alexander O'Neil |  |alxp|Born Digital|
 | Don Richards| DonRichards@jhu.edu |DonRichards|Johns Hopkins University|
-| Seth Shaw| seth.e.shaw@gmail.com |seth-shaw-unlv|University of Nevada, Las Vegas|
+| Seth Shaw| seth.e.shaw@gmail.com |seth-shaw-asu|Arizona State University|
 | Luke Taylor| luke@discoverygarden.ca |lutaylor|discoverygarden|
 |Amy Blau ([ICC representative](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-%28ICC%29))|blauar@whitman.edu|amyrb|Islandora Collaboration Group (Whitman)|
 
