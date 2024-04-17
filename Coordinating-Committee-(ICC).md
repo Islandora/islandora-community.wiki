@@ -17,7 +17,6 @@ Find the **Coordinating Committee Terms of Reference** [here](https://github.com
 | Name   | Preferred Email |Github ID|Institution|
 | ----------- |----------- |----------- |----------- |
 |Rosie Le Faive |rlefaive@upei.ca|rosiel|University of Prince Edward Island|
-|Jessica Branco Colati|jessica@discoverygarden.ca|jcolati|Discoverygarden|
 |Ian Song |ian_song@sfu.ca||Simon Fraser University|
 |Amy Blau|blauar@whitman.edu|amyrb|Whitman|
 |Mirko Hanke|Mirko.Hanke@austin.utexas.edu|eldonquijote|University of Texas at Austin|
