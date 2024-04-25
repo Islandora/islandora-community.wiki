@@ -14,7 +14,7 @@
 | 12:00 - 12:05   | Welcome & Icebreaker                    |                |
 | 12:05 - 12:30    | Institutional Repository-related fields and taxonomies              |     Chris Day           |
 | 12:30 - 12:45    |   Show & Tell / Q & A                   |                |
-| 12:45 - 12:55   |   Updates on options for Islandora 7 extended support, migration               |   Luke Taylor             |
+| 12:45 - 12:55   |   Updates on options for Islandora 7 extended support, new modules               |   Luke Taylor             |
 | 12:55 - 2:00   |   Open discussion / groups on current work and challenges               |                |
 
 ## Announcements
