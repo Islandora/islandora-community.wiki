@@ -5,7 +5,6 @@ The Islandora Foundation relies upon membership revenue in order to pay for staf
 * [Born-Digital](https://www.born-digital.com/)
 * [discoverygarden inc.](https://www.discoverygarden.ca/)
 * [McMaster University](https://www.mcmaster.ca/)
-* [Simon Fraser University](https://www.sfu.ca/)
 * [University of Prince Edward Island](https://www.upei.ca/)
 * [University of Toronto](https://www.utoronto.ca/)
 
@@ -14,6 +13,7 @@ The Islandora Foundation relies upon membership revenue in order to pay for staf
 * [Florida State University](https://www.fsu.edu/)
 * [Florida Virtual Campus (FLVC)](https://www.flvc.org/)
 * [University of Connecticut](https://uconn.edu/)
+* [University of Iowa] (https://uiowa.edu/)
 * [University of Texas at Austin](https://www.utexas.edu/)
 * [York University](https://www.yorku.ca/)
 
@@ -28,6 +28,7 @@ The Islandora Foundation relies upon membership revenue in order to pay for staf
 * [Tulane University](https://tulane.edu/)
 * [University of North Carolina at Charlotte(UNC)](https://www.charlotte.edu/)
 * [University of Nevada, Las Vegas (UNLV)](https://www.unlv.edu/)
+* [Vassar] (https://www.vassar.edu/)
 
 ## Adopter
 
