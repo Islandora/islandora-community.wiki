@@ -6,10 +6,9 @@
 
 ## Attending: 
 
-[please add attendees]
-[indicate Chair, notes]
+Amy Blau, Noah Smith, Luke Taylor, Rebel Cummings-Saul
 
-# Agenda
+# Agenda -- mostly not addressed, meeting ended early without quorum
  
 * TAG discussion of governance proposal; TAG vs Roadmap committee
 * Open Meeting topics after May
@@ -19,6 +18,7 @@
 
 
 ## Action Items
-* Notes for next meeting:
+* Noah will prepare information for the joint ICC-LG group on next steps from the Board
+* Amy will follow up on meeting planning and scheduling on Slack/email
  
 # Notes
