@@ -8,7 +8,8 @@
 
 Amy Blau, Noah Smith, Luke Taylor, Rebel Cummings-Saul
 
-# Agenda -- mostly not addressed, meeting ended early without quorum
+# Agenda 
+-- mostly not addressed, meeting ended early without quorum
  
 * TAG discussion of governance proposal; TAG vs Roadmap committee
 * Open Meeting topics after May
