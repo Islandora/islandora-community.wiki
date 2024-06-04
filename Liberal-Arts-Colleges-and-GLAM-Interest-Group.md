@@ -25,3 +25,8 @@ The interest group will meet once a month virtually, **first Thursdays, 2-3PM ES
 # Communications:
 
 Join our Slack Channel: [https://islandora.slack.com/archives/C05L9HFF9JL](https://islandora.slack.com/archives/C05L9HFF9JL)
+
+# Publications:
+
+2023-2024 Annual Report
+[2023-2024_IF_LAC-GLAM_AR.pdf](https://github.com/user-attachments/files/15565963/2023-2024_IF_LAC-GLAM_AR.pdf)
