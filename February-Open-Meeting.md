@@ -20,5 +20,5 @@
 
 ## Resources and Recordings
 
-* Add link to shared notes doc 
+* [February 2024 Shared Notes](https://docs.google.com/document/d/15Jh0UYzuR-edM2LQu1VGJdSvq83nmdhidIDBt36bRjI/edit) 
 * Add slides and recording links here
