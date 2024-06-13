@@ -13,3 +13,5 @@
 |----------------|--------------------------------------------------|----------------|
 | 12:00 - 12:30   | Welcome, Show&Tell and Open Q&A                     |                |
 | 12:30 - 1:30    | Views discussion and hands-on sessions               |    Rosie Le Faive            |
+
+* Recording: [Filtering a Facet on a Typed Relation Field](https://www.youtube.com/watch?v=O6OoARphcb4)d
