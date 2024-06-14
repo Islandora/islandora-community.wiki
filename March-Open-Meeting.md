@@ -15,4 +15,4 @@
 | 12:30 - 1:30    | Views discussion and hands-on sessions               |    Rosie Le Faive            |
 
 * [March 2024 Shared Notes](https://docs.google.com/document/d/1sJs8sUITZvr2W2PSEJSjKP-DtipghzKYMPUYVF6JjXs/edit)
-* Recording: [Filtering a Facet on a Typed Relation Field](https://www.youtube.com/watch?v=O6OoARphcb4)
+* 
