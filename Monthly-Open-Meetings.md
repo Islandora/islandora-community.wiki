@@ -15,7 +15,7 @@ Please contact the [current chair of the ICC](https://github.com/Islandora/islan
 * February 27: **[[February Open Meeting]]**
 * March 26: **[[March Open Meeting]]**
 * April 30: **[[April Open Meeting]]**
-* May 28: **[[May Open Meeting]]**
+* May 28: **[[May Open Meeting]]** - Islandora Workbench Training
 * June 25: **[[June Open Meeting]]**
 * July 30: **[[July Open Meeting]]**
 * August 27: **[[August Open Meeting]]**
