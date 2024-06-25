@@ -24,4 +24,5 @@
 * [DIG 2024 Report Slides](https://docs.google.com/presentation/d/1T5fD-j15_ZjaAhbpxreEe-ZvT36hcf_XnTSWQvnq9u4/edit#slide=id.p)
 * [MIG Update for 2024](https://docs.google.com/document/d/1gYLzs23PMSVxHM8MBE_EDF0BTfxHgompQvrVgotnnvg/edit#heading=h.yw4k39t6evg)
 * [LAC GLAM 2024 Report](https://docs.google.com/presentation/d/1Lf4sWnomHqJWs0-Z-XHV2AFKDUSVIQ5AYCXJBVzXy2E/edit#slide=id.p)
-* [IR IG Feedback Form and New Member Info](https://docs.google.com/forms/d/e/1FAIpQLSeuPdTRCofJYw417yC2q8D0QzN3MC5-zyfPSk3j8V8nLfN4QA/viewform) 
+* [IR IG Feedback Form and New Member Info](https://docs.google.com/forms/d/e/1FAIpQLSeuPdTRCofJYw417yC2q8D0QzN3MC5-zyfPSk3j8V8nLfN4QA/viewform)
+* [All About Drupal Taxonomies (Rosie Le Faive)](https://docs.google.com/presentation/d/1mHGAsgfgSJ9JlqP3AlRcbio5V6BJRSXJSNWeqaPOubI/edit#slide=id.p)
