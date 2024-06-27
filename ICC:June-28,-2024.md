@@ -14,7 +14,7 @@
 * IslandoraCon 2025 next steps
      * High level outline of how to get from now to a planning committee charged and supported
      * Board wants to know what support is needed from them
-     * ICC should think about/discuss today what it’s role should be to get us there and what role we want to play once the planning committee is up and running
+     * ICC should think about/discuss today what its role should be to get us there and what role we want to play once the planning committee is up and running
      * Comms: How/when will we announce to the community?
 * Planning for Open Meetings 2024 September - November
 * ICC housekeeping: new chair/co-chairs, meetings, documentation, etc
