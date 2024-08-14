@@ -21,3 +21,4 @@ Notes from prior to 2022 are hosted in the [Documentation Wiki](https://github.c
 * [Tech Call Meetings 2021](https://github.com/Islandora/documentation/wiki/Tech-Call-2021)
 * [[Tech Call Meetings 2022]]
 * [[Tech Call Meetings 2023]]
+* [[Tech Call Meetings 2024]]
