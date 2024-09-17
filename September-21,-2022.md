@@ -103,6 +103,9 @@ https://github.com/Islandora/controlled_access_terms/issues/86
 * Adam: It also doesn't work with the controlled access terms things that are subclasses of any reference stuff. Only works with the entity references themselves directly. 
 * Seth: If you got to edit the thing that references it, it doesn't display in the list of tags. It's hiding until you edit the thing and then save it again, then it gets rid of it.
 
+https://github.com/Islandora/advanced_search/issues/58
+* Access token for Mirroring between Github and Gitlab is expired.
+
 ### Pull Request Roundup
 
 https://github.com/Islandora-Devops/isle-dc/pull/287
@@ -155,3 +158,9 @@ https://github.com/Islandora/islandora/pull/890
 
 https://github.com/Islandora/islandora_defaults/pull/60
 * removes references to field_access_terms which cause the module to fail to install
+
+https://github.com/Islandora/advanced_search/pull/54
+* Advanced Search: Wildcard search give no results, when search by keyword with AND, OR operators
+
+https://github.com/Islandora-Devops/isle-dc/pull/407
+* isle-dc: Fixes for the issue of Code Server which is not running
