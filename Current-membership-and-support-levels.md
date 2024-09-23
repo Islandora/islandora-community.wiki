@@ -19,14 +19,10 @@ The Islandora Foundation relies upon membership revenue in order to pay for staf
 
 ## Supporters
 
-* [California Institute of Technology](https://www.caltech.edu/)
 * [Chinese University of Hong Kong](https://www.cuhk.edu.hk/english/index.html)
-* [ICG](https://islandora-collaboration-group.github.io/icg_information/)
 * [Lib4RI](https://www.lib4ri.ch/)
 * [Masaryk University](https://www.muni.cz/en)
 * [PALS (Program for Automated Library Systems)](https://www.mnpals.org/)
-* [Tulane University](https://tulane.edu/)
-* [University of North Carolina at Charlotte(UNC)](https://www.charlotte.edu/)
 * [University of Nevada, Las Vegas (UNLV)](https://www.unlv.edu/)
 * [Vassar](https://www.vassar.edu/)
 
