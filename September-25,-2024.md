@@ -6,16 +6,16 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 * Passcode: 919241
 * Join us on the Slack Islandora Channel https://islandora.slack.com/archives/CM5PPAV28
 
-## Chair Roster
-
-These are the core members of TAG and will take on chair of the meeting if there are no volunteers, and will support volunteers who are chairing for the first time: 
-
-* Don 🪑
-* Seth
-* Annie
 
 ## Attendees
-* 
+
+- Annie Oelschlager 🪑 
+- Seth Shaw 🗒️ 
+- Yamil Suarez
+- Alexander O'Neill
+- Josh d'Entremont
+- Jordan Dukart
+- Adam Vessey
 
 ## Agenda
 
@@ -32,3 +32,12 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+
+- https://github.com/Islandora/controlled_access_terms/pull/134: Some concerns about using translated markup in comparisons. Also coding errors. Seth directed to the meta issue https://github.com/Islandora/documentation/issues/1748
+- https://github.com/Islandora/documentation/pull/2350 live merge by Adam
+- https://github.com/Islandora/advanced_search/pull/59 Annie will take care of it
+- https://github.com/Islandora/documentation/issues/2325 Seth commented asking for more information
+- https://github.com/Islandora/advanced_search/issues/58 Seth wasn't able to get it working. He posted to that fact and tagged the committers for assistance.
+- https://github.com/Islandora-Devops/islandora-starter-site/pull/163 Annie will test. Seth will be back-up.
+- Slack hasn't been sending meeting invitations. Looks like the app is out of date. Spent some trying to figure out what to do. Need a Slack admin (Kirsta or Nigel) to help fix this.
+- Some conversation on take-aways from the Foundation meeting yesterday.
