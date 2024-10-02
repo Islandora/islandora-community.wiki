@@ -15,7 +15,15 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Annie
 
 ## Attendees
-* 
+* Seth Shaw (chair)
+* Alexander O'Neill (Note taker)
+* Josh d'Entremont
+* Adam Vessey
+* Annie Oelschlager
+* Brian Gregg
+* Don Richards
+* Stephen Szanati
+
 
 ## Agenda
 
@@ -32,3 +40,82 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+
+### Islandora PRs
+https://github.com/Islandora/islandora/pull/1058heading level 1 2 items Add Context Conditions for term_is_published and media_is_published. #1058
+Add Context Conditions for term_is_published and media_is_published. #105 
+Alexander to review\
+
+
+
+https://github.com/Islandora/islandora/pull/1038
+
+Header Link Settings
+
+Adam suggests there should be an update hook to add the settings.
+
+https://github.com/Islandora/islandora/issues/1056
+
+Add support for Croissant #1056
+
+No discussion
+
+
+https://github.com/Islandora/controlled_access_terms/issues/135
+
+Push to drupal.org not working #135
+
+Annie said Joe fixed it for other accounts using a person access token.
+
+Annie suggests the tokens should be on the project bot account, Seth agrees but working is better than not and is not having luck getting it to work .
+
+Seth added other committers who were not listed on the project.
+
+https://github.com/Islandora/islandora/issues/1055
+
+
+[BUG] IslandoraUtils.php#getReferencingMedia very slow in certain circumstances #1055
+
+Adam notes that there are known issues with Groups when dealing with large numbers of nodes.
+
+
+
+Seth notes that very authorization module makes very large SQL queries.
+
+
+
+Adam suggests that the latest version of groups is more efficient, DGI has a current site that has millions of nodes with groups and it works for them.
+
+
+
+### DevOps PR Roundup
+
+https://github.com/Islandora-Devops/isle-site-template/pull/68
+
+Add traefik readTimeout #68
+
+Seth to re-run tests.
+
+
+
+
+https://github.com/Islandora-Devops/islandora-starter-site/pull/163
+
+Solr hOCR search #163
+
+Annie to test.
+
+
+  
+### Discussion of Syndication with sttructed data
+  
+Seth mentions that the RDF syndication does not support a data hierarchy within a JSON-LD object.
+
+### Alexander question about views and relationship filters
+
+Can you do the equivalent of the 'node has ancestor' context condition in views?
+
+Seth says this is quite difficult because of the nature of how Views is a query builder.
+
+He suggested one way that he's solved this in the past was to make a Solr-based view and added the ancestor field relationship as a Solr field. 
+ 
