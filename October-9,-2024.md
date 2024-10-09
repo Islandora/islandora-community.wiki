@@ -39,24 +39,25 @@ https://www.drupal.org/sa-contrib-2024-047
 
 1. PRs
 
-https://github.com/Islandora/islandora/pull/930 
+[Update MediaSourceService.php](https://github.com/Islandora/islandora/pull/930)
 
-https://github.com/Islandora/advanced_search/pull/54 
+[Wildcard search give no results, when search by keyword with AND, OR operators](https://github.com/Islandora/advanced_search/pull/54)
 (Seth to review)
 
 2. Issue Roundups
 
-https://github.com/Islandora/islandora/issues/1059
+[Improve handling of requests where Media lacks an associated File #1059](https://github.com/Islandora/islandora/issues/1059)
 It is possible to create a media without a file programmatically. The proposed approach sounds good.  
 
-https://github.com/Islandora/islandora/issues/1055
+[IslandoraUtils.php#getReferencingMedia very slow in certain circumstances #1055](https://github.com/Islandora/islandora/issues/1055)
 Difficult to determine the cause.  Need a simpler use case/query example to review this issue.  What is the mechanism that is being used here to trigger the derivative?  We may need to refactor the util function to be more specific.  
 
-https://github.com/Islandora/islandora/issues/1057
+["Term is published" and "Media is published" conditions]( https://github.com/Islandora/islandora/issues/1057)
 
 3. DevOps PRs
 
-https://github.com/Islandora-Devops/isle-dc/pull/407
+[Code Server fix]( https://github.com/Islandora-Devops/isle-dc/pull/407)
+
 Annie is reviewing this.
 
 
