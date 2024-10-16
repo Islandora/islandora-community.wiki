@@ -73,7 +73,10 @@ We are not sure what to suggest.
 
 ### Feel free to add more, or add something from Islandora Discussions
 
-We aslo spoek about this Drupal advisory
+We also spoke about this Drupal advisory
 https://www.drupal.org/sa-core-2024-002
 
+We went over this PR also, cornering permissions: Add set-codebase-owner function #320
+
+https://github.com/Islandora-Devops/isle-dc/pull/320
 
