@@ -10,12 +10,19 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 These are the core members of TAG and will take on chair of the meeting if there are no volunteers, and will support volunteers who are chairing for the first time: 
 
-* Don 🪑
-* Seth
+* Don 
+* Seth 🪑
 * Annie
 
 ## Attendees
-* 
+- Annie Oelschlager 🪑 
+- Seth Shaw 🗒️ 
+- Yamil Suarez
+- Alexander O'Neill
+- Josh d'Entremont
+- Brian Gregg
+- Adam Vessey
+- Ruiling Zhang 
 
 ## Agenda
 
@@ -32,3 +39,40 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+
+### PR Roundup for Islandora Org- Link sorted by recently updated
+
+* No recent pull requests this week
+
+### Issue Roundup - Link sorted by recently updated
+
+* https://github.com/Islandora/jsonld/issues/82
+Could not reproduce the issue, asked for more details
+
+### Review of mailing list
+No emails needing response were found.
+
+
+### PR Roundup for Islandora DevOps- Link sorted by recently updated
+
+* https://github.com/Islandora-Devops/isle-dc/pull/408
+Alexander will review.
+
+
+### Issue Roundup for Islandora DevOps- Link sorted by recently updated
+
+* https://github.com/Islandora-Devops/isle-dc/issues/409
+We are not sure what to suggest.
+
+### PR Roundup for Islandora Labs - Link sorted by recently updated
+* No recent pull requests this week
+
+### Issue Roundup for Islandora Labs - Link sorted by recently updated
+* No recent issues this week
+
+### Feel free to add more, or add something from Islandora Discussions
+
+We aslo spoek about this Drupal advisory
+https://www.drupal.org/sa-core-2024-002
+
+
