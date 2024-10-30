@@ -15,7 +15,17 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Annie
 
 ## Attendees
-* 
+
+
+* Seth Shaw (Chair)
+* Alexander O'Neill (Notetaker)
+* Adam Vessey
+* Annie Oelschlager
+* Brian Gregg
+* Carey Gordon
+* Jordan Dukart
+* Josh D'Entremont
+
 
 ## Agenda
 
@@ -32,3 +42,71 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+
+## Islandora PRs
+PRs from Joe for Drupal 11 support.
+
+
+
+JSON-LD, Advanced Search and Mirador
+
+
+
+https://github.com/Islandora/islandora_mirador/pull/52
+
+
+
+All changes are straightforward. Seth to merge.
+https://github.com/Islandora/advanced_search/pull/61
+
+No tests, Seth suggests someone do a smoke test.
+
+
+
+https://github.com/Islandora/jsonld/pull/83
+
+### Islandora Issues
+
+https://github.com/Islandora/openseadragon/issues/66
+
+Feature request sounds like they are working on it themselves.
+
+
+
+https://github.com/Islandora/islandora/issues/1054
+
+
+
+https://github.com/Islandora/documentation/issues/2352
+
+[DOCS] Link to existing CLA signatories is not accessible to public #2352
+
+Documentation group issue.. Seth does not have access.
+
+
+
+Annie to tag the documentation group.
+
+
+
+## Mailing list
+
+### Islandora-Devops PRs
+
+
+
+https://github.com/Islandora-Devops/isle-dc/pull/410
+
+Set DRUSH_OPTIONS_URI in Drupal container #410
+
+Alexander to test 
+
+
+
+https://github.com/Islandora-Devops/isle-dc/pull/408
+
+heading level 1 2 items 
+
+
+Alexander got a syntax error when trying to test. Left coment.
+
