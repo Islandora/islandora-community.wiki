@@ -22,3 +22,4 @@
 * [October Open Meeting Shared Notes](https://docs.google.com/document/d/11OyvUcrIgYvF50jyH_jF4C4ZnDy9clq6yesswswOG10/edit?tab=t.0) 
 * [October Open Meeting Slides](https://docs.google.com/presentation/d/1liTCvqdSmxjsC9_bxRKqsxMonjmvnaWAerak15cH77M/edit#slide=id.p)
 * [Recording of Bots presentation and discussion](https://www.youtube.com/watch?v=KCIALPHUyU8)
+* [Bots presentation slides](https://docs.google.com/presentation/d/178dX4EO5W7elxaQxF5yUI7OV6-M6GwZ5WVNZAYuLcxU/edit?usp=sharing)
