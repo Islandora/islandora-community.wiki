@@ -30,5 +30,23 @@ Note that links are to the document repository only. New issues in other reposit
 1. [Issue Roundup for Islandora Labs - Link sorted by recently updated](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora-Labs+sort%3Aupdated-desc)
 1. Feel free to add more, or add something from [Islandora Discussions](https://github.com/Islandora/documentation/discussions)
 
-
 ## Minutes
+* PRs
+  - [Add Drupal 11 support #61 for Advanced Search](https://github.com/Islandora/advanced_search/pull/61)
+  - needs smoke testing
+  - This module needs tests!
+
+* PR Roundup for Islandora DevOps
+  - [Set DRUSH_OPTIONS_URI in Drupal container #410](https://github.com/Islandora-Devops/isle-dc/pull/410) - merged by Alex
+  - [Add dependencies to allow FITS to analyze JP2's #353](https://github.com/Islandora-Devops/isle-buildkit/pull/353) - related to supporting jp2 processing
+  - [Update patch_views.sh #408](https://github.com/Islandora-Devops/isle-dc/pull/408) - waiting for Don's response
+
+* Issue Roundup
+  - [setup.sh failing on Ubuntu 24.04 #46](https://github.com/Islandora-Devops/isle-site-template/issues/46) - Some are using codeservers.  Need to update setup.sh script to handle various linux versions.  
+
+* Other Matters
+  - Reverse proxy issues
+    - Putting ISLE containers behind reverse proxy is very difficult. Getting a lot of timeout of errors.  Can this be done?  Needs more documentation.  
+    - With respect to Cantaloupe, need to set [some REQUEST headers](https://cantaloupe-project.github.io/manual/3.1/deployment.html).  
+    - Additional discussions can be found here https://islandora.slack.com/archives/CM6F4C4VA/p1597952569003300
+
