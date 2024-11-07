@@ -3,7 +3,6 @@
 * Jeffery Antoniuk (University of Alberta)
 * Amy Blau (Whitman College)
 * Julia Corrin (Carnegie Mellon University)
-* Drew Heles (Lyrasis)
 * Don Richards (Johns Hopkins University)
 
 ## Help
