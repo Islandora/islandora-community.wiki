@@ -15,7 +15,14 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Annie
 
 ## Attendees
+
+* Annie Oelschlager (Chair)
+* Alexander O'Neill (Notetaker)
 * Brian Gregg
+* Adam Vessey
+* Josh D'Entremont
+* Joe Corral
+* Stephen Szanati* 
 
 ## Agenda
 
@@ -32,3 +39,61 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+
+### PR Roundup - Islandora
+
+https://github.com/Islandora/advanced_search/pull/61
+
+Add Drupal 11 support #61
+
+Josh tested and approved, Annie to merge.
+
+Bump symfony/http-foundation from 5.4.22 to 5.4.46 #67
+
+
+Tests failing on PHP 7.4, which we no longer need to support.
+
+Adam suggested updating the test matrix and then make sure this passes.
+
+
+
+### Issue roundup - Islandora 
+
+
+###
+
+### PR Roundup - Islandora-Devops
+
+https://github.com/Islandora-Devops/islandora-starter-site/pull/171
+
+updated composer.json and composer.lock #171
+
+Needs a smoke test. Annie to test.
+
+
+https://github.com/Islandora-Devops/isle-dc/pull/408
+
+ Update patch_views.sh #408
+ 
+ Alexander to re-test.
+ 
+ 
+ https://github.com/Islandora-Devops/isle-buildkit/pull/353
+ 
+ Add dependencies to allow FITS to analyze JP2's #353
+ 
+ 
+ 
+ ### PR Roundup - Islandora Labs
+ 
+ https://github.com/Islandora-Labs/views_nested_details/issues/6
+ 
+ Compatibility with Drupal 11 #6
+ 
+ ### Misc topics
+ 
+ Annie mentioned Joe brought up that the Context module has not gotten any updates in a long time and is not Drupal 11 compatible. 
+ 
+ ECA was discussed as a possible successor.
+ 
+ Decided we should amke a  Github issue to discuss Context deprecation / abandonment.
