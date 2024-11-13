@@ -15,7 +15,7 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Annie
 
 ## Attendees
-* 
+* Brian Gregg
 
 ## Agenda
 
