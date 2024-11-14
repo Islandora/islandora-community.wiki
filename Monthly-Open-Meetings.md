@@ -21,7 +21,7 @@ Please contact the [current chair of the ICC](https://github.com/Islandora/islan
 * August 27: **[[August Open Meeting]]**
 * September 24: **[[September Open Meeting]]**
 * October 29: **[[October Open Meeting]]**
-* November 26: **[[November Open Meeting]]**
+* November 19: **[[November Open Meeting]]**
 
 
 * [Past Islandora Open Meetings](https://github.com/Islandora/islandora-community/wiki/Past-Islandora-Open-Meetings)
