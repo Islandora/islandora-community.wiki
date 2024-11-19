@@ -19,5 +19,5 @@
 
 ## Resources and Recordings
 
-* Add link to shared notes doc 
-* Add slides and recording links here
+* [November 2024 Shared Notes](https://docs.google.com/document/d/1t6nmZuKJjWLVYR4A3hoH6H5U57l6_pvflNLoNe_6vg0/edit?tab=t.0#heading=h.a2oqw8pblcw0) 
+* [November 2024 Slides](https://docs.google.com/presentation/d/11Diqpr8gGkhs_xZ8h5cSCTWzatoeQrCa5sSotAgRMjk/edit#slide=id.p)
