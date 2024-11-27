@@ -52,7 +52,7 @@ This meeting is held virtually via Zoom **every Wednesday** at [**1:00pm Eastern
 * [[November 6, 2024]]
 * [[November 13, 2024]]
 * [[November 20, 2024]]
-* [[November 27, 2024]]
+* ~~[[November 27, 2024]]~~ (cancelled due to US Thanksgiving)
 * [[December 4, 2024]]
 * [[December 11, 2024]]
 * [[December 18, 2024]]
