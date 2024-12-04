@@ -15,7 +15,15 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Annie
 
 ## Attendees
-* 
+* Seth Shaw (Chair)
+* Alexander O'Neill (Notetaker)
+* Adam Vessey
+* Brian Gregg
+* Don Richards
+* Jordan Dukart
+* Josh D'Entremont
+
+
 
 ## Agenda
 
@@ -32,3 +40,46 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+
+### Islandora Devops PRs
+
+####items Update patch_views.sh #408
+
+https://github.com/Islandora-Devops/isle-dc/pull/408
+
+Getting a different error now. Sending back to Don for feedback.
+
+#### Make dependabot PRs a single PR #175
+
+https://github.com/Islandora-Devops/islandora-starter-site/pull/175
+
+Adam to merge.
+
+#### Ansible script fails #283
+
+https://github.com/Islandora-Devops/islandora-playbook/issues/283
+
+Adam:This might have to do with an outdated Geelingguy role.
+
+The playbook is pointing at an older version of the Java role that does not support Ubuntu 24.04
+
+
+
+### Other 
+
+Don mentioned a job listing for Repository Manager 
+
+https://jobs.jhu.edu/job/Baltimore-Digital-Repositories-Manager-MD-21209/1231356900/
+
+#### Bots discussion
+
+Seth noticed an increase in bot activity originating from China.
+
+Don mentioned he just implemented Fail2Ban on his servers.
+
+Josh is gettina  lot of traffic from Bing and Google following facet links. There's an open issue in the Facets module to fix this with little activity.
+
+
+
+Don mentioned tehre's a new equivalent for robots.txt for AI bots.
+
