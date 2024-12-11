@@ -46,13 +46,13 @@ Brian G. - Notes.
 		- Donald M. working through this.
 
 #### DevOps Pull requests - 
-  - Assign fits_technical_metadata media type for tagged media	
-    - Merging this (Seth/Annie)
-  - Dependabot Issues.
-    - better_exposed_filters - https://github.com/Islandora-Devops/islandora-starter-site/pull/177
-	- Testing.
-    - composer-scaffold update - https://github.com/Islandora-Devops/islandora-starter-site/pull/182
-	- Do not merge.
+* Assign fits_technical_metadata media type for tagged media	
+     * Merging this (Seth/Annie)
+* Dependabot Issues.
+     * better_exposed_filters - https://github.com/Islandora-Devops/islandora-starter-site/pull/177
+          * Testing.
+     * composer-scaffold update - https://github.com/Islandora-Devops/islandora-starter-site/pull/182
+          * Do not merge.
 		
 #### DevOps Issues - 
     - Ansible Script fails - https://github.com/Islandora-Devops/islandora-playbook/issues/283
