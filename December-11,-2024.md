@@ -32,18 +32,18 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
-Annie O. - Charing the meeting.
-Brian G. - Notes.
+#### Annie O. - Charing the meeting.
+#### Brian G. - Notes.
 
 #### PR Roundup for Islandora 
-	- Nothing new.
+* Nothing new.
 
 #### Issue Roundup
-	- Nothing new.
+* Nothing new.
 
 #### Mailing List 
-	- islandora_iiif_hocr 
-		- Donald M. working through this.
+* islandora_iiif_hocr 
+     * Donald M. working through this.
 
 #### DevOps Pull requests - 
 * Assign fits_technical_metadata media type for tagged media	
