@@ -55,17 +55,17 @@ Brian G. - Notes.
           * Do not merge.
 		
 #### DevOps Issues - 
-    - Ansible Script fails - https://github.com/Islandora-Devops/islandora-playbook/issues/283
-	- Nothing should be referencing Ubuntu-24.yml if no Ubuntu-24 is not installed.
-	- Responded asking if it is working, can we close the ticket (Seth)
-    - Make Starter Error on WSL2 with Docker Desktop - https://github.com/Islandora-Devops/isle-dc/issues/412
-	- Discussion on permissions with Docker able to access the file system.
-	- Seth is attempting to replicate.
+* Ansible Script fails - https://github.com/Islandora-Devops/islandora-playbook/issues/283
+     * Nothing should be referencing Ubuntu-24.yml if no Ubuntu-24 is not installed.
+          * Responded asking if it is working, can we close the ticket (Seth)
+     * Make Starter Error on WSL2 with Docker Desktop - https://github.com/Islandora-Devops/isle-dc/issues/412
+	  * Discussion on permissions with Docker able to access the file system.
+	  * Seth is attempting to replicate.
 
 #### PR Islandora Labs 
-    - Declare compatibility with Drupal 11 - https://github.com/Islandora-Labs/views_nested_details/pull/7
-	- GitLabs issue with Merging - Need write access to Islandora Labs for committers.
-	- Propose Merging
+* Declare compatibility with Drupal 11 - https://github.com/Islandora-Labs/views_nested_details/pull/7
+     * GitLabs issue with Merging - Need write access to Islandora Labs for committers.
+          * Propose Merging
 
 ### Other
 #### Alex O'Neill - Auto complete plugin for Linked Data & Taxonomies
