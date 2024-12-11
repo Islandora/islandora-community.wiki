@@ -59,7 +59,7 @@ Brian G. - Notes.
      * Nothing should be referencing Ubuntu-24.yml if no Ubuntu-24 is not installed.
           * Responded asking if it is working, can we close the ticket (Seth)
      * Make Starter Error on WSL2 with Docker Desktop - https://github.com/Islandora-Devops/isle-dc/issues/412
-	  * Discussion on permissions with Docker able to access the file system.
+          * Discussion on permissions with Docker able to access the file system.
 	  * Seth is attempting to replicate.
 
 #### PR Islandora Labs 
