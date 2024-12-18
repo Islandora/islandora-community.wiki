@@ -32,3 +32,12 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+
+- https://github.com/Islandora/islandora-community/pull/1 Live merged
+- https://github.com/Islandora/documentation/issues/2352 Link works now. Closing the issue.
+- https://github.com/Islandora/documentation/issues/2354 Acknowledging this would be nice to have. Lots of conversation about healthchecking islandora services, especially cantaloupe.
+- https://groups.google.com/g/islandora/c/1x92L-jSFdI - Fedora AI announcement reminded Don of this project: https://www.drupal.org/project/aitxt
+- https://github.com/Islandora-Devops/islandora-starter-site/pull/182 - We're not D11 ready yet.
+- https://github.com/Islandora-Devops/isle-dc/issues/412 Don left a comment and Seth will try it out.
+- https://github.com/Islandora-Labs/views_nested_details/pull/7 Alex now has permissions and will grant to others so we can merge it.
+- Alex mentioned we should make an issue in starter site to incorporate the Contexts D11 patch so we can move forward with islandora D11 support.
