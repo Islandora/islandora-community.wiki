@@ -21,6 +21,7 @@ These are the core members of TAG and will take on chair of the meeting if there
 
 Note that links are to the document repository only. New issues in other repositories or organizations will not appear in this list, and should be added by interested parties directly to the agenda.
 
+1. [@adam-vessey](https://github.com/adam-vessey): To discuss: Islandora's drupal.org presence: issue queue, workflows? Being able to credit contributions on d.o?
 1. [PR Roundup for Islandora Org- Link sorted by recently updated](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr+draft%3Afalse+sort%3Aupdated-desc+)
 1. [Issue Roundup - Link sorted by recently updated](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+sort%3Aupdated-desc)
 1. Review of [mailing list](https://groups.google.com/g/islandora) 
