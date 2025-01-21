@@ -1,3 +1,17 @@
+## 2024
+
+* January 30: **[[January Open Meeting]]**
+* February 27: **[[February Open Meeting]]**
+* March 26: **[[March Open Meeting]]**
+* April 30: **[[April Open Meeting]]**
+* May 28: **[[May Open Meeting]]** - Islandora Workbench Training
+* June 25: **[[June Open Meeting]]**
+* July 30: **[[July Open Meeting]]**
+* August 27: **[[August Open Meeting]]**
+* September 24: **[[September Open Meeting]]**
+* October 29: **[[October Open Meeting]]**
+* November 19: **[[November Open Meeting]]**
+
 ## 2023
 
 * **[[January 31]]**
