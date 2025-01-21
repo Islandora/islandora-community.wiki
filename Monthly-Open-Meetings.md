@@ -8,20 +8,20 @@ Please contact the [current chair of the ICC](https://github.com/Islandora/islan
 
 **Do you have suggestions for future Open Meeting topics?** You can also submit ideas and questions to the Islandora Open Meeting Suggestion Form [here](https://forms.gle/Q7524DTzn9241R2BA)!
 
-## Monthly Open Meetings 2024
+## Monthly Open Meetings 2025
 * [Monthly Open Meeting template](https://github.com/Islandora/islandora-community/wiki/Monthly-Open-Meeting-Template)
 
-* January 30: **[[January Open Meeting]]**
-* February 27: **[[February Open Meeting]]**
-* March 26: **[[March Open Meeting]]**
-* April 30: **[[April Open Meeting]]**
-* May 28: **[[May Open Meeting]]** - Islandora Workbench Training
-* June 25: **[[June Open Meeting]]**
-* July 30: **[[July Open Meeting]]**
-* August 27: **[[August Open Meeting]]**
-* September 24: **[[September Open Meeting]]**
-* October 29: **[[October Open Meeting]]**
-* November 19: **[[November Open Meeting]]**
+* January 28:
+* February:
+* March:
+* April:
+* May:
+* June:
+* July:
+* August:
+* September:
+* October:
+* November:
 
 
 * [Past Islandora Open Meetings](https://github.com/Islandora/islandora-community/wiki/Past-Islandora-Open-Meetings)
