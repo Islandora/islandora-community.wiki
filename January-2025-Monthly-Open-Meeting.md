@@ -1,4 +1,4 @@
-## Agenda
+## Agenda (Tuesday January 28, 2025 starting at 1:00pm Eastern)
 
 | Time (Eastern) | Topic                                            | Speaker(s)     |
 |----------------|--------------------------------------------------|----------------|
