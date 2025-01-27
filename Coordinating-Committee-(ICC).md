@@ -1,3 +1,6 @@
+
+**As of December 2024, the Coordinating Committee has been merged with the Leadership Group, in accordance with the recommendations of the 2024 Strategic Plan. Please see the [Leadership Group page](https://github.com/Islandora/islandora-community/wiki/Leadership-Group-%28LG%29) for any ICC-related questions or support.**
+
 The Islandora Coordinating Committee:
 
 * Helps interest groups
