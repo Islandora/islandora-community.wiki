@@ -36,7 +36,7 @@
 
 📣 Upcoming: 
 
-  * No upcoming events
+  * [IslandoraCon 2025](https://github.com/Islandora/islandora-community/wiki/IslandoraCon-2025)
 
 📣 [[Past Camps and Conferences]]
 
