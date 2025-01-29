@@ -32,3 +32,18 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+
+Call for proposals for IslandoraCon 2025 (deadline Feb 28th)
+
+PR Roundup for Islandora Org- Link sorted by recently updated
+* "Fix Audio Captions" - https://github.com/Islandora/islandora/pull/1069 - Rewrote the VTT decoder to show within modern browsers. Some suggested changing on the PR. 
+- "Improve query speed for IslandoraUtils::getTermForUri() #1067" - https://github.com/Islandora/islandora/pull/1067 - The fix is semantically correct but it's not clean. Possibly useful to make this optional but no one is volunteering to under take the task. Possible add conditional UI checkbox.
+	- Add a Islandora core settings with a boolean with a note on why the user might want this option.
+	- Possibly rewritten in the future as a plugin but not for now.
+	- Defaults to the new method but the user can elect to use the old way via the UI.
+
+PR Roundup for Islandora DevOps- Link sorted by recently updated
+* "Update all non-major dependencies #372" - https://github.com/Islandora-Devops/isle-buildkit/pull/372 - Test are failing. Not obvious why Solr is failing to load in the tests.
+Issue Roundup for Islandora DevOps- Link sorted by recently updated
+* "Wrong path set for Cantaloupe logs" - https://github.com/Islandora-Devops/islandora-playbook/issues/284 - Playbook issue. 
+	* PR possibly related: https://github.com/Islandora-Devops/islandora-playbook/pull/285
