@@ -9,14 +9,30 @@ Find the **Leadership Group Terms of Reference** [here](https://github.com/Islan
 
 ## Current Members 
 
-| Name   | Preferred Email |Github ID|Institution|
-| ----------- | ----------- |----------- |----------- |
-|Noah Smith|noah@born-digital.com|noahwsmith|Born-Digital|
-|Luke Taylor|luke@discoverygarden.ca|lutaylor|discoverygarden inc.|
-|Donald Moses|dmoses@upei.ca|dmoses|University of Prince Edward Island|
-|Kirsta Stapelfeldt (Chair)|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough|
-|Bridget Whittle|||McMaster University|
-|Amy Blau ([ICC representative](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-%28ICC%29)) |blauar@whitman.edu|amyrb|Islandora Collaboration Group (Whitman)|
+| Name   |Institution|
+| ----------- | ----------- |
+|Nicole Scalessa (co-chair)|Vassar College|
+|Sarah Goldstein (co-chair)|Born-Digital|
+|Natalie Bauer|University of Iowa|
+|Amy Blau|Whitman College|
+|Rebel Cummings-Sauls|FVLC|
+|Chris Day|Discovery Garden|
+|Carolyn Friedrich|University of Pittsburgh|
+|Emily Higgs Kopin|TriCollege Consortium
+|Manish Kumar|UNLV|
+|Gerry Lawless|Discovery Garden|
+|Donald Moses|University of Prince Edward Island|
+|Annie Oelschlager|Northern Illinois University|
+|Mark Pellegrino|McMaster University|
+|Don Richards|Johns Hopkins University|
+|Nick Ruest|York University|
+|Noah Smith|Born-Digital|
+|Yamil Suarez|Berklee College|
+|Brandon Weigel|BCELN|
+
+
+
+
 
 🔈 Contact via email using [islandora-foundation-leadership-group@googlegroups.com](mailto:islandora-foundation-leadership-group@googlegroups.com)!
 
