@@ -7,6 +7,8 @@ The Islandora Leadership Group
 
 Find the **Leadership Group Terms of Reference** [here](https://github.com/Islandora/islandora-community/wiki/Leadership-Group-Terms-of-Reference).
 
+🔈 Contact via email using [islandora-foundation-leadership-group@googlegroups.com](mailto:islandora-foundation-leadership-group@googlegroups.com)!
+
 ## Current Members 
 
 | Name   |Institution|
@@ -30,19 +32,11 @@ Find the **Leadership Group Terms of Reference** [here](https://github.com/Islan
 |Yamil Suarez|Berklee College|
 |Brandon Weigel|BCELN|
 
-
-
-
-
-🔈 Contact via email using [islandora-foundation-leadership-group@googlegroups.com](mailto:islandora-foundation-leadership-group@googlegroups.com)!
+## Meeting Notes
+* Notes from 2025 meetings can be found [here](https://github.com/Islandora/islandora-community/wiki/Leadership-Group-Meeting-Notes-and-Summaries)
 
 **If you are a member of the Leadership Group**, make sure you are a part of the #leadership-group channel on [slack](https://join.slack.com/t/islandora/shared_invite/zt-1ac9k1xs5-Hbeit2twqexyJCxZQg9ZBQ).
 
 ## Resources 
 📁 [**Leadership Google Drive Folder**](https://drive.google.com/drive/folders/1sIahqxndpwknINqZoHgoH8eVCA4ppG_L?usp=sharing)(Access Restricted)
 
-## Meeting Notes
-
-
-
-* [Leadership Group L10 document](https://docs.google.com/spreadsheets/d/1jRPCl7vVBhR_1LrngnxzqWLEs-alZiMhfmkiuIXRHi0/edit?usp=sharing)(Access Restricted)
