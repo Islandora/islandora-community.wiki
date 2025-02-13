@@ -1,0 +1,9 @@
+## 2025
+
+For more information about the Leadership Group, please see [this page](https://github.com/Islandora/islandora-community/wiki/Leadership-Group-%28LG%29)
+
+January 30, 2025
+
+February 24, 2025
+
+
