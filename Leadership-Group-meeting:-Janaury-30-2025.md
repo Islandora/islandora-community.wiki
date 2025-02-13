@@ -9,7 +9,7 @@
 * Updates from the Committees and Interest Groups:
   * LAC/GLAM regular meeting Thursday 2/6 on ILS integrations 
   * IR continues to be just a few members and have not met recently
-  * TAG meeting Feb. 13. Last meeting involved discussions about Drupal 11 readiness
+  * next TAG meeting is Feb. 12. Last meeting involved discussions about Drupal 11 readiness
   * MIG: discussion about DC and Islandora
   * DIG: Kestrel Ward spoke about FLVC’s documentation: https://flvc.libguides.com/FL-Islandora/fig20
 * IslandoraCon 2025 updates
