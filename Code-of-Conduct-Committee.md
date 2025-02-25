@@ -2,7 +2,8 @@
 
 * Jeffery Antoniuk (University of Alberta)
 * Amy Blau (Whitman College)
-* Julia Corrin (Carnegie Mellon University)
+* Morgan Daigneault (Born-Digital)
+* Cory Lampert (University of Nevada, Las Vegas)
 * Don Richards (Johns Hopkins University)
 
 ## Help
