@@ -2,7 +2,7 @@
 
 For more information about the Leadership Group, please see [this page](https://github.com/Islandora/islandora-community/wiki/Leadership-Group-%28LG%29)
 
-[Janaury 30, 2025](https://github.com/Islandora/islandora-community/wiki/Leadership-Group-meeting:-Janaury-30-2025)
+[January 30, 2025](https://github.com/Islandora/islandora-community/wiki/Leadership-Group-meeting:-Janaury-30-2025)
 
 [February 24, 2025](https://github.com/Islandora/islandora-community/wiki/Leadership-Group-meeting:-February-24-2025)
 
