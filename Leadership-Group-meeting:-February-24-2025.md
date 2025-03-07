@@ -8,7 +8,7 @@
 This will also support one of the next areas of work which is breaking out the Strategic Plan into a timeline with specific priority activities
 * IG and Committee updates:
   * LAC GLAM
-    * Meeting Notes from Feb. 9 (slandora integrations with library catalogs): https://docs.google.com/document/d/1OR1NzXqKfXyOLOEzcbttfismvlCYaLvBf47-SNPGsZI/edit?usp=sharing 
+    * Meeting Notes from Feb. 9 (Islandora integrations with library catalogs): https://docs.google.com/document/d/1OR1NzXqKfXyOLOEzcbttfismvlCYaLvBf47-SNPGsZI/edit?usp=sharing 
   * IR
     * Nothing to report
   * DIG
