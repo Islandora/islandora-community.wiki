@@ -12,5 +12,4 @@ Please remember to [register](https://us02web.zoom.us/meeting/register/3R4yLyVOS
 
 ## Resources and Recordings
 
-* Add link to shared notes doc 
-* Add slides and recording links here
+* [January 2025 Open Meeting Slides](https://docs.google.com/presentation/d/1QtMJAy7EHT624UkmgaptL4wW6UfhNiR7ZwqXqLAijqs/edit#slide=id.p)
