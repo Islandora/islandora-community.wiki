@@ -17,5 +17,5 @@ Join us on the [Islandora Slack workspace](https://islandora.slack.com/archives/
 
 ## Resources and Recordings
 
-* Add link to shared notes doc 
-* Add slides and recording links here
+* [Open Meeting Shared Notes](https://docs.google.com/document/d/1qiWhzTYyXky9wyiUb0i_k55ShiQlCbGpbFP3Qv8_ebE/edit?tab=t.0#heading=h.d37muh4u94hc) 
+* [Slides: March 2025 Open Meeting](https://docs.google.com/presentation/d/1Lk4U2y70kKv9sahhdW1Szpx3fh91dPYXXtkhr0y3xj8/edit#slide=id.p)
