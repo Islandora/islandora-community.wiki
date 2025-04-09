@@ -6,4 +6,6 @@ For more information about the Leadership Group, please see [this page](https://
 
 [February 24, 2025](https://github.com/Islandora/islandora-community/wiki/Leadership-Group-meeting:-February-24-2025)
 
+[March 31, 2025](https://github.com/Islandora/islandora-community/wiki/Leadership-Group-Meeting:-March-31-2025)
+
 
