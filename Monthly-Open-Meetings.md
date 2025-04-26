@@ -1,6 +1,6 @@
 ## About Open Meetings
 
-**[Register for Islandora Monthly Open Meetings 2025](https://us02web.zoom.us/meeting/register/3R4yLyVOSU-mIL8NJzBktg#/registration)**
+**[Register for Islandora Monthly Open Meetings 2025](https://us02web.zoom.us/meeting/register/--nZWIRhQsm_esXbCMq0ag)**
 
 The Islandora Open Meetings are a forum for new users of Islandora to learn more about the community, its processes, and the Islandora software. The Open Meetings also provide a forum for the Foundation to provide updates and solicit feedback, and for Interest Groups to present their work. Open meetings are managed by the [Islandora Leadership Group](https://github.com/Islandora/islandora-community/wiki/Leadership-Group-%28LG%29). 
 
