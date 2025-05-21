@@ -9,7 +9,7 @@
 |----------------|--------------------------------------------------|----------------|
 | 1:00 - 1:05   | Welcome & updates                    |                |
 | 1:05 - 1:10    | IslandoraCon updates & announcements                |                |
-| 1:10 - 1:40    | Demo from Rosie Le Faive for University of Prince Edward Island
+| 1:10 - 1:40    | Demo from University of Prince Edward Island    | Rosie Le Faive           |
 | 1:40 - 2:00    | Q&A             |                |
 
 Join us on the [Islandora Slack workspace](https://islandora.slack.com/archives/CM5PPAV28)!
