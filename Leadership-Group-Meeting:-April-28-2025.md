@@ -14,7 +14,8 @@
   * Brought from Noah and Sarah to the Board; Aubrey working on this now
   * Pre-application (due April 30th)
   * Discussion and input included more detail on the budget and making the case for differentiation from other systems who would also be applying 
-Process: 10 finalists by early June based on pre-application will be invited to apply more fully; 2-3 will move on to due diligence; October notification of award
-For May LG meeting: discussion needed on potential new committees we need going forward (e.g.: a fundraising and membership committee has been raised as a possibility)
-Thinking about mechanisms to collect reflections pre-May meeting
-Reminder that this iteration of LG is coming to an end and we will transition around AGM in July
+  * Process: 10 finalists by early June based on pre-application will be invited to apply more fully; 2-3 will move on to due diligence; October notification of award
+* For May LG meeting: discussion needed on potential new committees we need going forward (e.g.: a fundraising and membership committee has been raised as a possibility)
+  * Thinking about mechanisms to collect reflections pre-May meeting
+  * Reminder that this iteration of LG is coming to an end and we will transition around AGM in July
+
