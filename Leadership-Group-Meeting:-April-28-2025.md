@@ -1,3 +1,5 @@
+## Agenda and Notes
+
 * Issue Backlog Mgmt proposal from TAG
   * TAG’s backlog issue management proposal: this was reviewed and approved
   * Some discussion was had about effective communication/documentation and making sure submitters are aware of how this affects workflows and notifications
