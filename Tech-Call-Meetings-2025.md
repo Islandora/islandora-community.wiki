@@ -32,7 +32,7 @@ This meeting is held virtually via Zoom **every Wednesday** at [**1:00pm Eastern
 * [[ June 25, 2025 ]]
 * [[ July 2, 2025 ]]
 * [[ July 9, 2025 ]]
-* [[ July 16, 2025 ]]
+* ~~July 16, 2025~~ *IslandoraCon*
 * [[ July 23, 2025 ]]
 * [[ July 30, 2025 ]]
 * [[ August 6, 2025 ]]
