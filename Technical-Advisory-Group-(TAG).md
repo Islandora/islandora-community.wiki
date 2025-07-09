@@ -12,7 +12,7 @@ Find the **Technical Advisory Group Terms of Reference** [here](https://github.c
 | Name   | Preferred Email |Github ID|Institution|
 | ----------- | ----------- |----------- |----------- |
 | Annie Oelschlager | aoelschlager@niu.edu |aOelschlager|Northern Illinois University|
-| Danny Lamb |  |alxp|Born Digital|
+| Danny Lamb | daniel@born-digitla.com  |dannylamb|Born Digital|
 | Don Richards| DonRichards@jhu.edu |DonRichards|Johns Hopkins University|
 | Seth Shaw| seth.e.shaw@gmail.com |seth-shaw-asu|Arizona State University|
 | Luke Taylor| luke@discoverygarden.ca |lutaylor|discoverygarden|
