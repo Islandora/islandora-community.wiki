@@ -12,11 +12,12 @@ Find the **Technical Advisory Group Terms of Reference** [here](https://github.c
 | Name   | Preferred Email |Github ID|Institution|
 | ----------- | ----------- |----------- |----------- |
 | Annie Oelschlager | aoelschlager@niu.edu |aOelschlager|Northern Illinois University|
-| Danny Lamb | daniel@born-digitla.com  |dannylamb|Born Digital|
+| Danny Lamb |  |alxp|Born Digital|
 | Don Richards| DonRichards@jhu.edu |DonRichards|Johns Hopkins University|
 | Seth Shaw| seth.e.shaw@gmail.com |seth-shaw-asu|Arizona State University|
 | Luke Taylor| luke@discoverygarden.ca |lutaylor|discoverygarden|
 |Amy Blau ([ICC representative](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-%28ICC%29))|blauar@whitman.edu|amyrb|Islandora Collaboration Group (Whitman)|
+| Brian Gregg| bdgregg@pitt.edu| bdgregg |University of Pittsburgh|
 
 
 🔈 Contact using the #tag channel on islandora [slack](https://join.slack.com/t/islandora/shared_invite/zt-1ac9k1xs5-Hbeit2twqexyJCxZQg9ZBQ)!
