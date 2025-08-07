@@ -1,3 +1,6 @@
+## Agenda and Notes
+
+
 * Welcome new members!
   * Akanksha Singh (Discovery Garden)
   * Joe Corall (Lehigh University)
