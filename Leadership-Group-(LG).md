@@ -16,21 +16,24 @@ Find the **Leadership Group Terms of Reference** [here](https://github.com/Islan
 |Nicole Scalessa (co-chair)|Vassar College|Board Member |
 |Sarah Goldstein (co-chair)|Born-Digital| Partner
 |Natalie Bauer|University of Iowa| Collaborator
-|Amy Blau|Whitman College|
-|Rebel Cummings-Sauls|FVLC|
-|Chris Day|Discovery Garden|
-|Carolyn Friedrich|University of Pittsburgh|
-|Emily Higgs Kopin|TriCollege Consortium
-|Manish Kumar|UNLV|
-|Gerry Lawless|Discovery Garden|
-|Donald Moses|University of Prince Edward Island|
-|Annie Oelschlager|Northern Illinois University|
-|Mark Pellegrino|McMaster University|
-|Don Richards|Johns Hopkins University|
-|Nick Ruest|York University|
-|Noah Smith|Born-Digital|
-|Yamil Suarez|Berklee College|
-|Brandon Weigel|BCELN|
+|Amy Blau|Whitman College| Code of Conduct Committee
+|Joe Corall|Lehigh University| Community Member
+|Rebel Cummings-Sauls|FVLC| Collaborator
+|Carolyn Friedrich|University of Pittsburgh| Community Member
+|Manish Kumar|UNLV| Supporter
+|Rosie LeFaivre| University of Prince Edward Island| Metadata Committee
+|Courtney Matthews|University of Prince Edward Island| Supporter
+|Annie Oelschlager|Northern Illinois University| TAG
+|Mark Pellegrino|McMaster University| Partner
+|Nick Ruest|York University| Partner
+|Akanksha Singh|Discovery Garden| Partner
+|Noah Smith|Born-Digital| Board Member
+|Yamil Suarez|Berklee College|Documentation Committee
+|Brandon Weigel|BCELN| Collaborator
+|TBD|Roadmap Committee
+|TBD|Events Committee
+|TBD|Membership & Fundraising
+|TBD|Adopter member
 
 ## Meeting Notes
 * Notes from 2025 meetings can be found [here](https://github.com/Islandora/islandora-community/wiki/Leadership-Group-Meeting-Notes-and-Summaries)
