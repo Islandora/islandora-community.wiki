@@ -11,11 +11,11 @@ Find the **Leadership Group Terms of Reference** [here](https://github.com/Islan
 
 ## Current Members 
 
-| Name   |Institution|
-| ----------- | ----------- |
-|Nicole Scalessa (co-chair)|Vassar College|
-|Sarah Goldstein (co-chair)|Born-Digital|
-|Natalie Bauer|University of Iowa|
+| Name   |Institution|Affiliation 
+| ----------- | ----------- | ----------- |
+|Nicole Scalessa (co-chair)|Vassar College|Board Member |
+|Sarah Goldstein (co-chair)|Born-Digital| Partner
+|Natalie Bauer|University of Iowa| Collaborator
 |Amy Blau|Whitman College|
 |Rebel Cummings-Sauls|FVLC|
 |Chris Day|Discovery Garden|
