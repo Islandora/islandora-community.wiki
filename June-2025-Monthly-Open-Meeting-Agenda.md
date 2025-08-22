@@ -17,4 +17,3 @@ Join us on the [Islandora Slack workspace](https://islandora.slack.com/archives/
 
 ## Resources and Recordings
 
-* [Open Meeting Shared Notes](https://docs.google.com/document/d/1AZEQrNvZofKC0s1t_Ge_PQvQsO7ZOHJU7e_mdmLpU0k/edit?usp=sharing) 
