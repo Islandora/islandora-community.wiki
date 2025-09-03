@@ -10,12 +10,17 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 These are the core members of TAG and will take on chair of the meeting if there are no volunteers, and will support volunteers who are chairing for the first time: 
 
-* Don 🪑
+## Attendees
+* Yamil 🪑
 * Seth
 * Annie
-
-## Attendees
-* 
+* Mitch MacKenzie
+* Brian Gregg
+* Aubrey Shanahan
+* Adam Vessey
+* Josh d'Entremont
+* Stephen Szanati
+* Joe Corall 📝
 
 ## Agenda
 
@@ -37,3 +42,40 @@ Slack support channel questions that could use responses:
 
 
 ## Minutes
+
+### https://islandora.slack.com/archives/C019U12D44Q/p1756148218580589
+
+Brian and his team was looking at guidance on how to accomplish this with Drupal migrate. No one in the call had experience with this particular workflow, but it was determined something custom would need implemented to meet this need.
+
+### https://github.com/Islandora/.github/pull/5
+
+Merged - Joe will apply it slowly
+
+### https://github.com/Islandora/controlled_access_terms/pull/150
+
+Waiting on PR to fix failing tests
+
+### https://github.com/Islandora/documentation/pull/2375
+
+Some discussion about a new nav element `Recipes` this went other. Will discuss at DIG
+
+### https://github.com/Islandora/islandora/pull/1088
+
+  Under review
+
+### https://github.com/Islandora/documentation/issues/2374
+
+Waiting for more information from the issue creator
+
+### https://github.com/Islandora-Labs/Islandora-Cookbook/pull/19
+
+Adding to DIG agenda
+
+### https://islandora.slack.com/archives/C019U12D44Q/p1755798825076569
+
+DIG will look at any documentation gaps. Seems like maybe it's answered.
+
+### https://islandora.slack.com/archives/CM5PPAV28/p1756904661231689
+
+Known issue with cantaloupe processing CMYK images with the turbojpeg processor: https://github.com/cantaloupe-project/cantaloupe/issues/725
+
