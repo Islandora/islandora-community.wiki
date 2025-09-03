@@ -31,9 +31,9 @@ Note that links are to the document repository only. New issues in other reposit
 1. Feel free to add more, or add something from [Islandora Discussions](https://github.com/Islandora/documentation/discussions)
 
 Slack support channel questions that could use responses:
-https://islandora.slack.com/archives/C019U12D44Q/p1756148218580589
-https://islandora.slack.com/archives/C019U12D44Q/p1755798825076569
-https://islandora.slack.com/archives/CM5PPAV28/p1756904661231689
+1. https://islandora.slack.com/archives/C019U12D44Q/p1756148218580589
+2. https://islandora.slack.com/archives/C019U12D44Q/p1755798825076569
+3. https://islandora.slack.com/archives/CM5PPAV28/p1756904661231689
 
 
 ## Minutes
