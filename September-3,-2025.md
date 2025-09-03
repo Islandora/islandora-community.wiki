@@ -30,5 +30,10 @@ Note that links are to the document repository only. New issues in other reposit
 1. [Issue Roundup for Islandora Labs - Link sorted by recently updated](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora-Labs+sort%3Aupdated-desc)
 1. Feel free to add more, or add something from [Islandora Discussions](https://github.com/Islandora/documentation/discussions)
 
+Slack support channel questions that could use responses:
+https://islandora.slack.com/archives/C019U12D44Q/p1756148218580589
+https://islandora.slack.com/archives/C019U12D44Q/p1755798825076569
+https://islandora.slack.com/archives/CM5PPAV28/p1756904661231689
+
 
 ## Minutes
