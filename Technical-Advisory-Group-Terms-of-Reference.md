@@ -66,7 +66,7 @@ Although meetings are open, the core membership of TAG will generally be made up
 
 #### Responsibility 2. Organizes community sprints
 
-* TAG Identifies and communicates with LG and ICC when a sprint should be arranged. 
+* TAG Identifies and communicates with the Leadership Group when a sprint should be arranged. 
 * No sprint will be organized by the Islandora Foundation without at least one core TAG member as part of the organizing team. 
 
 
@@ -79,7 +79,7 @@ Although meetings are open, the core membership of TAG will generally be made up
 
 #### Responsibility 4. Advises on future software directions
 
-* Communicates with the ICC and ILG about the Roadmap and advises on its development.
+* Communicates with the Leadership Group about the Roadmap and advises on its development.
 
 
 ## Notes on Communication
@@ -88,8 +88,8 @@ Although meetings are open, the core membership of TAG will generally be made up
 ### TAG Meetings
 
 * TAG meetings are open to anyone and visible in the [Islandora Community Calendar](https://www.islandora.ca/community#event-calendar). 
-* Meetings will be called by any core TAG member on an as-needed basis, to discuss any technical topic that’s on the community’s mind - be it that of any of the core TAG group, Leadership Group, ICC or attendees of the weekly technical meetings. 
-* The topics discussed by the TAG can also be seeded by the Leadership group, ICC, the Tech meeting, or otherwise by the Community. 
+* Meetings will be called by any core TAG member on an as-needed basis, to discuss any technical topic that’s on the community’s mind - be it that of any of the core TAG group, Leadership Group, or attendees of the weekly technical meetings. 
+* The topics discussed by the TAG can also be seeded by the Leadership group, the Tech meeting, or otherwise by the Community. 
 * Topics will be architectural or technical in nature.
 
 
@@ -105,7 +105,7 @@ A member of TAG will be designated to attend and join the Islandora Foundation L
 
 ### Liaising with Islandora Coordinating Committee
 
-A designate from the ICC will be invited to all TAG meetings and will join the #tag slack channel. 
+A designate from the Leadership Group will be invited to all TAG meetings and will join the #tag slack channel. 
 
 
 ## Resources 
