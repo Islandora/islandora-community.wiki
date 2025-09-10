@@ -107,7 +107,3 @@ A member of TAG will be designated to attend and join the Islandora Foundation L
 
 A designate from the Leadership Group will be invited to all TAG meetings and will join the #tag slack channel. 
 
-
-## Resources 
-
-* [Governance Document](https://docs.google.com/document/d/16N9zgNKPDeoLCj1xVxII48c8SeynV74OXhNVP-woQwk/edit#)
