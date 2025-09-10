@@ -18,6 +18,7 @@ Find the **Technical Advisory Group Terms of Reference** [here](https://github.c
 | Luke Taylor| luke@discoverygarden.ca |lutaylor|discoverygarden|
 |Amy Blau ([ICC representative](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-%28ICC%29))|blauar@whitman.edu|amyrb|Islandora Collaboration Group (Whitman)|
 | Brian Gregg| bdgregg@pitt.edu| bdgregg |University of Pittsburgh|
+| Cary Gordon | cgordon@chillco.com | highermath | Cherry Hill Company |
 
 
 🔈 Contact using the #tag channel on islandora [slack](https://join.slack.com/t/islandora/shared_invite/zt-1ac9k1xs5-Hbeit2twqexyJCxZQg9ZBQ)!
