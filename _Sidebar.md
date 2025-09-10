@@ -36,9 +36,8 @@
 
 📣 Upcoming: 
 
-  * [IslandoraCon 2025](https://github.com/Islandora/islandora-community/wiki/IslandoraCon-2025)
-
 📣 [[Past Camps and Conferences]]
 
+  * [IslandoraCon 2025](https://github.com/Islandora/islandora-community/wiki/IslandoraCon-2025)
 
 📅 see the [Islandora Community Calendar](https://www.islandora.ca/community#event-calendar) for events and meetings.
