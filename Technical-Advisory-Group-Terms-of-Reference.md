@@ -100,7 +100,7 @@ The TAG Slack Channel #tag is open to core members of the TAG group as well as I
 
 ### Representation on the Leadership Group
 
-A member of TAG will be designated to attend and join the Islandora Foundation Leadership Group (IFLG) and become part of the private Slack group for Leadership. This member will make every attempt to regularly join IFLG meetings. When unable to attend, TAG will provide updates and proposals to the Leadership Group via the slack channel or current IFLG Chair. 
+A member of TAG will be designated to attend and join the Islandora Foundation Leadership Group and become part of the private Slack group for Leadership. This member will make every attempt to regularly join Leadership Group meetings. When unable to attend, TAG will provide updates and proposals to the Leadership Group via the slack channel or current Leadership Group Chair. 
 
 
 ### Liaising with Islandora Coordinating Committee
