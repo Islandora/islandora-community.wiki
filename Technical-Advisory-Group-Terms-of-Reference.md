@@ -49,11 +49,6 @@ Although meetings are open, the core membership of TAG will generally be made up
     b) TAG meetings are open meetings that anybody can attend, and that are posted on the [Islandora community calendar](https://www.islandora.ca/community#event-calendar). 
 
 
-### Rotation of membership
-
-TAG members are set for a fixed 1 year term with the intention of staggering terms, so as not to have all members rotate off at one point in time. The group share the responsibilities of TAG amongst themselves, as broadly defined at [https://www.islandora.ca/community](https://www.islandora.ca/community) and outlined more specifically below. 
-
-
 ### TAG Roles and Responsibilities
 
 * The core group members are expected to attend all TAG meetings and most weekly tech calls.  
