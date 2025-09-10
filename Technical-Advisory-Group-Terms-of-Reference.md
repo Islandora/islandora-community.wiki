@@ -33,7 +33,7 @@ Communication Channels Checklist
 
 Often there are issues of technical architecture and roadmapping that cannot be fulsomely discussed within the confines of the weekly open tech call. In these cases, TAG mobilizes around these issues, bringing together information and expertise to provide informed recommendations for how to proceed in the form of proposals. 
 
-TAG is not a formal decision making body, but rather serves as a dedicated group of committers and other interested parties willing to dig deep into issues that involve roadmapping and overarching technical issues (like semantic versioning and Drupal end of life software considerations). TAG also forwards proposals to the wider committers group, the IFLG and ICC groups where necessary.
+TAG is not a formal decision making body, but rather serves as a dedicated group of committers and other interested parties willing to dig deep into issues that involve roadmapping and overarching technical issues (like semantic versioning and Drupal end of life software considerations). TAG also forwards proposals to the wider committers group and the Leadership Group group where necessary.
 
 
 ## Membership
