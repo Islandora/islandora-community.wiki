@@ -17,7 +17,7 @@ The Islandora Open Meetings are a forum for new users of Islandora to learn more
 * [June 24, 2025](https://github.com/Islandora/islandora-community/wiki/June-2025-Monthly-Open-Meeting-Agenda)
 * July: no meeting
 * [August 26, 2025](https://github.com/Islandora/islandora-community/wiki/August-2025-Monthly-Open-Meeting-Agenda)
-* September:
+* [September 23, 2025](https://github.com/Islandora/islandora-community/wiki/September-2025-Open-Meeting)
 * October:
 * November:
 
