@@ -16,9 +16,8 @@ The purpose of the Liberal Arts Colleges and GLAM Interest Group is to make digi
 # Meetings:
 
 The interest group will meet once a month virtually, **first Thursdays, 2-3PM EST** (eg. via Zoom). 
-> [Running Meeting Notes for 2023-2024](https://docs.google.com/document/d/1cR4TIM9fk4-oBsguYKNVu808Vuv05A18giKNTxpEXWU/edit?usp=sharing)
 
-* A call for agenda items will be posted to the Islandora Google Group one week prior to the meeting. 
+* The agenda will be posted to the Islandora Google Group and Slack one week prior to the meeting. 
 * A convener will appoint a note taker for the meeting and meeting notes will be made available online. 
 * A convener will submit occasional reports on interest group activities to the Islandora Coordinating Committee.
 
@@ -27,6 +26,9 @@ The interest group will meet once a month virtually, **first Thursdays, 2-3PM ES
 Join our Slack Channel: [https://islandora.slack.com/archives/C05L9HFF9JL](https://islandora.slack.com/archives/C05L9HFF9JL)
 
 # Publications:
+
+2024-2025 Annual Report: 
+[Google Doc](https://docs.google.com/document/d/1UiLUg6ERUa3WqaUoshCyr7nIgCLSY4_pTCKHvKTs8gA/edit?usp=sharing)
 
 2023-2024 Annual Report: 
 [2023-2024_IF_LAC-GLAM_AR.pdf](https://github.com/user-attachments/files/15565963/2023-2024_IF_LAC-GLAM_AR.pdf)
