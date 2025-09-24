@@ -102,3 +102,13 @@ Nothing to review.
 
 Nothing to review.
 
+-=-=-=-=-
+
+Stephen S. from FLVC asked about DGI Embargoes module behavior.Wonderd how others have setup embargoes.
+Joe C. and Seth S. use custom embargo code.
+
+Joe and Seth wondered if this was potentially related to caching.
+
+They happen to be using this tool also: https://learn.microsoft.com/en-us/azure/frontdoor/front-door-overview
+Azure Front Door is Microsoft's advanced cloud Content Delivery Network (CDN) designed to provide fast, reliable, and secure access to your applications' static and dynamic web content globally. 
+
