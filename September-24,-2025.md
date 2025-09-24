@@ -34,3 +34,71 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+
+1. [PR Roundup for Islandora Org- Link sorted by recently updated](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr+draft%3Afalse+sort%3Aupdated-desc+)
+
+
+-- https://github.com/Islandora/islandora_mirador/pull/56
+added config for minified js #56
+
+Needs review
+
+
+--  https://github.com/Islandora/islandora/pull/1080
+depend on functionality instead of ui modules #1080
+
+this will be closed for now. eed more reseach?
+
+
+
+1. [Issue Roundup - Link sorted by recently updated](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+sort%3Aupdated-desc)
+
+
+
+-- https://github.com/Islandora/documentation/issues/1627
+Integrate with Drupal's queueing mechanisms #1627
+
+Joe is doing some private experiments with queueing and may share a realted PR in the future.
+
+
+
+1. Review of [mailing list](https://groups.google.com/g/islandora) 
+
+Nothing to review.
+
+1. [PR Roundup for Islandora DevOps- Link sorted by recently updated](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora-Devops+is%3Apr+draft%3Afalse+sort%3Aupdated-desc+)
+
+
+-- https://github.com/Islandora-Devops/isle-buildkit/pull/464
+Update all non-major dependencies #464
+
+-- https://github.com/Islandora-Devops/isle-buildkit/pull/463
+[major] Remove code-server and bump alpine from 3.20 -> 3.22 #463
+
+Annie and Cary will test
+
+
+-- https://github.com/Islandora-Devops/isle-dc/pull/428
+Merged durign meeting.
+
+
+
+1. [Issue Roundup for Islandora DevOps- Link sorted by recently updated](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora-Devops+sort%3Aupdated-desc+NOT+%22Dependency+Dashboard%22+)
+
+Nothing to review.
+
+1. [PR Roundup for Islandora Labs - Link sorted by recently updated](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora-Labs+is%3Apr+draft%3Afalse+sort%3Aupdated-desc)
+
+
+-- There was a small renovate PR that was merged.
+
+
+1. [Issue Roundup for Islandora Labs - Link sorted by recently updated](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora-Labs+sort%3Aupdated-desc)
+
+Nothing to review.
+
+
+1. Feel free to add more, or add something from [Islandora Discussions](https://github.com/Islandora/documentation/discussions)
+
+Nothing to review.
+
