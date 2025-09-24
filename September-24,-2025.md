@@ -79,7 +79,7 @@ Annie and Cary will test
 
 
 -- https://github.com/Islandora-Devops/isle-dc/pull/428
-Merged durign meeting.
+Merged during meeting.
 
 
 
