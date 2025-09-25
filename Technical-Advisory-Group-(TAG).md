@@ -16,7 +16,7 @@ Find the **Technical Advisory Group Terms of Reference** [here](https://github.c
 | Don Richards| DonRichards@jhu.edu |DonRichards|Johns Hopkins University|
 | Seth Shaw| seth.e.shaw@gmail.com |seth-shaw-asu|Arizona State University|
 | Luke Taylor| luke@discoverygarden.ca |lutaylor|discoverygarden|
-| Joe Coral| jjc223 at lehigh dot edu |joecorall|Lehigh University|
+| Joe Corall| jjc223 at lehigh dot edu |joecorall|Lehigh University|
 | Brian Gregg| bdgregg@pitt.edu| bdgregg |University of Pittsburgh|
 | Cary Gordon | cgordon@chillco.com | highermath | Cherry Hill Company|
 
