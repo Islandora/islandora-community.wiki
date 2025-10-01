@@ -17,7 +17,16 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Seth
 
 ## Attendees
-* 
+- Cary Gordon 🪑
+- Jordan Dukart
+- Brian Gregg
+- Tommy Keswick
+- Annie Oelschlager
+- Seth Shaw
+- Aubrey
+- Mitch MacKenzie
+- Stephen Szanati
+- Joe Corall 📝
 
 ## Agenda
 
@@ -34,3 +43,8 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+
+- https://github.com/Islandora/islandora_mirador/pull/56
+  - Needs tested
+- https://github.com/Islandora-Devops/islandora-starter-site/pull/163
+  - needs tested
