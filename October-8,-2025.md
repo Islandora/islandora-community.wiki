@@ -34,3 +34,22 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+1. PR Roundup for Islandora Org
+* https://github.com/Islandora/islandora_mirador/pull/56
+* > Being actively reviewed
+2. Issue Roundup for Islandora Org
+* No issues.
+* Annie asked what repo should the mirador-integration-islandora repo go into, islandora org or isladora-devops?
+* > Islandora org is what everyone agreed on.
+3. Mailing list
+* Nothing needing a tech response.
+* Cary will email out about code4lib
+5. PR Roundup for Islandora DevOps
+* https://github.com/Islandora-Devops/isle-buildkit/pull/432
+* > Joe talked about some additions to logging that he'll add I think.
+6. Issue Roundup for Islandora DevOps
+* No issues.
+7. PR Roundup for Islandora Labs
+* No prs.
+8. Issue Roundup for Islandora Labs
+* No issues.
