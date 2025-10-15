@@ -34,3 +34,23 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+
+- https://github.com/Islandora/mirador-integration-islandora/pull/15
+
+Need to find the set of dependencies we need to pin to satisfy various react 16/17/18/19 dependencies various mirador packages require. Not urgent - no security issues.
+
+- https://github.com/Islandora/scyllaridae/pull/156
+
+Seth will review
+
+- https://github.com/Islandora-Devops/isle-buildkit/pull/478
+
+Need to figure out what broke with renovate to update the SHA in our Dockerfiles
+
+- https://github.com/Islandora-Devops/isle-buildkit/pull/432
+
+scyllaridae merged in to buildkit that was a major bump to 6.x.
+
+- https://github.com/Islandora/documentation/pull/2379
+
+Josh is officially a committer! 🎉
