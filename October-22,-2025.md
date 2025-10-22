@@ -34,3 +34,68 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+
+
+
+1. [PR Roundup for Islandora Org- Link sorted by recently updated](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr+draft%3Afalse+sort%3Aupdated-desc+)
+
+-- https://github.com/Islandora/advanced_search/pull/75
+"Support translation of search bar" #75
+
+Joe will look into this.
+
+-- https://github.com/Islandora/mirador-integration-islandora/pull/1
+Inject plugin info by default. #1
+
+We wonderd if this is still relevant.
+
+
+1. [Issue Roundup - Link sorted by recently updated](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+sort%3Aupdated-desc%20-author%3Aapp%2Frenovate)
+
+None.
+
+
+1. Review of [mailing list](https://groups.google.com/g/islandora) 
+
+
+
+1. [PR Roundup for Islandora DevOps- Link sorted by recently updated](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora-Devops+is%3Apr+draft%3Afalse+sort%3Aupdated-desc+)
+
+
+-- https://github.com/Islandora-Devops/isle-buildkit/pull/478
+Update all non-major dependencies #478
+
+Joe is working on this, an earlier issue.
+
+-- https://github.com/Islandora-Devops/islandora-starter-site/pull/163
+Solr hOCR search #163
+
+Joe will look into this too.
+
+
+1. [Issue Roundup for Islandora DevOps- Link sorted by recently updated](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora-Devops+sort%3Aupdated-desc+NOT+%22Dependency+Dashboard%22+)
+
+-- https://github.com/Islandora-Devops/isle-buildkit/issues/479
+Docker tags missing from docker hub #479
+
+We are sorting out how to avoid certain Docker images tags becoming inactive becuase they don't get pulled and then deleted. This affected someone running a 4.x tag. Maybe we should save a copy of the images somewhere else, but there could be a cost. Maybe with Github artifacts. We talked about the burden of saving images in two places in one. We talked about should we have folks just create their own images if an image is missing. We also talked about how right now in build-kit we are pinning dependencies, that is a Docker best practice, but it makes in very hard to creat an older image. 
+
+
+-- https://github.com/Islandora-Devops/isle-buildkit/issues/403
+Rate limites on Docker hub is causing the auto delete tags to fail #403
+
+
+
+1. [PR Roundup for Islandora Labs - Link sorted by recently updated](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora-Labs+is%3Apr+draft%3Afalse+sort%3Aupdated-desc)
+
+None.
+
+1. [Issue Roundup for Islandora Labs - Link sorted by recently updated](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora-Labs+sort%3Aupdated-desc)
+
+None.
+
+
+1. Feel free to add more, or add something from [Islandora Discussions](https://github.com/Islandora/documentation/discussions)
+
+
+None.
