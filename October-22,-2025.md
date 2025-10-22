@@ -17,7 +17,16 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Seth
 
 ## Attendees
-* 
+
+- Brian Gregg
+- Yamil Suarez 📝
+- Jordan Dukart
+- Tommy Keswick
+- Annie Oelschlager
+- Seth Shaw 🪑
+- Adam Vessey
+- Stephen Szanati
+- Joe Corall 
 
 ## Agenda
 
