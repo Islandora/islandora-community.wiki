@@ -8,7 +8,7 @@
 | Time (Eastern) | Topic                                            | Speaker(s)     |
 |----------------|--------------------------------------------------|----------------|
 | 1:00 - 1:05   | Welcome & updates                    |                |
-| 1:05 - 1:50    | Presentation from Masarykova univerzita   | Vlastimil Krejčíř     |
+| 1:05 - 1:50    | Presentation from Masaryk University   | Vlastimil Krejčíř     |
 | 1:50 - 2:00    | Q&A   |      |
 
 Join us on the [Islandora Slack workspace](https://islandora.slack.com/archives/CM5PPAV28)!
