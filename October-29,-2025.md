@@ -17,7 +17,16 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Seth
 
 ## Attendees
-* 
+- Joe Corall
+- Seth Shaw
+- Jordan Dukart
+- Adam Vessey
+- Brian Gregg
+- Cary Gordon
+- Josh d'Entremont
+- Yamil Suarez
+- Mitch MacKenzie
+- Annie Oelschlager
 
 ## Agenda
 
@@ -34,3 +43,10 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+
+- https://github.com/Islandora/advanced_search/pull/77 - Looks like a UT-SC thing.
+- https://github.com/Islandora/documentation/pull/2312 - Joe asked for some minor changes. Josh will revise.
+- https://github.com/Islandora/controlled_access_terms/issues/147 - Should probably wait until Tommy is able to attend the call and discuss it.
+- https://github.com/Islandora/scyllaridae/issues/159 - Joe will probably get to a PR for this sometime soon.
+- https://github.com/Islandora-Labs/rfds/pull/1 - Request for Discussion on microservice messaging architecture revision. Annie and Seth expressed appreciation for this format. Adam brought up questions about the data model, although it wouldn't be a blocker. Jordan followed up noting that DGI is going to talk about this internally. Interested in seeing what the UT-SC have to say about it in comparison to Islandora Lite. Joe will clean up his proof of concept and post it for review as a concrete example. He will also post it to email list and Islandora Slack channel.
+- Jordan gave a heads-up about https://www.drupal.org/project/drupal/issues/3548313
