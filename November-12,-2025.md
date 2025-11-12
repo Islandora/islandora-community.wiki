@@ -17,7 +17,20 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Seth
 
 ## Attendees
-* 
+- Joe Corall 
+- Yamil Suarez 📝
+- Jordan Dukart
+- Tommy Keswick
+- Annie Oelschlager
+- Kyle Huynh
+- Cary Gordon 🪑
+- Seth Shaw
+- Josh d'Entremont
+- Rosie Le Faive
+- Brian Gregg
+- Nat
+- Stephen Szanati
+
 
 ## Agenda
 
