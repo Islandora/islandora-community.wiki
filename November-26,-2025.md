@@ -164,4 +164,8 @@ https://github.com/cloudevents/spec
 -- https://github.com/Islandora/Crayfish/pull/172
 Extend houdini to accept a new header X-Islandora-Input-Args which ca… #172
 
+Many are thinking of moving to using the built in Drupal queues.
 
+We think we could use a diagram of how several components interact with the new dieas beign proposed.
+
+Here is an existing diagram: https://islandora.github.io/documentation/concepts/derivatives/#derivative-swimlane-diagram
