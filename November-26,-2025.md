@@ -44,3 +44,107 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+
+
+1. [PR Roundup for Islandora Org- Link sorted by recently updated](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr+draft%3Afalse+sort%3Aupdated-desc+)
+
+
+-- https://github.com/Islandora/Alpaca/pull/94
+Add full event as base 64 encoded X-Islandora-Event header #94
+
+Looking for an additional tester to be safe.
+There is a sibling PR with info onhow to help test this.
+This is it: https://github.com/Islandora-Devops/isle-buildkit/pull/501
+
+
+-- https://github.com/Islandora/scyllaridae/pull/164
+[minor] Add allowInsecureArgs to yaml spec #164
+
+This is ready to be merged.
+Had some permision issues with the merging.
+Merged.
+
+-- https://github.com/Islandora/documentation/pull/2380
+Add documentation for remotely-hosted media in Islandora #2380
+
+Anni and Yamil will review tgether.
+
+
+
+1. [Issue Roundup - Link sorted by recently updated](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+sort%3Aupdated-desc%20-author%3Aapp%2Frenovate)
+
+No recent issues to review.
+
+
+
+1. Review of [mailing list](https://groups.google.com/g/islandora) 
+
+Nothing to review.
+
+
+
+1. [PR Roundup for Islandora DevOps- Link sorted by recently updated](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora-Devops+is%3Apr+draft%3Afalse+sort%3Aupdated-desc+)
+
+
+-- https://github.com/Islandora-Devops/isle-buildkit/pull/501
+Add mergepdf microservice [minor] #501
+
+This is the related PR: https://github.com/Islandora/Alpaca/pull/94
+
+Annie will test it.
+
+-- https://github.com/Islandora-Devops/islandora-starter-site/pull/221
+Add JWT authentication to term_from_term_name view #221
+
+Needed for Islandora-Devops/isle-buildkit#501
+
+Rosie said: Maybe we should add this change to Mark Jordan's integration.
+
+Looking for a tester.
+
+
+-- https://github.com/Islandora-Devops/isle-buildkit/pull/500
+[minor] add option to allow extra handle admins to be configured #500
+
+Need others to chime in on this PR and get a tester.
+
+Maybe Seth uses Handle and can way in.
+
+DGI does work with Handle, but not with buildkit.
+
+
+-- https://github.com/Islandora-Devops/isle-buildkit/pull/497
+Push to GHCR too [skip-release] #497
+
+Relates to #479 https://github.com/Islandora-Devops/isle-buildkit/issues/479
+
+This PR gives us at least a backup for our images while we decide the future of dockerhub as our registry.
+
+We think this can be merged.
+
+
+
+
+1. [Issue Roundup for Islandora DevOps- Link sorted by recently updated](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora-Devops+sort%3Aupdated-desc+NOT+%22Dependency+Dashboard%22+)
+
+-- https://github.com/Islandora-Devops/sandbox/issues/37
+Action for hOCR not working #37
+
+We will wait for Alan to look into this.
+
+
+
+
+1. [PR Roundup for Islandora Labs - Link sorted by recently updated](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora-Labs+is%3Apr+draft%3Afalse+sort%3Aupdated-desc)
+
+
+Nothing to review.
+
+
+1. [Issue Roundup for Islandora Labs - Link sorted by recently updated](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora-Labs+sort%3Aupdated-desc)
+
+Nothing to review.
+
+1. Feel free to add more, or add something from [Islandora Discussions](https://github.com/Islandora/documentation/discussions)
+
+Nothing to review.
