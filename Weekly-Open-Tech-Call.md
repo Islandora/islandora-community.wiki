@@ -25,3 +25,4 @@ Notes from 2022+ are in this wiki:
 * [[Tech Call Meetings 2023]]
 * [[Tech Call Meetings 2024]]
 * [[Tech Call Meetings 2025]]
+* [[Tech Call Meetings 2026]]
