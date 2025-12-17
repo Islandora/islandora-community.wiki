@@ -55,5 +55,5 @@ This meeting is held virtually via Zoom **every Wednesday** at [**1:00pm Eastern
 * [[ December 3, 2025 ]]
 * [[ December 10, 2025 ]]
 * [[ December 17, 2025 ]]
-* [[ December 24, 2025 ]]
-* [[ December 31, 2025 ]]
+* ~~December 24, 2025~~ *Holiday Break*
+* ~~December 31, 2025~~ *Holiday Break*
