@@ -10,11 +10,10 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 These are the core members of TAG and will take on chair of the meeting if there are no volunteers, and will support volunteers who are chairing for the first time: 
 
-* 🪑  📝
-* Annie
+* Annie 📝
 * Brian
 * Cary
-* Joe
+* Joe 🪑 
 * Seth
 
 ## Attendees
