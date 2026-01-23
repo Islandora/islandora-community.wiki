@@ -10,13 +10,11 @@ The Islandora Foundation relies upon membership revenue in order to pay for staf
 
 ## Collaborators
 
-* [Florida State University](https://www.fsu.edu/)
 * [Florida Virtual Campus (FLVC)](https://www.flvc.org/)
 * [Lehigh University](http://lts.lehigh.edu/)
 * [Leiden University](https://www.universiteitleiden.nl/en)
 * [University of Connecticut](https://uconn.edu/)
 * [University of Iowa](https://uiowa.edu/)
-* [University of Texas at Austin](https://www.utexas.edu/)
 
 ## Supporters
 
