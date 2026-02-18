@@ -10,7 +10,6 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 These are the core members of TAG and will take on chair of the meeting if there are no volunteers, and will support volunteers who are chairing for the first time: 
 
-* 🪑  📝
 * Annie
 * Brian
 * Cary
@@ -18,7 +17,16 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Seth
 
 ## Attendees
-* 
+
+- Annie Oelschlager 🪑
+- Adam Vessey
+- Brian Gregg
+- Cary Gordon
+- Jordan Dukart
+- Kosh d'Entremont
+- Stephen Szanati
+- Seth Shaw 📝
+- Yamil Suarez 
 
 ## Agenda
 
@@ -35,3 +43,13 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+
+- https://github.com/Islandora/advanced_search/pull/90 Tests need fixing. Seth will comment.
+- https://github.com/Islandora/islandora_ci/pull/27 Seth merged.
+- https://github.com/Islandora-Devops/islandora-starter-site/pull/226 Annie merged.
+- https://github.com/Islandora-Devops/islandora-starter-site/pull/220 Seth updated the branch. Annie will merge if tests pass.
+- https://github.com/Islandora-Devops/islandora-starter-site/pull/222 Waiting for MIG & Joe on this one.
+- Szanati asked about collections missing from OAI-PMH.
+- Szanati asked about Mirador's "add resource" button not working. Annie indicated it would be a CORS issue. Seth suggested turning it off with the theme hook. Theme might not support that, but it was suggested that CSS could turn it off.
+- Annie is having trouble with mimetype reporting, specifically with jp2, which seems to be happening since upgrading to 6. Annie will message Slack about it.
+- Annie mentioned someone on Slack asking about batch deleting orphan media. Seth commented he wasn't aware of anything ready-made, but that he has done this using `php:cli` on occassion: user the user account switching to get a user with admin rights, load the delete media and files action, load by properties with empty `field_media_of`, pass the media entities to the delete action's execute. **Back up your system first!**
