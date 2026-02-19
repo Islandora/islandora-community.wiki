@@ -7,7 +7,7 @@ Conveners
 
 Terms of Reference
 
-The name of the interest group is the Islandora Foundation User Group (LAC-GLAM)
+The name of the interest group is the Islandora Foundation User Group 
 
 The purpose of the Islandora Foundation User Group is to make digital repository resources easy to use and accessible so that Islandora is a sustainable long-term solution for our members. 
 
