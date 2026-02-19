@@ -1,4 +1,4 @@
-The purpose of the Liberal Arts Colleges and GLAM Interest Group is to make digital repository resources easy to use and accessible, particularly to under-resourced and smaller institutions, so that Islandora is a sustainable long-term solution for our members. 
+The purpose of the Islandora Foundation User Group is to make digital repository resources easy to use and accessible so that Islandora is a sustainable long-term solution for our members. 
 
 # Conveners
 
@@ -9,7 +9,7 @@ The purpose of the Liberal Arts Colleges and GLAM Interest Group is to make digi
 
 * Build a vibrant, supportive, and equitable group that collectively supports open-source software as critical to providing access and preserving a wide array of cultural heritage and scholarly materials.
 * Collaboratively identify pain points in Islandora systems management and find solutions. 
-* Document best practices and workflows that meet the unique needs of under-resourced and smaller institutions.
+* Document best practices and workflows that meet the unique needs of repository managers and their contributing colleagues.
 * Provide feedback to the Islandora Foundation regarding issues, concerns, and features specific to under-resourced and smaller institutions.
 * The interest group will abide by the set of principles in the [Code of Conduct](https://www.islandora.ca/code-of-conduct) that articulate the values of the Islandora Foundation.
 
