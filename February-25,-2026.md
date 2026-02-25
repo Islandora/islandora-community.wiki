@@ -10,15 +10,24 @@ This meeting is held virtually via Zoom, with an open channel for chatter on Sla
 
 These are the core members of TAG and will take on chair of the meeting if there are no volunteers, and will support volunteers who are chairing for the first time: 
 
-* 🪑  📝
 * Annie
 * Brian
 * Cary
-* Joe
+* Joe 🪑
 * Seth
 
 ## Attendees
-* 
+* Joe Corall
+* Jordan Dukart
+* Adam Vessey
+* Annie Oelschlager
+* Aubrey Shanahan
+* Josh d'Entremont
+* Rosie Le Faive
+* Seth Shaw
+* Stephen Szanati
+* Yamil Suárez
+* Nat Ledchumykanthan
 
 ## Agenda
 
@@ -35,3 +44,41 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+### PR Roundup
+* https://github.com/Islandora/scyllaridae/pull/176, docs PR that was merged.
+* https://github.com/Islandora/islandora_mirador/pull/63, in-flight PR that has a review present.
+* https://github.com/Islandora/documentation/pull/2394, [kylehuynh205](https://github.com/kylehuynh205) as a committer 🎉 .
+* https://github.com/Islandora/advanced_search/pull/90, Joe to look at the associated tests.
+
+### Issues
+No new Github issues.
+
+* Security issue that was reported via Drupal.org discussed; fairly mitigated, associated PR https://github.com/Islandora/islandora/pull/1097.
+* Discussion of the process, kudos to Joe and Rosie for taking point.
+* Another further PR to come from Rosie.
+* Discussion from Joe with respect to having a hardening best practise.
+* Annie asks for clarity around reproducible steps.
+* Rosie highlights the mutable of existing files by replacing the content and suggests whether that needs to be re-thought within the context of how Islandora handles files and revisions.
+* Discussion follows around approaches to how to handle revisions:
+  - Create revisions and have a "lifecycle" that dictates when they are cleaned up.
+  - Annie raises the need to engage the broader community for input before changing defaults.
+  - Seth highlights that the original logic is likely within the Islandora documentation issue queue.
+
+
+### Mailing List
+* Reminder that periodically the tech call will be at a different time to support contributors in different timezones beginning in March.
+
+### DevOps PRs
+* https://github.com/Islandora-Devops/islandora-starter-site/pull/229, Joe to review.
+* https://github.com/Islandora-Devops/islandora-starter-site/pull/228, bumping of minor module versions including `rest_oai_pmh`.
+
+### DevOps Issues
+No new Github issues.
+
+### Islandora Labs
+No new Github issues or discussions.
+
+### Islandora Slack Support
+* Discussion of https://islandora.slack.com/archives/C019U12D44Q/p1762355247059469?thread_ts=1762169987.988339&cid=C019U12D44Q around a `flysystem` patch not being able to be applied.
+* https://islandora.slack.com/archives/C019U12D44Q/p1771613786700249, Mirador highlighting question.
+
