@@ -18,11 +18,14 @@ Agile Humanities Agency is a software, design, and consulting collective. We wor
 ## [Catalyst](https://www.catalyst.net.nz/)
 Catalyst enables your success with open source. Services include UX and design, eLearning, web solutions, bespoke development, accessibility, and more.
 
+## [Cherry Hill Company](https://chillco.com/)
+Cherry Hill builds Islandora systems. We have over 10 years of experience in Islandora development and deployment, backed by 19 years of Drupal development experience. We specialize in deploying Islandora 2 to AWS, and also offer installation on client infrastructure. We work with your budget.
+
 ## [LibOps](https://www.libops.io/)
 LibOps allows anyone to create an Islandora 2 repository instantly. You manage your Drupal code while LibOps manages all Islandora services.
 
-## [Cherry Hill Company](https://chillco.com/)
-Cherry Hill builds Islandora systems. We have over 10 years of experience in Islandora development and deployment, backed by 19 years of Drupal development experience. We specialize in deploying Islandora 2 to AWS, and also offer installation on client infrastructure. We work with your budget.
+## [LibraryHost](https://libraryhost.com/)
+LibraryHost helps small and medium institutions provide ready access to their research materials and information. LibraryHost is currently offering 6 month pilot projects of Islandora.
 
 ## Further Resources 
 * Drupal development shops can also help with components of Islandora and are listed on [Drupal.org](https://www.drupal.org/drupal-services).
