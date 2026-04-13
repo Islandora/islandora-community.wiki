@@ -25,7 +25,7 @@ Cherry Hill builds Islandora systems. We have over 10 years of experience in Isl
 LibOps allows anyone to create an Islandora 2 repository instantly. You manage your Drupal code while LibOps manages all Islandora services.
 
 ## [LibraryHost](https://libraryhost.com/)
-LibraryHost helps small and medium institutions provide ready access to their research materials and information. LibraryHost is currently offering 6 month pilot projects of Islandora.
+LibraryHost runs open-source software for libraries, journals, and archives; helping small and medium institutions provide ready access to their research materials and information. LibraryHost is currently offering 6 month pilot projects of Islandora.
 
 ## Further Resources 
 * Drupal development shops can also help with components of Islandora and are listed on [Drupal.org](https://www.drupal.org/drupal-services).
