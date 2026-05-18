@@ -21,7 +21,7 @@ Catalyst enables your success with open source. Services include UX and design, 
 ## [Cherry Hill Company](https://chillco.com/)
 Cherry Hill builds Islandora systems. We have over 10 years of experience in Islandora development and deployment, backed by 19 years of Drupal development experience. We specialize in deploying Islandora 2 to AWS, and also offer installation on client infrastructure. We work with your budget.
 
-:star1: **Islandora Supporter-Level Member** :star1:
+:star: **Islandora Supporter-Level Member** :star:
 
 ## [LibOps](https://www.libops.io/)
 LibOps allows anyone to create an Islandora 2 repository instantly. You manage your Drupal code while LibOps manages all Islandora services.
