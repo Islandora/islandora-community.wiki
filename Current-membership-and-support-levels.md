@@ -17,6 +17,7 @@ The Islandora Foundation relies upon membership revenue in order to pay for staf
 
 ## Supporters
 
+* [Cherry Hill Company](https://chillco.com)
 * [Chinese University of Hong Kong](https://www.cuhk.edu.hk/english/index.html)
 * [Lib4RI](https://www.lib4ri.ch/)
 * [Masaryk University](https://www.muni.cz/en)
