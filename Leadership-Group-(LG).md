@@ -26,12 +26,10 @@ Find the **Leadership Group Terms of Reference** [here](https://github.com/Islan
 |Annie Oelschlager|Northern Illinois University| TAG
 |Mark Pellegrino|McMaster University| Partner
 |Nick Ruest|York University| Partner
-|Akanksha Singh|Discovery Garden| Partner
+|Akanksha Singh|Elasticsearch| Roadmap Committee
 |Noah Smith|Born-Digital| Board Member
 |Yamil Suarez|Berklee College|Documentation Committee
 |Brandon Weigel|BCELN| Collaborator
-|TBD|Roadmap Committee
-|TBD|Events Committee
 |TBD|Membership & Fundraising
 |TBD|Adopter member
 
