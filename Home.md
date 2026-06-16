@@ -2,7 +2,7 @@
 
 # Welcome to the islandora-community wiki!
 
-By participating in the Islandora community, you agree to abide by the [Code of Conduct](https://www.islandora.ca/code-of-conduct), which is maintained by the [Islandora Coordinating Committee](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-%28ICC%29). 
+By participating in the Islandora community, you agree to abide by the [Code of Conduct](https://www.islandora.ca/code-of-conduct), which is maintained by the [Code of Conduct Committee](https://github.com/Islandora/islandora-community/wiki/Code-of-Conduct-Committee). 
 
 ## Islandora Quick Links
 * [Website](http://islandora.ca/)
@@ -52,13 +52,13 @@ Find the governance groups listed below, with **accompanying meeting information
     * 📆 [[Monthly TAG Meetings]]
   * [[Coordinating Committee (ICC)]]
     * 📆 [[Monthly Open Meetings]] 
-    * 📆 [Bimonthly Islandora Coordinating Committee Meetings](https://github.com/Islandora/islandora-community/wiki/Biweekly-Islandora-Coordinating-Committee-Meetings) (only ICC members)
+    * 📆 [Monthly Islandora Leadership Group Meetings] (only LG members)
   * [[Leadership Group (LG)]]
   * [[Board of Directors (BOD)]]
 
 ## Interest Groups
 
-Interest groups form on any topic of interest, and are given the first right of refusal on consultation and work related to their area of interest in the Islandora community. To claim this right, they must be registered with the [Islandora Coordinating Committee](https://github.com/Islandora/islandora-community/wiki/Coordinating-Committee-%28ICC%29), and report back to this group on activities at regular intervals, as well as maintaining their entry on the wiki pages below. Optionally, Interest groups may use the [Islandora Interest Group Github Organization](https://github.com/islandora-interest-groups) to manage work. 
+Interest groups form on any topic of interest, and are given the first right of refusal on consultation and work related to their area of interest in the Islandora community. To claim this right, they must be registered with the [Islandora Leadership Group](https://github.com/Islandora/islandora-community/wiki/Leadership-Group-(LG)), and report back to this group on activities at regular intervals, as well as maintaining their entry on the wiki pages below. Optionally, Interest groups may use the [Islandora Interest Group Github Organization](https://github.com/islandora-interest-groups) to manage work. 
 
 * [[List of Interest Groups]]
 * [[How to make an Islandora Interest Group]]
