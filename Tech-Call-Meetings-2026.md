@@ -38,22 +38,22 @@ This meeting is held virtually via Zoom **every Wednesday** at [**1:00pm Eastern
 * [[ August 5, 2026 ]]
 * [[ August 12, 2026 ]]
 * [[ August 19, 2026 ]]
-* [[ August 26, 2026 ]] - meeting starts at 11 AM ET
+* [[ August 26, 2026 ]]
 * [[ September 2, 2026 ]]
 * [[ September 9, 2026 ]]
 * [[ September 16, 2026 ]]
 * [[ September 23, 2026 ]]
-* [[ September 30, 2026 ]] - meeting starts at 11 AM ET 
+* [[ September 30, 2026 ]]
 * [[ October 7, 2026 ]]
 * [[ October 14, 2026 ]]
 * [[ October 21, 2026 ]]
-* [[ October 28, 2026 ]] - meeting starts at 11 AM ET
+* [[ October 28, 2026 ]]
 * [[ November 4, 2026 ]]
 * [[ November 11, 2026 ]] NOTE: This day is Veterans Day in the US and Remembrance Day in Canada
 * [[ November 18, 2026 ]]
-* [[ November 25, 2026 ]] - meeting starts at 11 AM ET
+* [[ November 25, 2026 ]]
 * [[ December 2, 2026 ]]
 * [[ December 9, 2026 ]]
 * [[ December 16, 2026 ]]
 * [[ December 23, 2026 ]]
-* [[ December 30, 2026 ]] - meeting starts at 11 AM ET
+* [[ December 30, 2026 ]]
