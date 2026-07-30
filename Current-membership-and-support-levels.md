@@ -2,17 +2,17 @@ The Islandora Foundation relies upon membership revenue in order to pay for staf
 
 ## Partner
 
-* [Born-Digital](https://www.born-digital.com/)
 * [discoverygarden inc.](https://www.discoverygarden.ca/)
-* [McMaster University](https://www.mcmaster.ca/)
 * [University of Prince Edward Island](https://www.upei.ca/)
 * [York University](https://www.yorku.ca/)
 
 ## Collaborators
 
+* [British Columbia Electronic Library Network](https://bceln.ca/)
 * [Florida Virtual Campus (FLVC)](https://www.flvc.org/)
 * [Lehigh University](http://lts.lehigh.edu/)
 * [Leiden University](https://www.universiteitleiden.nl/en)
+* [McMaster University](https://www.mcmaster.ca/)
 * [University of Iowa](https://uiowa.edu/)
 
 ## Supporters
@@ -22,16 +22,12 @@ The Islandora Foundation relies upon membership revenue in order to pay for staf
 * [Lib4RI](https://www.lib4ri.ch/)
 * [Masaryk University](https://www.muni.cz/en)
 * [PALS (Program for Automated Library Systems)](https://www.mnpals.org/)
-* [University of Connecticut](https://uconn.edu/)
 * [University of Nevada, Las Vegas (UNLV)](https://www.unlv.edu/)
 * [Vassar](https://www.vassar.edu/)
 
 ## Adopter
 
+* [University of Connecticut](https://uconn.edu/)
 * [University of Saskatchewan](https://www.usask.ca/)
 * [Whitman College](https://www.whitman.edu//)
 
-## Contributors
-
-* Yamil Suárez
-* Amy Blau
