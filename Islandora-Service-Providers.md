@@ -7,11 +7,6 @@ Discoverygarden has been implementing Islandora systems for organizations around
 
 :star2:**Islandora Partner-Level Member** :star2:
 
-## [Born-Digital](https://www.born-digital.com/)
-Born-Digital offers Islandora installation services on our clients’ own virtual hardware and on selected cloud hosts (AWS, Azure, GCP), migrations and upgrades, as well as custom development, training, long-term support and maintenance services. We offer flexible engagements which complement each client’s specific expertise and capabilities. 
-
-:star2: **Islandora Partner-Level Member** :star2:
-
 ## [Agile Humanities Agency](https://agilehumanities.ca/)
 Agile Humanities Agency is a software, design, and consulting collective. We work with academic researchers and institutions, educational and cultural-heritage organizations, trade publishers and university presses, and other creative companies. We're a network designed for collaboration.
 
