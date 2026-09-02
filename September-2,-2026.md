@@ -70,4 +70,4 @@ Note that links are to the document repository only. New issues in other reposit
 * No updates
 
 9. ### Other
-* Annie asked if anyone had a solution to generating thumnails on parent objects based off a child object. Brian was also interested in this. Joe said he had written some code that did that for Lehigh that he might be able to contribute back. Annie will submit an issue for it.
+* Annie asked if anyone had a solution to generating thumbnails on parent objects based off of one of their child objects. Brian was also interested in this. Joe said he had written some code that did that for Lehigh that he might be able to contribute. Annie will submit an issue.
