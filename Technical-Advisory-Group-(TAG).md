@@ -35,6 +35,7 @@ Find the **Technical Advisory Group Terms of Reference** [here](https://github.c
 * [Open Tech Call Meetings 2023](https://github.com/Islandora/islandora-community/wiki/Tech-Call-Meetings-2023)
 * [Open Tech Call Meetings 2024](https://github.com/Islandora/islandora-community/wiki/Tech-Call-Meetings-2024)
 * [Open Tech Call Meetings 2025](https://github.com/Islandora/islandora-community/wiki/Tech-Call-Meetings-2025)
+* [Open Tech Call Meetings 2026](https://github.com/Islandora/islandora-community/wiki/Tech-Call-Meetings-2026)
 * [Past Meeting Notes](https://github.com/Islandora/documentation/wiki/#archived-islandora-tech-calls)
 
 ### [Monthly TAG Meetings](https://github.com/Islandora/islandora-community/wiki/Technical-Advisory-Group-%28TAG%29)
