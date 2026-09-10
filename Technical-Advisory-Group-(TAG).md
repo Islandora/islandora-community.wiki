@@ -13,7 +13,6 @@ Find the **Technical Advisory Group Terms of Reference** [here](https://github.c
 | ----------- | ----------- |----------- |----------- |
 | Annie Oelschlager | aoelschlager@niu.edu |aOelschlager|Northern Illinois University|
 | Danny Lamb | daniel@born-digital.com |dannylamb|Born Digital|
-| Don Richards| DonRichards@jhu.edu |DonRichards|Johns Hopkins University|
 | Luke Taylor| luke@discoverygarden.ca |lutaylor|discoverygarden|
 | Joe Corall| jjc223 at lehigh dot edu |joecorall|Lehigh University|
 | Brian Gregg| bdgregg@pitt.edu| bdgregg |University of Pittsburgh|
