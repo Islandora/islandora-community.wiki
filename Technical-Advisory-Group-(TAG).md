@@ -16,7 +16,9 @@ Find the **Technical Advisory Group Terms of Reference** [here](https://github.c
 | Luke Taylor| luke@discoverygarden.ca |lutaylor|discoverygarden|
 | Joe Corall| jjc223 at lehigh dot edu |joecorall|Lehigh University|
 | Brian Gregg| bdgregg@pitt.edu| bdgregg |University of Pittsburgh|
-| Cary Gordon | cgordon@chillco.com | highermath | Cherry Hill Company|
+| Cary Gordon | cgordon@chillco.com | highermath |Cherry Hill Company|
+| Josh d'Entremont |  | joshdentremont |Acadia University|
+| Yamil Suarez |  | ysuarez |Berklee College of Music|
 
 
 🔈 Contact using the #tag channel on islandora [slack](https://join.slack.com/t/islandora/shared_invite/zt-1ac9k1xs5-Hbeit2twqexyJCxZQg9ZBQ)!
