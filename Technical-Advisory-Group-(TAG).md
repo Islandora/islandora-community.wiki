@@ -9,19 +9,19 @@ Find the **Technical Advisory Group Terms of Reference** [here](https://github.c
 
 ## Current Members 
 
-| Name   | Preferred Email |Github ID|Institution|
+| Name   | Github ID|Institution|
 | ----------- | ----------- |----------- |----------- |
-| Annie Oelschlager | aoelschlager@niu.edu |aOelschlager|Northern Illinois University|
-| Danny Lamb | daniel@born-digital.com |dannylamb|Born Digital|
-| Luke Taylor| luke@discoverygarden.ca |lutaylor|discoverygarden|
-| Joe Corall| jjc223 at lehigh dot edu |joecorall|Lehigh University|
-| Brian Gregg| bdgregg@pitt.edu| bdgregg |University of Pittsburgh|
-| Cary Gordon | cgordon@chillco.com | highermath |Cherry Hill Company|
-| Josh d'Entremont |  | joshdentremont |Acadia University|
-| Yamil Suarez |  | ysuarez |Berklee College of Music|
+| Annie Oelschlager|aOelschlager|Northern Illinois University|
+| Danny Lamb |dannylamb|Born Digital|
+| Luke Taylor|lutaylor|discoverygarden|
+| Joe Corall|joecorall|Lehigh University|
+| Brian Gregg| bdgregg |University of Pittsburgh|
+| Cary Gordon | highermath |Cherry Hill Company|
+| Josh d'Entremont| joshdentremont |Acadia University|
+| Yamil Suarez| ysuarez |Berklee College of Music|
 
 
-🔈 Contact using the #tag channel on islandora [slack](https://join.slack.com/t/islandora/shared_invite/zt-1ac9k1xs5-Hbeit2twqexyJCxZQg9ZBQ)!
+🔈 Contact using the Islandora [slack](https://join.slack.com/t/islandora/shared_invite/zt-1ac9k1xs5-Hbeit2twqexyJCxZQg9ZBQ)or via email at community@islandora.ca!
 
 ## Resources
 
