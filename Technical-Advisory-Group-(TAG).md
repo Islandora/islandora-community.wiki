@@ -10,7 +10,7 @@ Find the **Technical Advisory Group Terms of Reference** [here](https://github.c
 ## Current Members 
 
 | Name   | Github ID | Institution|
-| ----------- | ----------- |----------- |----------- |
+| ----------- |----------- |----------- |
 | Annie Oelschlager| aOelschlager|Northern Illinois University|
 | Danny Lamb | dannylamb|Born Digital|
 | Luke Taylor | lutaylor|discoverygarden|
