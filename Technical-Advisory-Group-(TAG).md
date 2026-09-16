@@ -21,7 +21,7 @@ Find the **Technical Advisory Group Terms of Reference** [here](https://github.c
 | Yamil Suarez| ysuarez |Berklee College of Music|
 
 
-🔈 Contact using the Islandora [slack](https://join.slack.com/t/islandora/shared_invite/zt-1ac9k1xs5-Hbeit2twqexyJCxZQg9ZBQ)or via email at community@islandora.ca!
+🔈 Contact using the Islandora [slack](https://join.slack.com/t/islandora/shared_invite/zt-1ac9k1xs5-Hbeit2twqexyJCxZQg9ZBQ) or via email at community@islandora.ca!
 
 ## Resources
 
