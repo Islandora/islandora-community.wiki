@@ -19,7 +19,14 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Josh
 
 ## Attendees
-* 
+* Annie Oelshlager
+* Yamil Suarez 📝
+* Tommy Keswick
+* Cary Gordon 🪑
+* Josh d'Entremont 
+* Aubrey Shanahan
+* Stephen Szanati
+* Brian D. Gregg
 
 ## Agenda
 
