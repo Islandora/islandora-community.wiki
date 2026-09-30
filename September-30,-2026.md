@@ -35,3 +35,33 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+1. ### PR Roundup for Islandora Org
+* [#2430](https://github.com/Islandora/documentation/pull/2430) - Merged
+* [#208](https://github.com/Islandora/scyllaridae/pull/208) - Repology issue, updated pin
+
+
+2. ### Issue Roundup for Islandora Org
+* No new issues
+
+
+3. ### Mailing list
+* No updates
+
+4. ### PR roundup for Islandora Dev ops.
+* [#172](https://github.com/Islandora-Devops/isle-site-template/pull/172) - Merged
+* [#604](https://github.com/Islandora-Devops/isle-buildkit/pull/604) - Set to Draft for more testing
+* [#170](https://github.com/Islandora-Devops/isle-site-template/pull/170) - Merged
+
+5. ### Issue roundup for Islandora Dev ops.
+* No updates
+
+6. ### PR roundup for Islandora Labs
+* No updates
+
+7. ### Issue Roundup for Islandora Labs
+* No updates
+
+8. ### Slack
+* No updates
+
+9. ### Other
