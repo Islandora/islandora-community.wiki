@@ -19,7 +19,12 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Josh
 
 ## Attendees
-* 
+* Yamil S.
+* Cary G.
+* Brian G.
+* Josh d'E.
+* Stephen S.
+* Tommy K.
 
 ## Agenda
 
