@@ -35,3 +35,57 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+
+
+
+1. [PR Roundup for Islandora Org- Link sorted by recently updated](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora+is%3Apr+draft%3Afalse+sort%3Aupdated-desc+)
+
+We only saw renovate PRs and we skipped then for next week.
+
+
+1. [Issue Roundup - Link sorted by recently updated](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora+sort%3Aupdated-desc%20-author%3Aapp%2Frenovate)
+
+We saw mostly theme sprint issues, and we skipped them for next week.
+
+1. Review of [mailing list](https://groups.google.com/g/islandora) 
+
+Nothing to talk about.
+
+
+1. [PR Roundup for Islandora DevOps- Link sorted by recently updated](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora-Devops+is%3Apr+draft%3Afalse+sort%3Aupdated-desc+)
+
+We only saw renovate PRs and we skipped then for next week.
+
+
+1. [Issue Roundup for Islandora DevOps- Link sorted by recently updated](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora-Devops+sort%3Aupdated-desc+NOT+%22Dependency+Dashboard%22+)
+
+Only really old issues, we skipped.
+
+1. [PR Roundup for Islandora Labs - Link sorted by recently updated](https://github.com/pulls?q=is%3Aopen+archived%3Afalse+user%3AIslandora-Labs+is%3Apr+draft%3Afalse+sort%3Aupdated-desc)
+
+
+1. [Issue Roundup for Islandora Labs - Link sorted by recently updated](https://github.com/issues?q=is%3Aopen+is%3Aissue+archived%3Afalse+user%3AIslandora-Labs+sort%3Aupdated-desc)
+
+
+-- Additional topic
+
+https://github.com/orgs/Islandora/projects/16
+https://github.com/Islandora/islandora_dxpr/
+https://github.com/Islandora/islandora_dxpr/issues
+
+### How to take part in Sprint
+
+Community sprint Oct 20–29, 2026: road to islandora_dxpr 1.0.0
+https://github.com/Islandora/islandora_dxpr/issues/4
+
+- Pick any issue on the board with `Status = Ready` and no assignee, comment
+  "taking this", and assign yourself (or ask in #theme and someone will assign you).
+- **No code required for most tickets.** Testing, accessibility review, design
+  mockups, and documentation are all first-class contributions.
+- Post progress, screenshots, and questions in #theme. Async is fine; there is
+  no daily call.
+- File any bugs you find as new issues on this repo and add the `community-sprint` label.
+
+More info on DXPR Theme
+https://www.drupal.org/project/dxpr_theme
+
