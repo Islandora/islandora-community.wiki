@@ -35,3 +35,31 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+1. ### PR Roundup for Islandora Org
+* [#2414](https://github.com/Islandora/documentation/pull/2414) - Merged
+
+
+2. ### Issue Roundup for Islandora Org
+* No new issues
+
+
+3. ### Mailing list
+* No updates
+
+4. ### PR roundup for Islandora Dev ops.
+* [#603](https://github.com/Islandora-Devops/isle-buildkit/pull/603) - Repology issue, updated pin
+
+5. ### Issue roundup for Islandora Dev ops.
+* No updates
+
+6. ### PR roundup for Islandora Labs
+* No updates
+
+7. ### Issue Roundup for Islandora Labs
+* No updates
+
+8. ### Slack
+* No updates
+
+9. ### Other
+Talked about sprint
