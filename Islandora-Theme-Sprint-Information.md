@@ -15,4 +15,5 @@ We need people with all kinds of skills, and most tasks don't need any code:
 Look at the sprint board: [github.com/orgs/Islandora/projects/16](https://github.com/orgs/Islandora/projects/16). The [Ready + unassigned] view lists tasks anyone can pick up, and the [Good first issues] or [By track] views are a good places to start.Assign yourself to an issue. If GitHub won't let you, comment "taking this" and we'll assign you.Post progress, screenshots, and questions in #sprint. Work whenever suits you; there are no meetings. Feel free to start any time.
 
 ## Links
-The example site URL: [dxpr.islandora.ca](https://dxpr.islandora.ca/)Sprint board: [github.com/orgs/Islandora/projects/16](https://github.com/orgs/Islandora/projects/16)
+The example site URL: [dxpr.islandora.ca](https://dxpr.islandora.ca/)
+Sprint board: [github.com/orgs/Islandora/projects/16](https://github.com/orgs/Islandora/projects/16)
