@@ -1,6 +1,6 @@
 # 📣🏃📣 Islandora Theme Sprint - October 2026 📣🏃📣 
 
-During the Islandora camps at Vassar College and Simon Fraser University (Oct 20 - 30), we're running an async sprint to get Islandora DXPR -- a modern, accessible theme for Islandora -- to its 1.0.0 release. When 1.0.0 is released, the theme will become the default theme in the Islandora Starter Site. Join the #sprint channel to join and ask questions.
+During the Islandora camps at Vassar College and Simon Fraser University (Oct 20 - 30), we're running an async sprint to get Islandora DXPR -- a modern, accessible theme for Islandora -- to its 1.0.0 release. When 1.0.0 is released, the theme will become the default theme in the Islandora Starter Site. Go to the #sprint channel in the [Islandora Slack](https://join.slack.com/t/islandora/shared_invite/zt-3sxyoz847-5JetYuA3N0eqJs_OczO~Zw) to join and ask questions.
 
 We will be live streaming the camps, including the sprints. Check our [calendar](https://calendar.google.com/calendar/u/0/embed?src=96s6v709n719hapqtt9m8vj588@group.calendar.google.com&ctz=America/Toronto) for times and Zoom links.
 
