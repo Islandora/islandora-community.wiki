@@ -1,8 +1,8 @@
-📣🏃📣 Islandora Theme Sprint - October 2026 📣🏃📣 
+# 📣🏃📣 Islandora Theme Sprint - October 2026 📣🏃📣 
 
 During the Islandora camps at Vassar College and Simon Fraser University (Oct 20 - 30), we're running an async sprint to get Islandora DXPR -- a modern, accessible theme for Islandora -- to its 1.0.0 release. When 1.0.0 is released, the theme will become the default theme in the Islandora Starter Site. Join the #sprint channel to join and ask questions.
 
-* We need people with all kinds of skills, and most tasks don't need any code:
+We need people with all kinds of skills, and most tasks don't need any code:
 
 * Designers: mock up the homepage, collection pages, book and newspaper pages, audio and video pages, and error pages.
 * Documenters: write and test the "try it locally" quickstart, the guide for moving an existing site to the new theme, and a no-code customization guide.
@@ -12,6 +12,7 @@ During the Islandora camps at Vassar College and Simon Fraser University (Oct 20
 
 ## How to join
 
-Look at the sprint board: [github.com/orgs/Islandora/projects/16](https://github.com/orgs/Islandora/projects/16). The [Ready + unassigned] view lists tasks anyone can pick up, and the [Good first issues] or [By track] views are a good places to start.Assign yourself to an issue. If GitHub won't let you, comment "taking this" and we'll assign you.Post progress, screenshots, and questions in #sprint. Work whenever suits you; there are no meetings. Feel free to start any time
-Links
+Look at the sprint board: [github.com/orgs/Islandora/projects/16](https://github.com/orgs/Islandora/projects/16). The [Ready + unassigned] view lists tasks anyone can pick up, and the [Good first issues] or [By track] views are a good places to start.Assign yourself to an issue. If GitHub won't let you, comment "taking this" and we'll assign you.Post progress, screenshots, and questions in #sprint. Work whenever suits you; there are no meetings. Feel free to start any time.
+
+## Links
 The example site URL: [dxpr.islandora.ca](https://dxpr.islandora.ca/)Sprint board: [github.com/orgs/Islandora/projects/16](https://github.com/orgs/Islandora/projects/16)
