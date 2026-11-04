@@ -77,4 +77,4 @@ Note that links are to the document repository only. New issues in other reposit
 * No updates
 
 9. ### Other
-Talked about Triplet and support question in Slack.
+* Talked about Triplet and support question in Slack.
