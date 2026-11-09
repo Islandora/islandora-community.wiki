@@ -12,10 +12,10 @@ Find the **Board of Directors Terms of Reference** [here](https://github.com/Isl
 
 | Name   | Preferred Email |Github ID|Institution|Role|
 | ----------- | ----------- |----------- |----------- |----------- |
-|Donald Moses|dmoses@upei.ca|dmoses|University of Prince Edward Island|Chair|
-|Noah Smith|noah@born-digital.com|noahwsmith|Born-Digital|Vice-Chair|
-|Kirsta Stapelfeldt|kirsta.stapelfeldt@utoronto.ca|kstapelfeldt|University of Toronto Scarborough|Secretary|
-|John Eden|[john@discoverygarden.ca](mailto:john@discoverygarden.ca)| |Discoverygarden|Treasurer
+|Mark Jordan|mjordan@sfu.ca|mjordan|Simon Fraser University|Chair|
+|Donald Moses|dmoses@upei.ca|dmoses|University of Prince Edward Island|Vice-Chair|
+|Cary Gordon|cgordon@chillco.com||Cherry Hill Company|Treasurer|
+|Aubrey Shanahan|aubrey@islandora.ca ||Islandora Foundation|Secretary|
 
 🔈 Reach out to [community@islandora.ca](mailto:community@islandora.ca) or contact individual board members by email. 
 
