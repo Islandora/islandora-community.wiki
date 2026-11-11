@@ -19,7 +19,9 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Josh
 
 ## Attendees
-* 
+* Joe
+* Brian
+* Tommy
 
 ## Agenda
 
@@ -35,3 +37,12 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+1. PR Roundup for Islandora Org - Nothing new to address
+1. Issue Roundup for Islandora Org - Nothing new to address
+1. Mailing List - Various announcements.
+1. PR Roundup for Islandora DevOps - Nothing new to address
+1. Issue Roundup for Islandora DevOps - Nothing new to address
+1. PR Roundup for Islandora Labs - Nothing new to address
+1. Issue Roundup for Islandora Labs - Nothing new to address
+
+_Minutes submitted by Brian Gregg._
