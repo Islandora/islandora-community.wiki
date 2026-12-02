@@ -40,3 +40,5 @@ Note that links are to the document repository only. New issues in other reposit
 
 1. Crayfish CI might be broken.
 2. Low-privilege users can add media: Needs to be made public and wait 2 weeks for comment. 
+3. Update all non-major dependencies: CI broken.
+
