@@ -19,9 +19,12 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Josh
 
 ## Attendees
-* Joe
-* Cary
-* Brian
+* Joe Corall
+* Brian Gregg
+* Cary Gordon
+* Tommy Keswick
+* Stephen Szanati
+
 
 ## Agenda
 
