@@ -19,7 +19,9 @@ These are the core members of TAG and will take on chair of the meeting if there
 * Josh
 
 ## Attendees
-* 
+* Joe
+* Cary
+* Brian
 
 ## Agenda
 
@@ -35,3 +37,6 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+
+1. Crayfish CI might be broken.
+2. Low-privilege users can add media: Needs to be made public and wait 2 weeks for comment. 
