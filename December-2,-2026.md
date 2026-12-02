@@ -42,6 +42,8 @@ Note that links are to the document repository only. New issues in other reposit
 ## Minutes
 
 1. Crayfish CI might be broken.
-2. Low-privilege users can add media: Needs to be made public and wait 2 weeks for comment. 
-3. Update all non-major dependencies: CI broken.
+1. Low-privilege users can add media: Needs to be made public and wait 2 weeks for comment. 
+1. Update all non-major dependencies: CI broken.
+1. Replace imagemagick with vips in houdini: should be okay.
+
 
