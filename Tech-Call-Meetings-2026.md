@@ -55,5 +55,5 @@ This meeting is held virtually via Zoom **every Wednesday** at [**1:00pm Eastern
 * [[ December 2, 2026 ]]
 * [[ December 9, 2026 ]]
 * [[ December 16, 2026 ]]
-* [[ December 23, 2026 ]]
-* [[ December 30, 2026 ]]
+* [[ December 23, 2026 ]] Canceled for holidays
+* [[ December 30, 2026 ]] Canceled for holidays
