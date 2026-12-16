@@ -41,3 +41,7 @@ Note that links are to the document repository only. New issues in other reposit
 
 
 ## Minutes
+
+Today’s TAG meeting cancelled.
+
+Next meeting in January.
